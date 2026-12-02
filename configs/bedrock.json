@@ -7,6 +7,35 @@
   "default_small_model_id": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
   "models": [
     {
+      "id": "us.amazon.ergo-1.0",
+      "modelCode": "amazon/ergo-1.0",
+      "name": "Ergo 1.0 (US)",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "cost": {
+        "input": 1.1,
+        "output": 3.3,
+        "cache_read": 0.033,
+        "cache_write": 1.375
+      }
+    },
+    {
       "id": "us.anthropic.claude-haiku-5-5",
       "modelCode": "anthropic/claude-haiku-5-5",
       "name": "Claude Haiku 5.5 (US)",

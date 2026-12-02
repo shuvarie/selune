@@ -71,6 +71,7 @@ WEIGHTS = {
 ORG_ALIASES = {
     "z-ai": "zai-org",
     "zai": "zai-org",
+    "amazon-fmr": "amazon",
     "x-ai": "xai-org",
     "spacexai": "xai-org",
     "deepseek": "deepseek-ai",
@@ -273,6 +274,7 @@ VARIANT_SUFFIXES = {
 # Normalized keys that are not the literal upstream model id, mapping to the
 # canonical key used by the authoritative sources.
 KEY_ALIASES = {
+    "ergo": "ergo-1-0",
     "claude-opus4-5": "claude-opus-4-5",
     "claude-opus4-6": "claude-opus-4-6",
     "claude-opus4-7": "claude-opus-4-7",

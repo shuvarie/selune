@@ -10,6 +10,35 @@
   "default_small_model_id": "ibm-granite/granite-4.2-8b",
   "models": [
     {
+      "id": "Amazon-FMR/Ergo",
+      "modelCode": "amazon/ergo-1.0",
+      "name": "Ergo 1.0",
+      "reasoning": true,
+      "attachment": false,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "cost": {
+        "input": 1,
+        "output": 3,
+        "cache_read": 0.03,
+        "cache_write": 1.25
+      }
+    },
+    {
       "id": "zai-org/GLM-5.3-BF16",
       "modelCode": "zai-org/GLM-5.3-BF16",
       "name": "GLM-5.3 BF16",

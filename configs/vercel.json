@@ -9,6 +9,35 @@
   "default_small_model_id": "anthropic/claude-haiku-4.5",
   "models": [
     {
+      "id": "amazon/ergo-1.0",
+      "modelCode": "amazon/ergo-1.0",
+      "name": "Ergo 1.0",
+      "reasoning": true,
+      "attachment": false,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "cost": {
+        "input": 1,
+        "output": 3,
+        "cache_read": 0.03,
+        "cache_write": 1.25
+      }
+    },
+    {
       "id": "moonshotai/kimi-k3.1-pro-highspeed",
       "modelCode": "moonshotai/Kimi-K3.1-Pro:highspeed",
       "name": "Kimi K3.1 Pro Highspeed",
