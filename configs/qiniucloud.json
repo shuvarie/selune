@@ -766,6 +766,33 @@
       }
     },
     {
+      "id": "z-ai/glm-5.4",
+      "modelCode": "zai-org/GLM-5.4",
+      "name": "GLM-5.4",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "cost": {
+        "input": 1.4,
+        "output": 4.4,
+        "cache_read": 0.26,
+        "cache_write": 0
+      }
+    },
+    {
       "id": "z-ai/glm-5.3-flash",
       "modelCode": "zai-org/GLM-5.3-Flash",
       "name": "GLM-5.3-Flash",

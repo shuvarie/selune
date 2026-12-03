@@ -3043,6 +3043,86 @@
       }
     },
     {
+      "id": "glm-5.4",
+      "modelCode": "zai-org/GLM-5.4",
+      "name": "GLM-5.4",
+      "reasoning": true,
+      "attachment": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "cost": {
+        "input": 1.1765,
+        "output": 4.1176,
+        "cache_read": 0.2941
+      }
+    },
+    {
+      "id": "coding-glm-5.4",
+      "modelCode": "zai-org/GLM-5.4:coding",
+      "name": "GLM-5.4 (Coding)",
+      "reasoning": true,
+      "attachment": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "cost": {
+        "input": 0.12,
+        "output": 0.44,
+        "cache_read": 0.03,
+        "cache_write": 0
+      }
+    },
+    {
+      "id": "coding-glm-5.4-free",
+      "modelCode": "zai-org/GLM-5.4:coding-free",
+      "name": "GLM-5.4 (Coding, free)",
+      "reasoning": true,
+      "attachment": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cache_read": 0,
+        "cache_write": 0
+      }
+    },
+    {
       "id": "glm-5.3-flash",
       "modelCode": "zai-org/GLM-5.3-Flash",
       "name": "Ox Alpha",

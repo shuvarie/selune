@@ -35,6 +35,32 @@
       }
     },
     {
+      "id": "zai-org/GLM-5.4",
+      "modelCode": "zai-org/GLM-5.4",
+      "name": "GLM 5.4",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "cost": {
+        "input": 1.4,
+        "output": 4.4,
+        "cache_read": 0.14
+      }
+    },
+    {
       "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
       "modelCode": "deepseek-ai/DeepSeek-V4-Flash-0731",
       "name": "DeepSeek V4 Flash 0731",
