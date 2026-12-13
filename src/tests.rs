@@ -135,18 +135,19 @@ fn provider_lookup_and_defaults() {
 }
 
 #[test]
-fn openai_gpt_6_2_astra_is_default_large() {
+fn openai_gpt_6_3_astra_is_default_large() {
     let providers = embedded::all();
     let openai = providers
         .iter()
         .find(|p| p.id == InferenceProvider("openai".into()))
         .unwrap();
-    assert_eq!(openai.default_large_model(), Some("gpt-6.2-astra"));
-    let astra = openai.model("gpt-6.2-astra").unwrap();
+    assert_eq!(openai.default_large_model(), Some("gpt-6.3-astra"));
+    let astra = openai.model("gpt-6.3-astra").unwrap();
     let sol = openai.model("gpt-6.2-sol").unwrap();
-    assert_eq!(astra.name, "GPT-6.2 Astra");
+    assert_eq!(astra.name, "GPT-6.3 Astra");
     assert_eq!(astra.limit.context, Some(1_050_000));
     assert_eq!(astra.limit.output, Some(128_000));
+    assert_eq!(astra.limit.input, Some(922_000));
     assert!(astra.reasoning);
     assert!(astra.attachment);
     assert!(sol.reasoning);

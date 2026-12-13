@@ -792,6 +792,36 @@
       }
     },
     {
+      "id": "us.openai.gpt-6.3-astra",
+      "modelCode": "openai/gpt-6.3-astra",
+      "name": "GPT-6.3 Astra (US)",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "cost": {
+        "input": 8.8,
+        "output": 44,
+        "cache_read": 0.44,
+        "cache_write": 11
+      }
+    },
+    {
       "id": "us.openai.gpt-6.2-astra",
       "modelCode": "openai/gpt-6.2-astra",
       "name": "GPT-6.2 Astra (US)",
