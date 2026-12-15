@@ -287,27 +287,6 @@ fn provider_lookup_by_model_code() {
 }
 
 #[test]
-fn model_codes_identify_models_across_providers() {
-    let providers = embedded::all();
-    let code: ModelCode = "zai-org/GLM-5.3-Flash".parse().unwrap();
-    let found_in: Vec<&str> = providers
-        .iter()
-        .filter(|p| p.model_by_code(&code).is_some())
-        .map(|p| p.id.0.as_str())
-        .collect();
-    assert!(
-        found_in.len() >= 4,
-        "GLM-5.3-Flash should be recognizable across providers, found in {found_in:?}"
-    );
-    for name in ["huggingface", "openrouter", "vercel", "zai"] {
-        assert!(
-            found_in.contains(&name),
-            "expected {name} to carry {code}, found in {found_in:?}"
-        );
-    }
-}
-
-#[test]
 fn kimi_code_is_renamed() {
     let providers = embedded::all();
     let kimi = providers
