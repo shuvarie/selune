@@ -80,7 +80,7 @@
     },
     {
       "id": "deepseek-v3.2",
-      "modelCode": "deepseek-ai/DeepSeek-V3.2",
+      "modelCode": "deepseek-ai/deepseek-v3.2",
       "name": "deepseek-v3.2",
       "reasoning": false,
       "attachment": false,

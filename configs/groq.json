@@ -107,7 +107,7 @@
     },
     {
       "id": "qwen/qwen3.6-27b",
-      "modelCode": "qwen/Qwen3.6-27B",
+      "modelCode": "qwen/qwen3.6-27b",
       "name": "Qwen3.6 27B",
       "reasoning": true,
       "attachment": true,
