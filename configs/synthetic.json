@@ -5,9 +5,125 @@
   "api_endpoint": "https://api.synthetic.new/openai/v1",
   "type": "openai-compat",
   "doc": "https://synthetic.new/pricing",
-  "default_large_model_id": "hf:moonshotai/Kimi-K3",
+  "default_large_model_id": "hf:Amazon-FMR/Ergo",
   "default_small_model_id": "hf:zai-org/GLM-4.7-Flash",
   "models": [
+    {
+      "id": "hf:Amazon-FMR/Ergo",
+      "modelCode": "amazon/ergo-1.0",
+      "name": "Amazon Ergo",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 524288,
+        "output": 32768
+      },
+      "cost": {
+        "input": 1.0,
+        "output": 3.0,
+        "cache_read": 0.03,
+        "cache_write": 0.0
+      }
+    },
+    {
+      "id": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 524288,
+        "output": 32768
+      },
+      "cost": {
+        "input": 0.6,
+        "output": 1.2,
+        "cache_read": 0.03,
+        "cache_write": 0.0
+      }
+    },
+    {
+      "id": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 524288,
+        "output": 32768
+      },
+      "cost": {
+        "input": 0.6,
+        "output": 1.2,
+        "cache_read": 0.03,
+        "cache_write": 0.0
+      }
+    },
+    {
+      "id": "hf:zai-org/GLM-4.7-Flash",
+      "modelCode": "zai-org/glm-4.7-flash",
+      "name": "GLM-4.7-Flash",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 196608,
+        "output": 19660
+      },
+      "cost": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache_read": 0.02,
+        "cache_write": 0.0
+      }
+    },
     {
       "id": "hf:zai-org/GLM-5.3",
       "modelCode": "zai-org/GLM-5.3",
@@ -26,218 +142,13 @@
       "attachment": false,
       "limit": {
         "context": 524288,
-        "output": 65536
-      },
-      "cost": {
-        "input": 1.4,
-        "output": 4.4,
-        "cache_read": 0.26
-      }
-    },
-    {
-      "id": "hf:zai-org/GLM-4.7-Flash",
-      "modelCode": "zai-org/GLM-4.7-Flash",
-      "name": "GLM-4.7-Flash",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        }
-      ],
-      "attachment": false,
-      "limit": {
-        "context": 196608,
-        "output": 65536
-      },
-      "cost": {
-        "input": 0.1,
-        "output": 0.5,
-        "cache_read": 0.1
-      }
-    },
-    {
-      "id": "hf:zai-org/GLM-5.2",
-      "modelCode": "zai-org/GLM-5.2",
-      "name": "GLM-5.2",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "high",
-            "xhigh"
-          ]
-        }
-      ],
-      "attachment": false,
-      "limit": {
-        "context": 524288,
-        "output": 65536
-      },
-      "cost": {
-        "input": 1.4,
-        "output": 4.4,
-        "cache_read": 1.4
-      }
-    },
-    {
-      "id": "hf:moonshotai/Kimi-K3",
-      "modelCode": "moonshotai/Kimi-K3",
-      "name": "Kimi K3",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "high",
-            "max"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 524288,
-        "output": 65536
-      },
-      "cost": {
-        "input": 3,
-        "output": 15,
-        "cache_read": 0.45
-      }
-    },
-    {
-      "id": "hf:moonshotai/Kimi-K3.1-Pro",
-      "modelCode": "moonshotai/Kimi-K3.1-Pro",
-      "name": "Kimi K3.1 Pro",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "high",
-            "max"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 524288,
-        "output": 65536
-      },
-      "cost": {
-        "input": 2,
-        "output": 10,
-        "cache_read": 0.2
-      }
-    },
-    {
-      "id": "hf:nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
-      "modelCode": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B:nvfp4",
-      "name": "Nemotron 3 Super 120B A12B",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": false,
-      "limit": {
-        "context": 262144,
-        "output": 65536
-      },
-      "cost": {
-        "input": 0.3,
-        "output": 1,
-        "cache_read": 0.3
-      }
-    },
-    {
-      "id": "hf:Qwen/Qwen3.6-27B",
-      "modelCode": "qwen/Qwen3.6-27B",
-      "name": "Qwen3.6 27B",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 262144,
-        "output": 65536
-      },
-      "cost": {
-        "input": 0.45,
-        "output": 3.6,
-        "cache_read": 0.45
-      }
-    },
-    {
-      "id": "hf:openai/gpt-oss-120b",
-      "modelCode": "openai/gpt-oss-120b",
-      "name": "GPT OSS 120B",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": false,
-      "limit": {
-        "context": 131072,
         "output": 32768
       },
       "cost": {
-        "input": 0.1,
-        "output": 0.1,
-        "cache_read": 0.1
-      }
-    },
-    {
-      "id": "hf:deepseek-ai/DeepSeek-V4.1-Flash",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash",
-      "name": "DeepSeek V4.1 Flash",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "low",
-            "high",
-            "xhigh",
-            "max"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 524288,
-        "output": 65536
-      },
-      "cost": {
-        "input": 0.6,
-        "output": 1.2,
-        "cache_read": 0.03
+        "input": 1.4,
+        "output": 4.4,
+        "cache_read": 0.26,
+        "cache_write": 0.0
       }
     },
     {
@@ -258,20 +169,52 @@
       "attachment": true,
       "limit": {
         "context": 524288,
-        "output": 65536
+        "output": 32768
       },
       "cost": {
         "input": 0.15,
         "output": 0.5,
-        "cache_read": 0.04
+        "cache_read": 0.04,
+        "cache_write": 0.0
       }
     },
     {
-      "id": "hf:moonshotai/Kimi-K2.7-Code",
-      "modelCode": "moonshotai/Kimi-K2.7-Code",
-      "name": "Kimi K2.7 Code",
+      "id": "hf:openai/gpt-oss-120b",
+      "modelCode": "openai/gpt-oss-120b",
+      "name": "GPT OSS 120B",
       "reasoning": true,
       "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 131072,
+        "output": 13107
+      },
+      "cost": {
+        "input": 0.1,
+        "output": 0.1,
+        "cache_read": 0.02,
+        "cache_write": 0.0
+      }
+    },
+    {
+      "id": "hf:thinkingmachines/Inkling-2-Mini",
+      "modelCode": "thinkingmachines/inkling-2-mini",
+      "name": "Inkling 2 Mini",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
         {
           "type": "effort",
           "values": [
@@ -283,21 +226,80 @@
       ],
       "attachment": true,
       "limit": {
-        "context": 262144,
-        "output": 65536
+        "context": 1024000,
+        "output": 32768
       },
       "cost": {
-        "input": 0.95,
-        "output": 4,
-        "cache_read": 0.95
+        "input": 0.08,
+        "output": 0.4,
+        "cache_read": 0.02,
+        "cache_write": 0.0
       }
     },
     {
-      "id": "hf:MiniMaxAI/MiniMax-M3",
-      "modelCode": "minimaxai/MiniMax-M3",
-      "name": "MiniMax-M3",
+      "id": "hf:moonshotai/Kimi-K3.1-Pro",
+      "modelCode": "moonshotai/Kimi-K3.1-Pro",
+      "name": "Kimi K3.1 Pro",
       "reasoning": true,
       "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 524288,
+        "output": 32768
+      },
+      "cost": {
+        "input": 2.0,
+        "output": 10.0,
+        "cache_read": 0.2,
+        "cache_write": 0.0
+      }
+    },
+    {
+      "id": "hf:Qwen/Qwen3.8-27B",
+      "modelCode": "qwen/Qwen3.8-27B",
+      "name": "Qwen3.8 27B",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 262144,
+        "output": 32768
+      },
+      "cost": {
+        "input": 0.45,
+        "output": 2.2,
+        "cache_read": 0.09,
+        "cache_write": 0.0
+      }
+    },
+    {
+      "id": "infinite:small:vision",
+      "modelCode": "synthetic/infinite-small-vision",
+      "name": "infinite:small:vision",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
         {
           "type": "effort",
           "values": [
@@ -310,12 +312,133 @@
       "attachment": true,
       "limit": {
         "context": 524288,
-        "output": 65536
+        "output": 32768
+      },
+      "cost": {
+        "input": 0.0,
+        "output": 0.0,
+        "cache_read": 0.0,
+        "cache_write": 0.0
+      }
+    },
+    {
+      "id": "syn:large:text",
+      "modelCode": "synthetic/syn-large-text",
+      "name": "syn:large:text",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 524288,
+        "output": 32768
       },
       "cost": {
         "input": 0.6,
         "output": 1.2,
-        "cache_read": 0.6
+        "cache_read": 0.03,
+        "cache_write": 0.0
+      }
+    },
+    {
+      "id": "syn:large:vision",
+      "modelCode": "synthetic/syn-large-vision",
+      "name": "syn:large:vision",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 524288,
+        "output": 32768
+      },
+      "cost": {
+        "input": 2.0,
+        "output": 10.0,
+        "cache_read": 0.2,
+        "cache_write": 0.0
+      }
+    },
+    {
+      "id": "syn:small:text",
+      "modelCode": "synthetic/syn-small-text",
+      "name": "syn:small:text",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 196608,
+        "output": 19660
+      },
+      "cost": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache_read": 0.02,
+        "cache_write": 0.0
+      }
+    },
+    {
+      "id": "syn:small:vision",
+      "modelCode": "synthetic/syn-small-vision",
+      "name": "syn:small:vision",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1024000,
+        "output": 32768
+      },
+      "cost": {
+        "input": 0.08,
+        "output": 0.4,
+        "cache_read": 0.02,
+        "cache_write": 0.0
       }
     }
   ]

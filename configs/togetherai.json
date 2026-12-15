@@ -26,7 +26,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V3-1",
-      "modelCode": "deepseek-ai/DeepSeek-V3.1",
+      "modelCode": "deepseek-ai/deepseek-v3.1",
       "name": "DeepSeek V3.1",
       "reasoning": true,
       "attachment": false,
@@ -144,7 +144,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-R1",
-      "modelCode": "deepseek-ai/DeepSeek-R1",
+      "modelCode": "deepseek-ai/deepseek-r1",
       "name": "DeepSeek-R1",
       "reasoning": true,
       "attachment": false,
@@ -180,7 +180,7 @@
     },
     {
       "id": "zai-org/GLM-5.1",
-      "modelCode": "zai-org/GLM-5.1",
+      "modelCode": "zai-org/glm-5.1",
       "name": "GLM-5.1",
       "reasoning": true,
       "attachment": false,
@@ -227,7 +227,7 @@
     },
     {
       "id": "zai-org/GLM-5.2",
-      "modelCode": "zai-org/GLM-5.2",
+      "modelCode": "zai-org/glm-5.2",
       "name": "GLM-5.2",
       "reasoning": true,
       "attachment": false,
@@ -255,7 +255,7 @@
     },
     {
       "id": "zai-org/GLM-5",
-      "modelCode": "zai-org/GLM-5",
+      "modelCode": "zai-org/glm-5",
       "name": "GLM-5",
       "reasoning": true,
       "attachment": false,
@@ -316,7 +316,7 @@
     },
     {
       "id": "thinkingmachines/Inkling",
-      "modelCode": "thinkingmachines/Inkling",
+      "modelCode": "thinkingmachines/inkling",
       "name": "Inkling",
       "reasoning": true,
       "attachment": true,
@@ -496,7 +496,7 @@
     },
     {
       "id": "Qwen/Qwen3-Coder-Next-FP8",
-      "modelCode": "qwen/Qwen3-Coder-Next:fp8",
+      "modelCode": "qwen/qwen3-coder-next:fp8",
       "name": "Qwen3 Coder Next FP8",
       "reasoning": false,
       "attachment": false,

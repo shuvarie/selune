@@ -28,7 +28,7 @@
   "models": [
     {
       "id": "deepseek-v4-flash-vision-exp",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+      "modelCode": "deepseek-ai/deepseek-v4-flash-vision-exp",
       "name": "DeepSeek V4 Flash Vision Exp",
       "reasoning": true,
       "attachment": true,
@@ -58,7 +58,7 @@
     },
     {
       "id": "deepseek-v4-flash",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Flash",
+      "modelCode": "deepseek-ai/deepseek-v4-flash",
       "name": "DeepSeek V4 Flash",
       "reasoning": true,
       "attachment": true,
@@ -88,7 +88,7 @@
     },
     {
       "id": "deepseek-v4-pro",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Pro",
+      "modelCode": "deepseek-ai/deepseek-v4-pro",
       "name": "DeepSeek V4 Pro",
       "reasoning": true,
       "attachment": false,

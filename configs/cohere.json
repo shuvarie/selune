@@ -107,7 +107,7 @@
     },
     {
       "id": "command-r-plus-08-2024",
-      "modelCode": "cohere/command-r-plus",
+      "modelCode": "cohere/command-r-plus-08-2024",
       "name": "Command R+",
       "reasoning": false,
       "attachment": false,
@@ -191,7 +191,7 @@
     },
     {
       "id": "command-r-08-2024",
-      "modelCode": "cohere/command-r",
+      "modelCode": "cohere/command-r-08-2024",
       "name": "Command R",
       "reasoning": false,
       "attachment": false,

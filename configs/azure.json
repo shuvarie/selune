@@ -109,7 +109,7 @@
     },
     {
       "id": "grok-4-1-fast-non-reasoning",
-      "modelCode": "xai-org/grok-4.1-fast-non-reasoning",
+      "modelCode": "xai-org/grok-4-1-fast-non-reasoning",
       "name": "Grok 4.1 Fast (Non-Reasoning)",
       "reasoning": false,
       "attachment": true,
@@ -338,7 +338,7 @@
     },
     {
       "id": "kimi-k2.6",
-      "modelCode": "moonshotai/Kimi-K2.6",
+      "modelCode": "moonshotai/kimi-k2.6",
       "name": "Kimi K2.6",
       "reasoning": true,
       "reasoning_options": [
@@ -493,7 +493,7 @@
     },
     {
       "id": "deepseek-v4-flash",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Flash",
+      "modelCode": "deepseek-ai/deepseek-v4-flash",
       "name": "DeepSeek-V4-Flash",
       "reasoning": true,
       "attachment": false,
@@ -508,7 +508,7 @@
     },
     {
       "id": "kimi-k2.7-code",
-      "modelCode": "moonshotai/Kimi-K2.7-Code",
+      "modelCode": "moonshotai/kimi-k2.7-code",
       "name": "Kimi K2.7 Code",
       "reasoning": true,
       "attachment": true,
@@ -614,7 +614,7 @@
     },
     {
       "id": "grok-4-1-fast-reasoning",
-      "modelCode": "xai-org/grok-4.1-fast-reasoning",
+      "modelCode": "xai-org/grok-4-1-fast-reasoning",
       "name": "Grok 4.1 Fast (Reasoning)",
       "reasoning": true,
       "attachment": true,
@@ -720,7 +720,7 @@
     },
     {
       "id": "deepseek-r1",
-      "modelCode": "deepseek-ai/DeepSeek-R1",
+      "modelCode": "deepseek-ai/deepseek-r1",
       "name": "DeepSeek-R1",
       "reasoning": true,
       "attachment": false,
@@ -766,7 +766,7 @@
     },
     {
       "id": "claude-opus-4-7",
-      "modelCode": "anthropic/claude-opus-4.7",
+      "modelCode": "anthropic/claude-opus-4-7",
       "name": "Claude Opus 4.7",
       "reasoning": true,
       "reasoning_options": [
@@ -795,7 +795,7 @@
     },
     {
       "id": "deepseek-v3.2",
-      "modelCode": "deepseek-ai/DeepSeek-V3.2",
+      "modelCode": "deepseek-ai/deepseek-v3.2",
       "name": "DeepSeek-V3.2",
       "reasoning": true,
       "attachment": false,
@@ -1117,7 +1117,7 @@
     },
     {
       "id": "deepseek-v4-pro",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Pro",
+      "modelCode": "deepseek-ai/deepseek-v4-pro",
       "name": "DeepSeek-V4-Pro",
       "reasoning": true,
       "attachment": false,
@@ -1399,7 +1399,7 @@
     },
     {
       "id": "claude-opus-5-5",
-      "modelCode": "anthropic/claude-opus-5-5",
+      "modelCode": "anthropic/claude-opus-5.5",
       "name": "Claude Opus 5.5",
       "reasoning": true,
       "reasoning_options": [

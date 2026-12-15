@@ -9,11 +9,130 @@
   "default_small_model_id": "deepseek/deepseek-v3.2",
   "models": [
     {
+      "id": "deepseek/deepseek-v3.2",
+      "modelCode": "deepseek-ai/deepseek-v3.2",
+      "name": "DeepSeek V3.2 (Legacy)",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 163840,
+        "output": 65536
+      },
+      "cost": {
+        "input": 0.23,
+        "output": 0.33,
+        "cache_read": 0.012
+      }
+    },
+    {
+      "id": "deepseek/deepseek-v4-flash",
+      "modelCode": "deepseek-ai/deepseek-v4-flash",
+      "name": "DeepSeek V4 Flash",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 1000000,
+        "output": 393216
+      },
+      "cost": {
+        "input": 0.14,
+        "output": 0.28,
+        "cache_read": 0.0028
+      }
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro",
+      "modelCode": "deepseek-ai/deepseek-v4-pro",
+      "name": "DeepSeek V4 Pro",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 1000000,
+        "output": 393216
+      },
+      "cost": {
+        "input": 1.305,
+        "output": 2.61,
+        "cache_read": 0.10875
+      }
+    },
+    {
+      "id": "deepseek/deepseek-v4-pro-0813",
+      "modelCode": "deepseek-ai/DeepSeek-V4-Pro-0813",
+      "name": "DeepSeek V4 Pro 0813",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 1000000,
+        "output": 393216
+      },
+      "cost": {
+        "input": 0.561,
+        "output": 1.683,
+        "cache_read": 0.0187
+      }
+    },
+    {
       "id": "deepseek/deepseek-v4.1-flash",
       "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash",
       "name": "DeepSeek V4.1 Flash",
       "reasoning": true,
       "reasoning_options": [
+        {
+          "type": "toggle"
+        },
         {
           "type": "effort",
           "values": [
@@ -35,35 +154,67 @@
       }
     },
     {
-      "id": "minimax/minimax-m3",
-      "modelCode": "minimaxai/MiniMax-M3",
-      "name": "MiniMax M3",
+      "id": "z-ai/glm-4.7",
+      "modelCode": "zai-org/glm-4.7",
+      "name": "GLM-4.7",
       "reasoning": false,
       "attachment": false,
       "limit": {
-        "context": 524288,
-        "output": 512000
+        "context": 202752,
+        "output": 131072
       },
       "cost": {
-        "input": 0.255,
-        "output": 1.02,
-        "cache_read": 0.051
+        "input": 0.388,
+        "output": 1.806,
+        "cache_read": 0.097
       }
     },
     {
-      "id": "moonshotai/kimi-k3",
-      "modelCode": "moonshotai/Kimi-K3",
-      "name": "Kimi K3",
+      "id": "z-ai/glm-5",
+      "modelCode": "zai-org/glm-5",
+      "name": "GLM-5",
+      "reasoning": false,
+      "attachment": false,
+      "limit": {
+        "context": 204800,
+        "output": 131072
+      },
+      "cost": {
+        "input": 0.516,
+        "output": 2.322,
+        "cache_read": 0.129
+      }
+    },
+    {
+      "id": "z-ai/glm-5.1",
+      "modelCode": "zai-org/glm-5.1",
+      "name": "GLM-5.1",
+      "reasoning": false,
+      "attachment": false,
+      "limit": {
+        "context": 202752,
+        "output": 202752
+      },
+      "cost": {
+        "input": 0.743,
+        "output": 2.971,
+        "cache_read": 0.186
+      }
+    },
+    {
+      "id": "z-ai/glm-5.2",
+      "modelCode": "zai-org/glm-5.2",
+      "name": "GLM-5.2",
       "reasoning": false,
       "attachment": false,
       "limit": {
         "context": 1048576,
-        "output": 943718
+        "output": 131072
       },
       "cost": {
-        "input": 2.55,
-        "output": 12.75,
-        "cache_read": 0.255
+        "input": 0.495,
+        "output": 1.733,
+        "cache_read": 0.124
       }
     },
     {
@@ -99,174 +250,6 @@
       }
     },
     {
-      "id": "deepseek/deepseek-v3.2",
-      "modelCode": "deepseek-ai/DeepSeek-V3.2",
-      "name": "DeepSeek V3.2 (Legacy)",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": false,
-      "limit": {
-        "context": 163840,
-        "output": 65536
-      },
-      "cost": {
-        "input": 0.23,
-        "output": 0.33,
-        "cache_read": 0.012
-      }
-    },
-    {
-      "id": "deepseek/deepseek-v4-flash",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Flash",
-      "name": "DeepSeek V4 Flash",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": false,
-      "limit": {
-        "context": 1000000,
-        "output": 393216
-      },
-      "cost": {
-        "input": 0.14,
-        "output": 0.28,
-        "cache_read": 0.0028
-      }
-    },
-    {
-      "id": "deepseek/deepseek-v4-pro",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Pro",
-      "name": "DeepSeek V4 Pro",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": false,
-      "limit": {
-        "context": 1000000,
-        "output": 393216
-      },
-      "cost": {
-        "input": 1.305,
-        "output": 2.61,
-        "cache_read": 0.10875
-      }
-    },
-    {
-      "id": "deepseek/deepseek-v4-pro-0813",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Pro-0813",
-      "name": "DeepSeek V4 Pro 0813",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": false,
-      "limit": {
-        "context": 1000000,
-        "output": 393216
-      },
-      "cost": {
-        "input": 0.561,
-        "output": 1.683,
-        "cache_read": 0.0187
-      }
-    },
-    {
-      "id": "z-ai/glm-4.7",
-      "modelCode": "zai-org/GLM-4.7",
-      "name": "GLM-4.7",
-      "reasoning": false,
-      "attachment": false,
-      "limit": {
-        "context": 202752,
-        "output": 131072
-      },
-      "cost": {
-        "input": 0.388,
-        "output": 1.806,
-        "cache_read": 0.097
-      }
-    },
-    {
-      "id": "z-ai/glm-5",
-      "modelCode": "zai-org/GLM-5",
-      "name": "GLM-5",
-      "reasoning": false,
-      "attachment": false,
-      "limit": {
-        "context": 204800,
-        "output": 131072
-      },
-      "cost": {
-        "input": 0.516,
-        "output": 2.322,
-        "cache_read": 0.129
-      }
-    },
-    {
-      "id": "z-ai/glm-5.1",
-      "modelCode": "zai-org/GLM-5.1",
-      "name": "GLM-5.1",
-      "reasoning": false,
-      "attachment": false,
-      "limit": {
-        "context": 202752,
-        "output": 202752
-      },
-      "cost": {
-        "input": 0.743,
-        "output": 2.971,
-        "cache_read": 0.186
-      }
-    },
-    {
-      "id": "z-ai/glm-5.2",
-      "modelCode": "zai-org/GLM-5.2",
-      "name": "GLM-5.2",
-      "reasoning": false,
-      "attachment": false,
-      "limit": {
-        "context": 1048576,
-        "output": 131072
-      },
-      "cost": {
-        "input": 0.495,
-        "output": 1.733,
-        "cache_read": 0.124
-      }
-    },
-    {
       "id": "moonshotai/kimi-k2.5",
       "modelCode": "moonshotai/Kimi-K2.5",
       "name": "Kimi K2.5",
@@ -284,7 +267,7 @@
     },
     {
       "id": "moonshotai/kimi-k2.6",
-      "modelCode": "moonshotai/Kimi-K2.6",
+      "modelCode": "moonshotai/kimi-k2.6",
       "name": "Kimi K2.6",
       "reasoning": false,
       "attachment": false,
@@ -299,11 +282,88 @@
       }
     },
     {
+      "id": "moonshotai/kimi-k3",
+      "modelCode": "moonshotai/Kimi-K3",
+      "name": "Kimi K3",
+      "reasoning": false,
+      "attachment": false,
+      "limit": {
+        "context": 1048576,
+        "output": 943718
+      },
+      "cost": {
+        "input": 2.55,
+        "output": 12.75,
+        "cache_read": 0.255
+      }
+    },
+    {
       "id": "xiaomi/mimo-v2.5-pro",
-      "modelCode": "xiaomimimo/MiMo-V2.5-Pro",
+      "modelCode": "xiaomimimo/mimo-v2.5-pro",
       "name": "MiMo-V2.5 Pro",
       "reasoning": true,
       "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "cost": {
+        "input": 0.36975,
+        "output": 0.7395,
+        "cache_read": 0.00306
+      }
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-flash",
+      "modelCode": "xiaomimimo/mimo-v2.6-flash",
+      "name": "MiMo-V2.6 Flash",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "cost": {
+        "input": 0.14,
+        "output": 0.28,
+        "cache_read": 0.0028
+      }
+    },
+    {
+      "id": "xiaomi/mimo-v2.6-pro",
+      "modelCode": "xiaomimimo/mimo-v2.6-pro",
+      "name": "MiMo-V2.6 Pro",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
         {
           "type": "effort",
           "values": [
@@ -341,35 +401,19 @@
       }
     },
     {
-      "id": "xiaomi/mimo-v2.6-flash",
-      "modelCode": "xiaomimimo/mimo-v2.6-flash",
-      "name": "MiMo-V2.6 Flash",
-      "reasoning": true,
+      "id": "minimax/minimax-m3",
+      "modelCode": "minimaxai/MiniMax-M3",
+      "name": "MiniMax M3",
+      "reasoning": false,
       "attachment": false,
       "limit": {
-        "context": 1048576,
-        "output": 131072
+        "context": 524288,
+        "output": 512000
       },
       "cost": {
-        "input": 0.14,
-        "output": 0.28,
-        "cache_read": 0.0028
-      }
-    },
-    {
-      "id": "xiaomi/mimo-v2.6-pro",
-      "modelCode": "xiaomimimo/mimo-v2.6-pro",
-      "name": "MiMo-V2.6 Pro",
-      "reasoning": true,
-      "attachment": false,
-      "limit": {
-        "context": 1048576,
-        "output": 131072
-      },
-      "cost": {
-        "input": 0.36975,
-        "output": 0.7395,
-        "cache_read": 0.00306
+        "input": 0.255,
+        "output": 1.02,
+        "cache_read": 0.051
       }
     }
   ]

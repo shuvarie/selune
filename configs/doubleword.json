@@ -8,7 +8,7 @@
   "models": [
     {
       "id": "deepseek-ai/DeepSeek-V4-Pro",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Pro",
+      "modelCode": "deepseek-ai/deepseek-v4-pro",
       "name": "DeepSeek V4 Pro",
       "reasoning": true,
       "attachment": false,
@@ -24,7 +24,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4-Flash",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Flash",
+      "modelCode": "deepseek-ai/deepseek-v4-flash",
       "name": "DeepSeek V4 Flash",
       "reasoning": true,
       "attachment": false,
@@ -120,7 +120,7 @@
     },
     {
       "id": "google/gemma-4-26b-a4b-it",
-      "modelCode": "google/gemma-4-26B-A4B-it",
+      "modelCode": "google/gemma-4-26b-a4b-it",
       "name": "Gemma 4 26B A4B IT",
       "reasoning": false,
       "attachment": false,
@@ -136,7 +136,7 @@
     },
     {
       "id": "google/gemma-4-31b-it",
-      "modelCode": "google/gemma-4-31B-it",
+      "modelCode": "google/gemma-4-31b-it",
       "name": "Gemma 4 31B IT",
       "reasoning": false,
       "attachment": false,
@@ -168,7 +168,7 @@
     },
     {
       "id": "moonshotai/Kimi-K2.6",
-      "modelCode": "moonshotai/Kimi-K2.6",
+      "modelCode": "moonshotai/kimi-k2.6",
       "name": "Kimi K2.6",
       "reasoning": true,
       "attachment": false,
@@ -248,7 +248,7 @@
     },
     {
       "id": "tencent/Hy3-FP8",
-      "modelCode": "tencent/Hy3:fp8",
+      "modelCode": "tencent/hy3:fp8",
       "name": "Hy3 FP8",
       "reasoning": true,
       "attachment": false,
@@ -265,7 +265,7 @@
     },
     {
       "id": "thinkingmachines/Inkling-NVFP4",
-      "modelCode": "thinkingmachines/Inkling:nvfp4",
+      "modelCode": "thinkingmachines/inkling:nvfp4",
       "name": "Inkling NVFP4",
       "reasoning": true,
       "attachment": false,
@@ -281,7 +281,7 @@
     },
     {
       "id": "xiaomimimo/MiMo-V2.5-Pro",
-      "modelCode": "xiaomimimo/MiMo-V2.5-Pro",
+      "modelCode": "xiaomimimo/mimo-v2.5-pro",
       "name": "MiMo V2.5 Pro",
       "reasoning": true,
       "attachment": false,
@@ -297,7 +297,7 @@
     },
     {
       "id": "zai-org/GLM-5.1-FP8",
-      "modelCode": "zai-org/GLM-5.1:fp8",
+      "modelCode": "zai-org/glm-5.1:fp8",
       "name": "GLM 5.1 FP8",
       "reasoning": true,
       "attachment": false,
@@ -313,7 +313,7 @@
     },
     {
       "id": "zai-org/GLM-5.2-FP8",
-      "modelCode": "zai-org/GLM-5.2:fp8",
+      "modelCode": "zai-org/glm-5.2:fp8",
       "name": "GLM 5.2 FP8",
       "reasoning": true,
       "attachment": false,
@@ -458,7 +458,7 @@
     },
     {
       "id": "Qwen/Qwen3.6-35B-A3B-FP8",
-      "modelCode": "qwen/Qwen3.6-35B-A3B:fp8",
+      "modelCode": "qwen/qwen3.6-35b-a3b:fp8",
       "name": "Qwen3.6 35B A3B FP8",
       "reasoning": true,
       "attachment": false,

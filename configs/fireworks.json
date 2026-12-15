@@ -307,7 +307,7 @@
     },
     {
       "id": "accounts/fireworks/models/inkling",
-      "modelCode": "thinkingmachines/Inkling",
+      "modelCode": "thinkingmachines/inkling",
       "name": "Inkling",
       "reasoning": true,
       "reasoning_options": [
@@ -361,7 +361,7 @@
     },
     {
       "id": "accounts/fireworks/models/nemotron-3-ultra-nvfp4",
-      "modelCode": "nvidia/nemotron-3-ultra-550b-a55b:nvfp4",
+      "modelCode": "nvidia/nemotron-3-ultra-nvfp4",
       "name": "NVIDIA Nemotron 3 Ultra NVFP4",
       "reasoning": true,
       "reasoning_options": [
