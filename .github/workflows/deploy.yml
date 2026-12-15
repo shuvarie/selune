@@ -16,6 +16,8 @@ jobs:
       deployments: write
     steps:
       - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v7
         with:
           python-version: '3.13' 
@@ -26,7 +28,10 @@ jobs:
           python3 python/cmd/format.py
 
       - run: mkdir -p ./dist/
-      - run: python3 ./python/generate.py --output ./dist/providers.json
+      - name: Generate registry
+        env:
+          SELUNE_DEPLOY_TAG: ${{ startsWith(github.ref_name, 'deploy-') && github.ref_name || '' }}
+        run: python3 ./python/generate.py --output ./dist/providers.json
 
       - name: Deploy
         uses: cloudflare/wrangler-action@v4

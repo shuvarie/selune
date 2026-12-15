@@ -1,4 +1,4 @@
-use crate::types::Provider;
+use crate::types::{Catalog, Provider};
 use reqwest::blocking::Client as HttpClient;
 use thiserror::Error;
 
@@ -46,8 +46,8 @@ impl Client {
         self.url = url.trim_end_matches('/').to_string();
     }
 
-    /// Retrieve all available providers from the service.
-    pub fn get_providers(&self) -> Result<Vec<Provider>, ClientError> {
+    /// Retrieve the registry document from the service.
+    pub fn get_catalog(&self) -> Result<Catalog, ClientError> {
         let response = self.http.get(&self.url).send()?;
         if response.status() != 200 {
             return Err(ClientError::Status(response.status().as_u16()));
@@ -55,17 +55,36 @@ impl Client {
         Ok(response.json()?)
     }
 
-    /// Save the given providers to a local file as JSON.
-    pub fn save_to_local(&self, path: &str, providers: &[Provider]) -> Result<(), ClientError> {
-        let json = serde_json::to_string_pretty(providers)?;
+    /// Retrieve all available providers from the service.
+    pub fn get_providers(&self) -> Result<Vec<Provider>, ClientError> {
+        Ok(self.get_catalog()?.providers)
+    }
+
+    /// Save a catalog document to a local file as JSON.
+    pub fn save_catalog_to_local(&self, path: &str, catalog: &Catalog) -> Result<(), ClientError> {
+        let json = serde_json::to_string_pretty(catalog)?;
         std::fs::write(path, json)?;
         Ok(())
     }
 
-    /// Load providers from a local JSON file.
-    pub fn load_from_local(&self, path: &str) -> Result<Vec<Provider>, ClientError> {
+    /// Load a catalog document from a local JSON file.
+    pub fn load_catalog_from_local(&self, path: &str) -> Result<Catalog, ClientError> {
         let json = std::fs::read_to_string(path)?;
         Ok(serde_json::from_str(&json)?)
+    }
+
+    /// Save the given providers to a local file as JSON.
+    pub fn save_to_local(&self, path: &str, providers: &[Provider]) -> Result<(), ClientError> {
+        let catalog = Catalog {
+            deploy_tag: None,
+            providers: providers.to_vec(),
+        };
+        self.save_catalog_to_local(path, &catalog)
+    }
+
+    /// Load providers from a local JSON file.
+    pub fn load_from_local(&self, path: &str) -> Result<Vec<Provider>, ClientError> {
+        Ok(self.load_catalog_from_local(path)?.providers)
     }
 }
 

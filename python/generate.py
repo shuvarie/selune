@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Generate a static catalog.json from the provider configs in ../configs.
 
-Mirrors OpenCode's model catalog schema: a JSON array of providers. The
+The output mirrors OpenCode's model catalog schema inside a registry document:
+an object carrying the deployment's Git tag and the list of providers. The
 generated artifact is what the user hosts; the Rust client fetches it from
 CATALOG_URL.
 """
@@ -10,9 +11,13 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
+import subprocess
 import sys
 from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
 
 RE_MODEL_CODE = re.compile(
     r"^[a-z0-9]+(?:-[a-z0-9]+)*"  # org: lowercase kebab-case
@@ -21,6 +26,7 @@ RE_MODEL_CODE = re.compile(
 )
 
 RE_TIME = re.compile(r"^(?:[01][0-9]|2[0-3]):[0-5][0-9]$")
+RE_DEPLOY_TAG = re.compile(r"^deploy-[0-9]{8}-?[0-9]+$")
 
 PEAK_EXEMPTIONS = {"weekends", "holidays-cn", "holidays-us"}
 PEAK_KEYS = {"timezone", "periods", "exempt"}
@@ -34,6 +40,72 @@ REQUIRED_MODEL_FIELDS = {
     "limit",
     "cost",
 }
+
+
+def validate_deploy_tag(value: object) -> str:
+    if not isinstance(value, str) or not RE_DEPLOY_TAG.match(value):
+        raise ValueError(
+            f"invalid deploy tag {value!r}: expected a Git tag like `deploy-2026121501`"
+        )
+    return value
+
+
+def _git_deploy_tag() -> str | None:
+    commands = [
+        [
+            "git",
+            "-C",
+            str(REPO_ROOT),
+            "tag",
+            "--points-at",
+            "HEAD",
+            "--list",
+            "deploy-*",
+            "--sort=-version:refname",
+        ],
+        [
+            "git",
+            "-C",
+            str(REPO_ROOT),
+            "describe",
+            "--tags",
+            "--abbrev=0",
+            "--match",
+            "deploy-*",
+        ],
+    ]
+    for command in commands:
+        try:
+            result = subprocess.run(
+                command,
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+        except OSError:
+            return None
+        if result.returncode != 0:
+            continue
+        for line in result.stdout.splitlines():
+            value = line.strip()
+            if value:
+                return validate_deploy_tag(value)
+    return None
+
+
+def resolve_deploy_tag(explicit: str | None = None) -> str:
+    if explicit is not None:
+        return validate_deploy_tag(explicit)
+    for variable in ("SELUNE_DEPLOY_TAG", "GITHUB_REF_NAME"):
+        value = os.environ.get(variable)
+        if value and value.startswith("deploy-"):
+            return validate_deploy_tag(value)
+    value = _git_deploy_tag()
+    if value is None:
+        raise ValueError(
+            "unable to determine deploy tag: pass --deploy-tag or set SELUNE_DEPLOY_TAG"
+        )
+    return value
 
 
 def known_timezones() -> set:
@@ -155,7 +227,21 @@ def main() -> int:
         default=Path(__file__).resolve().parent.parent / "catalog.json",
         help="output catalog JSON path",
     )
+    parser.add_argument(
+        "--deploy-tag",
+        default=None,
+        help=(
+            "Git deploy tag to embed (default: SELUNE_DEPLOY_TAG,"
+            " GITHUB_REF_NAME, or the checked-out Git tag)"
+        ),
+    )
     args = parser.parse_args()
+
+    try:
+        deploy_tag = resolve_deploy_tag(args.deploy_tag)
+    except ValueError as error:
+        print(f"error: {error}", file=sys.stderr)
+        return 2
 
     providers = []
     for path in sorted(args.configs.iterdir()):
@@ -164,7 +250,11 @@ def main() -> int:
 
         providers.append(load_provider(path))
 
-    args.output.write_text(json.dumps(providers, indent=2) + "\n")
+    registry = {
+        "deploy_tag": deploy_tag,
+        "providers": providers,
+    }
+    args.output.write_text(json.dumps(registry, indent=2) + "\n")
     print(f"wrote {len(providers)} providers to {args.output}")
     return 0
 

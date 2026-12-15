@@ -1,8 +1,8 @@
 use crate::client::Client;
 use crate::embedded;
 use crate::types::{
-    AuthMethod, InferenceProvider, Model, ModelCode, ModelCodeError, PeakExemption, PeakPeriod,
-    Peaks, Provider, ProviderType, TimeOfDay,
+    AuthMethod, Catalog, InferenceProvider, Model, ModelCode, ModelCodeError, PeakExemption,
+    PeakPeriod, Peaks, Provider, ProviderType, TimeOfDay,
 };
 use chrono::{DateTime, TimeZone, Utc};
 use chrono_tz::Tz;
@@ -327,6 +327,35 @@ fn save_and_load_from_local_round_trip() {
     client.save_to_local(path, &providers).unwrap();
     let loaded = client.load_from_local(path).unwrap();
     assert_eq!(loaded, providers);
+
+    std::fs::remove_file(path).unwrap();
+}
+
+#[test]
+fn catalog_carries_deploy_tag_and_parses_legacy_arrays() {
+    let providers = embedded::all();
+    let catalog = Catalog::new("deploy-2026121501", providers.clone());
+    let json = serde_json::to_string(&catalog).unwrap();
+    assert!(json.contains("\"deploy_tag\":\"deploy-2026121501\""));
+    assert!(json.contains("\"providers\":"));
+    assert_eq!(serde_json::from_str::<Catalog>(&json).unwrap(), catalog);
+
+    let legacy = serde_json::to_string(&providers).unwrap();
+    let parsed: Catalog = serde_json::from_str(&legacy).unwrap();
+    assert_eq!(parsed.deploy_tag, None);
+    assert_eq!(parsed.providers, providers);
+}
+
+#[test]
+fn save_and_load_catalog_round_trip() {
+    let client = Client::new();
+    let catalog = Catalog::new("deploy-2026121501", embedded::all());
+    let path = std::env::temp_dir().join("selune_test_registry.json");
+    let path = path.to_str().unwrap();
+
+    client.save_catalog_to_local(path, &catalog).unwrap();
+    let loaded = client.load_catalog_from_local(path).unwrap();
+    assert_eq!(loaded, catalog);
 
     std::fs::remove_file(path).unwrap();
 }

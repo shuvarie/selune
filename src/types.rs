@@ -1,7 +1,7 @@
 use chrono::{DateTime, Datelike, NaiveDate, NaiveTime, Timelike, Utc, Weekday};
 use chrono_tz::Tz;
 use holidays2::Country;
-use serde::{Deserialize, Serialize};
+use serde::{Deserialize, Deserializer, Serialize};
 use std::fmt;
 use std::str::FromStr;
 
@@ -92,6 +92,58 @@ pub struct Provider {
     pub models: Vec<Model>,
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub default_headers: Option<std::collections::HashMap<String, String>>,
+}
+
+/// The registry document fetched from the catalog service. `deploy_tag` is the
+/// Git deployment tag that produced the registry and can be compared to tell
+/// whether a newer version is available.
+#[derive(Debug, Clone, PartialEq, Serialize)]
+pub struct Catalog {
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub deploy_tag: Option<String>,
+    pub providers: Vec<Provider>,
+}
+
+impl Catalog {
+    /// Builds a catalog document carrying a deploy tag.
+    pub fn new(deploy_tag: impl Into<String>, providers: Vec<Provider>) -> Self {
+        Self {
+            deploy_tag: Some(deploy_tag.into()),
+            providers,
+        }
+    }
+}
+
+#[derive(Deserialize)]
+#[serde(untagged)]
+enum CatalogRepr {
+    Document {
+        #[serde(default)]
+        deploy_tag: Option<String>,
+        providers: Vec<Provider>,
+    },
+    Providers(Vec<Provider>),
+}
+
+impl<'de> Deserialize<'de> for Catalog {
+    fn deserialize<D>(deserializer: D) -> Result<Self, D::Error>
+    where
+        D: Deserializer<'de>,
+    {
+        match CatalogRepr::deserialize(deserializer)? {
+            CatalogRepr::Document {
+                deploy_tag,
+                providers,
+            } => Ok(Self {
+                deploy_tag,
+                providers,
+            }),
+            CatalogRepr::Providers(providers) => Ok(Self {
+                deploy_tag: None,
+                providers,
+            }),
+        }
+    }
 }
 
 /// Extra per-model options, mirroring Catwalk's `ModelOptions`.

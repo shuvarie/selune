@@ -76,6 +76,20 @@ python3 python/model_codes.py
 python3 python/generate.py
 ```
 
+The generated registry is a JSON object carrying the deployment's Git tag and
+the provider list:
+
+```json
+{
+  "deploy_tag": "deploy-2026121501",
+  "providers": []
+}
+```
+
+`deploy_tag` is resolved from `--deploy-tag`, `SELUNE_DEPLOY_TAG`,
+`GITHUB_REF_NAME`, or the repository's `deploy-*` Git tags, and lets consumers
+compare the deployed registry against a newer version.
+
 `.github/workflows/sync.yml` does this on a schedule and opens a pull request
 with updated configs; `.github/workflows/ci.yml` runs the Python checks and the
 Rust test suite on every change.

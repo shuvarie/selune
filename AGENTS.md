@@ -12,20 +12,23 @@ JSON. This file orients AI agents (and humans) to the layout and conventions.
   schema (see https://models.opencode.ai/api.json) plus Catwalk's `Provider`
   wrapper: `Provider`, `Model`, `ModelLimit`, `ModelCost`, `ReasoningOption`,
   `ModelOptions`, `ProviderType`, `Dialect`, the `InferenceProvider` id wrapper,
-  `Peaks`/`PeakPeriod`/`PeakExemption`/`TimeOfDay`, and
+  `Peaks`/`PeakPeriod`/`PeakExemption`/`TimeOfDay`, `Catalog`, and
   `ModelCode`/`ModelCodeError`. Field names are snake_case and match the JSON
   exactly, so serde needs no per-field renames — except `modelCode` (see
   Model codes below).
 - **Client** (`src/client.rs`) — a blocking HTTP client that fetches
-  `/providers` from a base URL. The base URL is a **placeholder**
+  `/providers.json` from a base URL and decodes the registry into `Catalog`
+  (`deploy_tag` plus `providers`). The base URL is a **placeholder**
   (`DEFAULT_URL`); the user hosts the configs themselves and points the client
   at them via the `CATALOG_URL` env var or `Client::new_with_url`.
 - **Embedded catalog** (`src/embedded.rs`) — the sample provider configs in
   `configs/*.json` compiled in via `include_str!`, exposed as `embedded::all()`.
 - **Python generator** (`python/generate.py`) — reads `configs/*.json`,
-  validates each model's `modelCode`, and emits a combined `catalog.json` (a
-  JSON array of providers) that the user hosts. This is the artifact the Rust
-  client fetches.
+  validates each model's `modelCode`, and emits a combined `catalog.json`
+  (`{"deploy_tag": "deploy-YYYYMMDDNN", "providers": [...]}`) that the user
+  hosts. The deploy tag comes from `--deploy-tag`, `SELUNE_DEPLOY_TAG`,
+  `GITHUB_REF_NAME`, or the checked-out Git repository. This is the artifact
+  the Rust client fetches.
 - **Model code population** (`python/model_codes.py`) — derives and writes the
   `modelCode` field on every model in `configs/*.json`, with `--check` (validate
   only), `--dump <provider>` (preview), and org/alias/override tables for
@@ -87,6 +90,10 @@ JSON. This file orients AI agents (and humans) to the layout and conventions.
   and DST is honored. Chinese and US holidays come from the `holidays2` crate
   (2001–2030; other years are non-holidays). An explicit empty `periods` list
   on a model opts it out of the provider-wide schedule.
+- **Deploy tags.** Registry JSON carries the Git deployment tag
+  (`deploy-YYYYMMDDNN`, e.g. `deploy-2026121501`) at top level as `deploy_tag`.
+  It identifies the registry data version so consumers such as Shuvarie can
+  tell whether a newer registry is available.
 - **Optional fields** use `Option<T>` with `#[serde(default, skip_serializing_if = "Option::is_none")]`; collections use `#[serde(default, skip_serializing_if = "Vec::is_empty")]`.
 - **Errors**: `thiserror` enum (`ClientError`). Box large variants (e.g.
   `reqwest::Error`) to keep the error type small.
