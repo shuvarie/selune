@@ -20,7 +20,12 @@ jobs:
         with:
           python-version: '3.13' 
 
-      - run: mkdir ./dist/
+      - name: Validate configs
+        run: |
+          python3 python/model_codes.py --check
+          python3 python/cmd/format.py
+
+      - run: mkdir -p ./dist/
       - run: python3 ./python/generate.py --output ./dist/providers.json
 
       - name: Deploy

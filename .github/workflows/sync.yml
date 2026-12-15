@@ -1,0 +1,135 @@
+name: Sync providers
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+
+      - name: AIHubMix
+        run: python3 python/cmd/aihubmix.py
+        continue-on-error: true
+
+      - name: Atlas Cloud
+        run: python3 python/cmd/atlascloud.py
+        continue-on-error: true
+        env:
+          ATLASCLOUD_API_KEY: ${{ secrets.ATLASCLOUD_API_KEY }}
+
+      - name: Avian
+        run: python3 python/cmd/avian.py
+        continue-on-error: true
+
+      - name: Baseten
+        run: python3 python/cmd/baseten.py
+        continue-on-error: true
+        env:
+          BASETEN_API_KEY: ${{ secrets.BASETEN_API_KEY }}
+
+      - name: Chutes
+        run: python3 python/cmd/chutes.py
+        continue-on-error: true
+
+      - name: GitHub Copilot
+        run: python3 python/cmd/copilot.py
+        continue-on-error: true
+        env:
+          COPILOT_TOKEN: ${{ secrets.COPILOT_TOKEN }}
+
+      - name: Cortecs
+        run: python3 python/cmd/cortecs.py
+        continue-on-error: true
+
+      - name: Groq
+        run: python3 python/cmd/groq.py
+        continue-on-error: true
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+
+      - name: Hugging Face
+        run: python3 python/cmd/huggingface.py
+        continue-on-error: true
+
+      - name: Charm Hyper
+        run: python3 python/cmd/hyper.py
+        continue-on-error: true
+
+      - name: io.net
+        run: python3 python/cmd/ionet.py
+        continue-on-error: true
+
+      - name: Nebius Token Factory
+        run: python3 python/cmd/nebius.py
+        continue-on-error: true
+        env:
+          NEBIUS_API_KEY: ${{ secrets.NEBIUS_API_KEY }}
+
+      - name: Neuralwatt
+        run: python3 python/cmd/neuralwatt.py
+        continue-on-error: true
+
+      - name: OpenCode Go
+        run: python3 python/cmd/opencode-go.py
+        continue-on-error: true
+
+      - name: OpenCode Zen
+        run: python3 python/cmd/opencode-zen.py
+        continue-on-error: true
+        env:
+          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+
+      - name: OpenRouter
+        run: python3 python/cmd/openrouter.py
+        continue-on-error: true
+
+      - name: Synthetic
+        run: python3 python/cmd/synthetic.py
+        continue-on-error: true
+
+      - name: Venice AI
+        run: python3 python/cmd/venice.py
+        continue-on-error: true
+        env:
+          VENICE_API_KEY: ${{ secrets.VENICE_API_KEY }}
+
+      - name: Vercel
+        run: python3 python/cmd/vercel.py
+        continue-on-error: true
+
+      - name: xAI
+        run: python3 python/cmd/xai.py
+        continue-on-error: true
+        env:
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+
+      - name: Format configs
+        run: python3 python/cmd/format.py
+
+      - name: Update model codes
+        run: python3 python/model_codes.py
+
+      - name: Validate catalog
+        run: |
+          mkdir -p ./dist
+          python3 python/generate.py --output ./dist/providers.json
+
+      - name: Create pull request
+        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1
+        with:
+          title: "chore(registry): sync providers"
+          body: "Automated provider sync from the upstream APIs."
+          author: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
+          commit-message: "chore(registry): sync providers"
+          branch: sync-providers

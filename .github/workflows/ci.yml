@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+
+      - name: Test generator helpers
+        run: python3 -m unittest discover -s python/tests -v
+
+      - name: Validate model codes
+        run: python3 python/model_codes.py --check
+
+      - name: Check config formatting
+        run: |
+          python3 python/cmd/format.py
+          git diff --exit-code
+
+      - name: Generate catalog
+        run: |
+          mkdir -p ./dist
+          python3 python/generate.py --output ./dist/providers.json
+
+  rust:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Check formatting
+        run: cargo fmt --check
+
+      - name: Lint
+        run: cargo clippy --all-targets -- -D warnings
+
+      - name: Test
+        run: cargo test

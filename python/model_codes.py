@@ -200,6 +200,11 @@ FAMILY = [
     ("interfaze", "interfaze", False),
     ("relace", "relace", False),
     ("sakana", "sakana", False),
+    ("orion", "substrate-ai", False),
+    ("kolibri", "aleph-alpha", False),
+    ("ergo", "amazon", False),
+    ("veo", "google", False),
+    ("sonic", "cartesia", False),
     ("big-pickle", "opencode", False),
     ("ox-", "ox", False),
     ("agnes", "agnes", False),
@@ -240,6 +245,11 @@ DEFAULT_ORG = {
     "alibaba-sg": "qwen",
     "alibaba-us": "qwen",
     "venice": "venice",
+    "hyper": "charm",
+    "synthetic": "synthetic",
+    "opencode-go": "opencode",
+    "opencode-zen": "opencode",
+    "neuralwatt": "neuralwatt",
 }
 
 # Serving qualifiers stripped into the variant when the base model exists.
@@ -381,6 +391,11 @@ OVERRIDES = {
     ("aihubmix", "kat-dev"): ("kwaipilot", "kat-dev", None),
     ("aihubmix", "auto"): ("aihubmix", "auto", None),
     ("opencode-zen", "big-pickle"): ("opencode", "big-pickle", None),
+    ("opencode-go", "beam-contributor"): (
+        "reflection",
+        "Beam-1.0-501b-a23b",
+        None,
+    ),
     ("groq", "allam-2-7b"): ("sdaia", "allam-2-7b", None),
     ("venice", "venice-uncensored-1-2"): ("venice", "venice-uncensored", "1-2"),
     ("venice", "venice-uncensored-role-play"): ("venice", "venice-uncensored", "role-play"),
@@ -465,7 +480,7 @@ def decode(provider: str, mid: str) -> tuple[str | None, str, list[str]]:
     if provider == "synthetic":
         if mid.startswith("hf:"):
             return (*split_org_model(mid[len("hf:") :]), [])
-        return None, mid, []
+        return "synthetic", mid.replace(":", "-"), []
     if provider == "ollama-cloud":
         body, sep, tag = mid.partition(":")
         if sep:

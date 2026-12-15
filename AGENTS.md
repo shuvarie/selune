@@ -30,6 +30,19 @@ JSON. This file orients AI agents (and humans) to the layout and conventions.
   `modelCode` field on every model in `configs/*.json`, with `--check` (validate
   only), `--dump <provider>` (preview), and org/alias/override tables for
   ambiguous ids.
+- **Provider generators** (`python/cmd/*.py`, helpers in `python/selune/`) —
+  one Python command per upstream API, modeled after Catwalk's `cmd/*` Go
+  programs. Each fetches the provider API, builds OpenCode-schema models (with
+  models.dev enrichment where available), preserves repository-managed fields
+  such as `peaks`, assigns `modelCode` via the same rules as
+  `python/model_codes.py`, validates the result with `python/generate.py`, and
+  writes `configs/<id>.json`. `python/cmd/format.py` canonicalizes config JSON;
+  `python/cmd/all.py` runs every generator followed by format, model codes, and
+  validation.
+- **CI** (`.github/workflows/`) — `ci.yml` runs Python tests/config checks and
+  Rust fmt/clippy/test; `sync.yml` runs every generator on a 6-hour schedule
+  (and on manual dispatch) and opens a pull request with updated configs;
+  `deploy.yml` publishes the generated catalog.
 
 ## Conventions
 
@@ -88,17 +101,48 @@ cargo build
 cargo test
 cargo clippy --all-targets
 cargo fmt --check
+python3 -m unittest discover -s python/tests
+python3 python/model_codes.py --check
+python3 python/generate.py --output ./dist/providers.json
 ```
+
+## Generating configs
+
+Run a single provider generator (pass `--dry-run` to inspect its output without
+writing, or `--configs <dir>` to target another config directory):
+
+```sh
+python3 python/cmd/openrouter.py
+python3 python/cmd/hyper.py --dry-run
+```
+
+Run the whole generated set and refresh derived artifacts:
+
+```sh
+python3 python/cmd/all.py
+python3 python/cmd/format.py
+python3 python/model_codes.py
+python3 python/generate.py
+```
+
+Generators that need credentials read them from the environment (see the
+corresponding `python/cmd/<id>.py` and `.github/workflows/sync.yml`). If
+models.dev is unreachable, enrichment is skipped and the command falls back to
+the upstream API data; set `SELUNE_MODELS_DEV=0` to disable it explicitly.
 
 ## Adding a provider config
 
-1. Add `configs/<id>.json` in OpenCode model format (Catwalk provider wrapper,
-   see `configs/anthropic.json`). Every model needs a `modelCode` (run
-   `python3 python/model_codes.py` to derive missing ones).
-2. Add it to `src/embedded.rs` (`include_str!` + the `all()` array) and to the
-   `ORDER` list in `python/generate.py`.
-3. Add a test in `src/tests.rs` if it exercises new behavior.
-4. Regenerate the hosted artifact: `python3 python/generate.py`.
+1. If the provider has an upstream models API, add a generator command at
+   `python/cmd/<id>.py` (use an existing command and `python/selune/` helpers as
+   a template) and add it to `.github/workflows/sync.yml` and
+   `python/cmd/all.py`. Otherwise add `configs/<id>.json` by hand in OpenCode
+   model format (Catwalk provider wrapper, see `configs/anthropic.json`).
+2. Run `python3 python/cmd/<id>.py` (or `python3 python/model_codes.py`) so every
+   model gets a `modelCode`; unresolved ids are reported as flags and handled in
+   the org/family/override tables in `python/model_codes.py`.
+3. Add the config to `src/embedded.rs` (`include_str!` + the `all()` array).
+4. Add a test in `src/tests.rs` or `python/tests/` if it exercises new behavior.
+5. Regenerate the hosted artifact: `python3 python/generate.py`.
 
 ## Hosting
 
