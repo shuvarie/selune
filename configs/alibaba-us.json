@@ -10,7 +10,7 @@
   "models": [
     {
       "id": "deepseek-v4-pro-us",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Pro:us",
+      "modelCode": "deepseek-ai/deepseek-v4-pro:us",
       "name": "DeepSeek-V4-Pro",
       "reasoning": true,
       "reasoning_options": [
@@ -36,7 +36,7 @@
     },
     {
       "id": "deepseek-v4-flash-us",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Flash:us",
+      "modelCode": "deepseek-ai/deepseek-v4-flash:us",
       "name": "DeepSeek-V4-Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -62,7 +62,7 @@
     },
     {
       "id": "glm-5.2",
-      "modelCode": "zai-org/GLM-5.2",
+      "modelCode": "zai-org/glm-5.2",
       "name": "GLM 5.2",
       "reasoning": true,
       "reasoning_options": [

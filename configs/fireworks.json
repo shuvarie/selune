@@ -307,7 +307,7 @@
     },
     {
       "id": "accounts/fireworks/models/inkling",
-      "modelCode": "thinkingmachines/Inkling",
+      "modelCode": "thinkingmachines/inkling",
       "name": "Inkling",
       "reasoning": true,
       "reasoning_options": [

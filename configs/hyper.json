@@ -5,11 +5,91 @@
   "api_endpoint": "https://hyper.charm.land/v1",
   "type": "openai-compat",
   "doc": "https://hyper.charm.land",
+  "default_large_model_id": "prism",
+  "default_small_model_id": "prism-flash",
   "models": [
     {
-      "id": "inkling",
-      "modelCode": "thinkingmachines/Inkling",
-      "name": "Inkling",
+      "id": "deepseek-v4-pro-0813",
+      "modelCode": "deepseek-ai/DeepSeek-V4-Pro-0813",
+      "name": "DeepSeek V4 Pro 0813",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 1000000,
+        "output": 262144
+      },
+      "cost": {
+        "input": 1.437216,
+        "output": 4.311648,
+        "cache_read": 0.047907
+      }
+    },
+    {
+      "id": "deepseek-v4.1-flash-1017",
+      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "name": "DeepSeek V4.1 Flash 1017",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1000000,
+        "output": 262144
+      },
+      "cost": {
+        "input": 0.33,
+        "output": 1.31,
+        "cache_read": 0.03
+      }
+    },
+    {
+      "id": "deepseek-v4.1-flash-1017-economy",
+      "modelCode": "deepseek-ai/deepseek-v4.1-flash-1017-economy",
+      "name": "DeepSeek V4.1 Flash 1017 (Economy)",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1000000,
+        "output": 384000
+      },
+      "cost": {
+        "input": 0.2,
+        "output": 0.6,
+        "cache_read": 0.01
+      }
+    },
+    {
+      "id": "ergo-1.0",
+      "modelCode": "amazon/ergo-1.0",
+      "name": "Ergo 1.0",
       "reasoning": true,
       "reasoning_options": [
         {
@@ -17,51 +97,131 @@
           "values": [
             "low",
             "medium",
-            "high"
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "cost": {
+        "input": 1.1,
+        "output": 3.25,
+        "cache_read": 0.035
+      }
+    },
+    {
+      "id": "glm-5.3-flash-economy",
+      "modelCode": "zai-org/glm-5.3-flash-economy",
+      "name": "GLM 5.3 Flash (Economy)",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
           ]
         }
       ],
       "attachment": true,
       "limit": {
         "context": 1048576,
-        "output": 65536
+        "output": 131072
       },
       "cost": {
-        "input": 1.0888,
-        "output": 4.40964,
-        "cache_read": 0.185096
+        "input": 0.065,
+        "output": 0.21,
+        "cache_read": 0.0125
       }
     },
     {
-      "id": "kimi-k2.7-code",
-      "modelCode": "moonshotai/Kimi-K2.7-Code",
-      "name": "Kimi K2.7 Code",
+      "id": "glm-5.3",
+      "modelCode": "zai-org/GLM-5.3",
+      "name": "GLM-5.3",
       "reasoning": true,
       "reasoning_options": [
         {
           "type": "effort",
           "values": [
             "low",
-            "medium",
-            "high"
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "cost": {
+        "input": 1.52432,
+        "output": 4.79072,
+        "cache_read": 0.283088
+      }
+    },
+    {
+      "id": "glm-5.3-flash",
+      "modelCode": "zai-org/GLM-5.3-Flash",
+      "name": "GLM-5.3-Flash",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
           ]
         }
       ],
       "attachment": true,
       "limit": {
-        "context": 256000,
-        "output": 16000
+        "context": 1048576,
+        "output": 131072
       },
       "cost": {
-        "input": 1.03436,
-        "output": 4.3552,
-        "cache_read": 0.206872
+        "input": 0.16332,
+        "output": 0.5444,
+        "cache_read": 0.031575
       }
     },
     {
-      "id": "gemma-4-26b-a4b-it",
-      "modelCode": "google/gemma-4-26B-A4B-it",
-      "name": "Gemma 4 26B A4B IT",
+      "id": "glm-5.4",
+      "modelCode": "zai-org/glm-5.4",
+      "name": "GLM-5.4",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048576,
+        "output": 128000
+      },
+      "cost": {
+        "input": 1.7,
+        "output": 5,
+        "cache_read": 0.16
+      }
+    },
+    {
+      "id": "gpt-oss-120b",
+      "modelCode": "openai/gpt-oss-120b",
+      "name": "GPT OSS 120B",
       "reasoning": true,
       "reasoning_options": [
         {
@@ -73,6 +233,22 @@
           ]
         }
       ],
+      "attachment": false,
+      "limit": {
+        "context": 131072,
+        "output": 13107
+      },
+      "cost": {
+        "input": 0.178,
+        "output": 0.68,
+        "cache_read": 0.089
+      }
+    },
+    {
+      "id": "gemma-4-26b-a4b-it",
+      "modelCode": "google/gemma-4-26b-a4b-it",
+      "name": "Gemma 4 26B A4B IT",
+      "reasoning": true,
       "attachment": false,
       "limit": {
         "context": 256000,
@@ -82,34 +258,6 @@
         "input": 0.098,
         "output": 0.334,
         "cache_read": 0.049
-      }
-    },
-    {
-      "id": "qwen3.7-max",
-      "modelCode": "qwen/qwen3.7-max",
-      "name": "Qwen3.7 Max",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "minimal",
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": false,
-      "limit": {
-        "context": 1000000,
-        "output": 64000
-      },
-      "cost": {
-        "input": 2.5,
-        "output": 7.5,
-        "cache_read": 0.5
       }
     },
     {
@@ -165,9 +313,9 @@
       }
     },
     {
-      "id": "deepseek-v4-pro-0813",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Pro-0813",
-      "name": "DeepSeek V4 Pro 0813",
+      "id": "kimi-k3.1-pro-economy",
+      "modelCode": "moonshotai/kimi-k3.1-pro-economy",
+      "name": "Kimi K3.1 Pro (Economy)",
       "reasoning": true,
       "reasoning_options": [
         {
@@ -179,15 +327,15 @@
           ]
         }
       ],
-      "attachment": false,
+      "attachment": true,
       "limit": {
-        "context": 1000000,
-        "output": 262144
+        "context": 1048576,
+        "output": 131072
       },
       "cost": {
-        "input": 1.437216,
-        "output": 4.311648,
-        "cache_read": 0.047907
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15
       }
     },
     {
@@ -217,9 +365,9 @@
       }
     },
     {
-      "id": "minimax-m2.7",
-      "modelCode": "minimaxai/MiniMax-M2.7",
-      "name": "MiniMax-M2.7",
+      "id": "muse-spark-open",
+      "modelCode": "meta-llama/muse-spark-open",
+      "name": "Muse Spark Open",
       "reasoning": true,
       "reasoning_options": [
         {
@@ -227,183 +375,95 @@
           "values": [
             "low",
             "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": false,
-      "limit": {
-        "context": 262100,
-        "output": 6553
-      },
-      "cost": {
-        "input": 0.484,
-        "output": 1.852,
-        "cache_read": 0.242
-      }
-    },
-    {
-      "id": "qwen3.8-max",
-      "modelCode": "qwen/qwen3.8-max",
-      "name": "Qwen3.8 Max Preview",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "minimal",
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 1000000,
-        "output": 65536
-      },
-      "cost": {
-        "input": 2,
-        "output": 6,
-        "cache_read": 0.25
-      }
-    },
-    {
-      "id": "qwen3.7-plus",
-      "modelCode": "qwen/qwen3.7-plus",
-      "name": "Qwen3.7 Plus",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "minimal",
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 1000000,
-        "output": 64000
-      },
-      "cost": {
-        "input": 1.2,
-        "output": 4.8,
-        "cache_read": 0.24
-      }
-    },
-    {
-      "id": "gpt-oss-120b",
-      "modelCode": "openai/gpt-oss-120b",
-      "name": "GPT OSS 120B",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": false,
-      "limit": {
-        "context": 131072,
-        "output": 13107
-      },
-      "cost": {
-        "input": 0.178,
-        "output": 0.68,
-        "cache_read": 0.089
-      }
-    },
-    {
-      "id": "qwen3.7-flash",
-      "modelCode": "qwen/qwen3.7-flash",
-      "name": "Qwen3.7 Flash",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "minimal",
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 1000000,
-        "output": 64000,
-        "input": 991808
-      },
-      "cost": {
-        "input": 0.2,
-        "output": 0.8,
-        "cache_read": 0.04
-      }
-    },
-    {
-      "id": "qwen3.8-flash",
-      "modelCode": "qwen/qwen3.8-flash",
-      "name": "Qwen3.8 Flash",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "minimal",
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 1000000,
-        "output": 128000
-      },
-      "cost": {
-        "input": 0.15,
-        "output": 0.47,
-        "cache_read": 0.016
-      }
-    },
-    {
-      "id": "glm-5.2",
-      "modelCode": "zai-org/GLM-5.2",
-      "name": "GLM-5.2",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
             "high",
             "xhigh"
           ]
         }
       ],
+      "attachment": true,
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "cost": {
+        "input": 1.4,
+        "output": 4.65,
+        "cache_read": 0.17
+      }
+    },
+    {
+      "id": "prism",
+      "modelCode": "charm/prism",
+      "name": "Prism",
+      "reasoning": false,
+      "attachment": true,
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "cost": {
+        "input": 2.2,
+        "output": 11,
+        "cache_read": 0.22
+      }
+    },
+    {
+      "id": "prism-core",
+      "modelCode": "charm/prism-core",
+      "name": "Prism Core",
+      "reasoning": false,
+      "attachment": true,
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "cost": {
+        "input": 1.7,
+        "output": 5,
+        "cache_read": 0.16
+      }
+    },
+    {
+      "id": "prism-flash",
+      "modelCode": "charm/prism-flash",
+      "name": "Prism Flash",
+      "reasoning": false,
+      "attachment": true,
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "cost": {
+        "input": 0.33,
+        "output": 1.31,
+        "cache_read": 0.03
+      }
+    },
+    {
+      "id": "qwen3.8-2.4t-a95b",
+      "modelCode": "qwen/Qwen3.8-2.4T-A95B",
+      "name": "Qwen3.8 2.4T A95B",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
       "attachment": false,
       "limit": {
         "context": 1000000,
-        "output": 32768
+        "output": 128000
       },
       "cost": {
-        "input": 1.52432,
-        "output": 4.79072,
-        "cache_read": 0.152432
+        "input": 2,
+        "output": 6,
+        "cache_read": 0.25
       }
     },
     {
@@ -435,40 +495,15 @@
       }
     },
     {
-      "id": "deepseek-v4-flash-0731",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "name": "DeepSeek V4 Flash 0731",
+      "id": "qwen3.8-flash",
+      "modelCode": "qwen/qwen3.8-flash",
+      "name": "Qwen3.8 Flash",
       "reasoning": true,
       "reasoning_options": [
         {
           "type": "effort",
           "values": [
-            "low",
-            "high",
-            "max"
-          ]
-        }
-      ],
-      "attachment": false,
-      "limit": {
-        "context": 1000000,
-        "output": 384000
-      },
-      "cost": {
-        "input": 0.44,
-        "output": 1.32,
-        "cache_read": 0.044
-      }
-    },
-    {
-      "id": "qwen3.8-2.4t-a95b",
-      "modelCode": "qwen/Qwen3.8-2.4T-A95B",
-      "name": "Qwen3.8 2.4T A95B",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
+            "none",
             "minimal",
             "low",
             "medium",
@@ -476,10 +511,38 @@
           ]
         }
       ],
-      "attachment": false,
+      "attachment": true,
       "limit": {
         "context": 1000000,
         "output": 128000
+      },
+      "cost": {
+        "input": 0.15,
+        "output": 0.47,
+        "cache_read": 0.016
+      }
+    },
+    {
+      "id": "qwen3.8-max",
+      "modelCode": "qwen/qwen3.8-max",
+      "name": "Qwen3.8 Max Preview",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1000000,
+        "output": 65536
       },
       "cost": {
         "input": 2,
@@ -488,40 +551,15 @@
       }
     },
     {
-      "id": "deepseek-v4.1-flash-1017",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-      "name": "DeepSeek V4.1 Flash 1017",
+      "id": "qwen4-35b-a3b",
+      "modelCode": "qwen/Qwen4-35B-A3B",
+      "name": "Qwen4 35B-A3B",
       "reasoning": true,
       "reasoning_options": [
         {
           "type": "effort",
           "values": [
-            "low",
-            "high",
-            "max"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 1048576,
-        "output": 262144
-      },
-      "cost": {
-        "input": 0.33,
-        "output": 1.31,
-        "cache_read": 0.03
-      }
-    },
-    {
-      "id": "deepseek-v4.1-flash",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash",
-      "name": "DeepSeek V4.1 Flash",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
+            "none",
             "low",
             "high",
             "xhigh"
@@ -530,107 +568,40 @@
       ],
       "attachment": true,
       "limit": {
-        "context": 1048576,
-        "output": 262144
+        "context": 1000000,
+        "output": 256000
       },
       "cost": {
-        "input": 0.33,
-        "output": 1.31,
-        "cache_read": 0.03
+        "input": 0.1,
+        "output": 0.4,
+        "cache_read": 0.003
       }
     },
     {
-      "id": "glm-5.3",
-      "modelCode": "zai-org/GLM-5.3",
-      "name": "GLM-5.3",
+      "id": "qwen4-max",
+      "modelCode": "qwen/Qwen4-Max",
+      "name": "Qwen4 Max",
       "reasoning": true,
       "reasoning_options": [
         {
           "type": "effort",
           "values": [
+            "none",
             "low",
             "high",
-            "max"
+            "xhigh"
           ]
         }
       ],
-      "attachment": false,
+      "attachment": true,
       "limit": {
         "context": 1000000,
         "output": 128000
       },
       "cost": {
-        "input": 1.52432,
-        "output": 4.79072,
-        "cache_read": 0.283088
-      }
-    },
-    {
-      "id": "glm-5.4",
-      "modelCode": "zai-org/GLM-5.4",
-      "name": "GLM-5.4",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "high",
-            "max"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 1048576,
-        "output": 128000
-      },
-      "cost": {
-        "input": 1.7,
-        "output": 5,
-        "cache_read": 0.16
-      }
-    },
-    {
-      "id": "glm-5.3-flash",
-      "modelCode": "zai-org/GLM-5.3-Flash",
-      "name": "GLM-5.3-Flash",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "high",
-            "max"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 1048576,
-        "output": 131072
-      },
-      "cost": {
-        "input": 0.16332,
-        "output": 0.5444,
-        "cache_read": 0.031575
-      }
-    },
-    {
-      "id": "kimi-k2-thinking",
-      "modelCode": "moonshotai/Kimi-K2-Thinking",
-      "name": "Kimi K2 Thinking",
-      "reasoning": true,
-      "attachment": false,
-      "limit": {
-        "context": 262144,
-        "output": 26214
-      },
-      "cost": {
-        "input": 0.6,
-        "output": 2.5,
-        "cache_read": 0.3
+        "input": 1.5,
+        "output": 4.5,
+        "cache_read": 0.075
       }
     }
   ]

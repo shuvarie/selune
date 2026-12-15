@@ -37,7 +37,7 @@
     },
     {
       "id": "glm-5.4",
-      "modelCode": "zai-org/GLM-5.4",
+      "modelCode": "zai-org/glm-5.4",
       "name": "GLM-5.4",
       "reasoning": true,
       "attachment": true,

@@ -256,7 +256,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4-Pro",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Pro",
+      "modelCode": "deepseek-ai/deepseek-v4-pro",
       "name": "DeepSeek V4 Pro",
       "reasoning": true,
       "reasoning_options": [
@@ -328,7 +328,7 @@
     },
     {
       "id": "zai-org/GLM-5.2",
-      "modelCode": "zai-org/GLM-5.2",
+      "modelCode": "zai-org/glm-5.2",
       "name": "GLM-5.2",
       "reasoning": true,
       "reasoning_options": [
@@ -379,7 +379,7 @@
     },
     {
       "id": "zai-org/GLM-5.4",
-      "modelCode": "zai-org/GLM-5.4",
+      "modelCode": "zai-org/glm-5.4",
       "name": "GLM-5.4",
       "reasoning": true,
       "reasoning_options": [
@@ -431,7 +431,7 @@
     },
     {
       "id": "moonshotai/Kimi-K2.7-Code",
-      "modelCode": "moonshotai/Kimi-K2.7-Code",
+      "modelCode": "moonshotai/kimi-k2.7-code",
       "name": "Kimi K2.7 Code",
       "reasoning": true,
       "attachment": false,
