@@ -64,6 +64,12 @@ def _oauth_token() -> str:
     return os.environ.get("COPILOT_TOKEN", "").strip() or _token_from_disk()
 
 
+def _skip_reason() -> str | None:
+    if _oauth_token():
+        return None
+    return "COPILOT_TOKEN is not set and no local Copilot token was found"
+
+
 def fetch_models() -> dict[str, Any]:
     oauth_token = _oauth_token()
     if not oauth_token:
@@ -156,7 +162,7 @@ def build(payload: dict[str, Any]) -> dict[str, Any]:
 
 
 def main() -> int:
-    return run("copilot", fetch_models, build)
+    return run("copilot", fetch_models, build, skip_reason=_skip_reason)
 
 
 if __name__ == "__main__":

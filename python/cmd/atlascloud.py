@@ -12,6 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from selune import (  # noqa: E402
     ModelsDev,
     cost,
+    env_guard,
     fetch_json,
     model,
     round_cost,
@@ -147,7 +148,12 @@ def build(payload: dict[str, Any]) -> dict[str, Any]:
 
 
 def main() -> int:
-    return run("atlascloud", fetch_models, build)
+    return run(
+        "atlascloud",
+        fetch_models,
+        build,
+        skip_reason=env_guard("ATLASCLOUD_API_KEY"),
+    )
 
 
 if __name__ == "__main__":

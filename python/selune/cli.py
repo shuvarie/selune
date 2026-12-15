@@ -15,6 +15,8 @@ def run(
     provider_id: str,
     fetch: Callable[[], Any],
     build: Callable[[Any], dict[str, Any]],
+    *,
+    skip_reason: Callable[[], str | None] | None = None,
 ) -> int:
     """Run a provider generator: fetch, build, and write configs/<id>.json."""
     parser = argparse.ArgumentParser(
@@ -33,6 +35,12 @@ def run(
         help="print the generated provider JSON instead of writing it",
     )
     args = parser.parse_args()
+
+    if skip_reason is not None:
+        reason = skip_reason()
+        if reason:
+            print(f"skipped {provider_id}: {reason}; keeping existing config")
+            return 0
 
     try:
         data = build(fetch())

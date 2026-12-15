@@ -13,6 +13,7 @@ from selune import (  # noqa: E402
     FetchError,
     ModelsDev,
     cost,
+    env_guard,
     fetch_json,
     model,
     reasoning_options,
@@ -133,7 +134,12 @@ def build(payload: dict[str, Any]) -> dict[str, Any]:
 
 
 def main() -> int:
-    return run("baseten", fetch_models, build)
+    return run(
+        "baseten",
+        fetch_models,
+        build,
+        skip_reason=env_guard("BASETEN_API_KEY"),
+    )
 
 
 if __name__ == "__main__":

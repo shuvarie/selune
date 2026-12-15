@@ -133,12 +133,12 @@ python3 python/generate.py
 ```
 
 Generators that need credentials read them from the environment (see the
-corresponding `python/cmd/<id>.py` and `.github/workflows/sync.yml`). If
-models.dev is unreachable, enrichment is skipped and the command falls back to
-the upstream API data; set `SELUNE_MODELS_DEV=0` to disable it explicitly.
-
-xAI (`configs/xai.json`) is maintained manually: its API requires a private
-`XAI_API_KEY`, so there is no generator command for it.
+corresponding `python/cmd/<id>.py` and `.github/workflows/sync.yml`). When a
+required credential is missing, the generator skips itself and leaves the
+existing `configs/<id>.json` untouched, so those configs can be maintained by
+hand as a fallback. If models.dev is unreachable, enrichment is skipped and
+the command falls back to the upstream API data; set `SELUNE_MODELS_DEV=0` to
+disable it explicitly.
 
 ## Adding a provider config
 

@@ -31,6 +31,7 @@ GENERATORS = [
     "synthetic",
     "venice",
     "vercel",
+    "xai",
 ]
 
 

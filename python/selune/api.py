@@ -6,7 +6,7 @@ import json
 import os
 import urllib.error
 import urllib.request
-from typing import Any
+from typing import Any, Callable
 
 USER_AGENT = "Selune-Client/1.0"
 
@@ -16,10 +16,24 @@ class FetchError(RuntimeError):
 
 
 def require_env(name: str) -> str:
-    value = os.environ.get(name, "").strip()
-    if not value:
+    if not has_env(name):
         raise FetchError(f"{name} environment variable is not set")
-    return value
+    return os.environ[name].strip()
+
+
+def has_env(name: str) -> bool:
+    value = os.environ.get(name, "").strip()
+    return bool(value) and not value.startswith("$")
+
+
+def env_guard(*names: str) -> Callable[[], str | None]:
+    def check() -> str | None:
+        missing = [name for name in names if not has_env(name)]
+        if missing:
+            return f"{', '.join(missing)} is not set"
+        return None
+
+    return check
 
 
 def fetch_json(

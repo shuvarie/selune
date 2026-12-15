@@ -9,8 +9,17 @@ from unittest import mock
 PYTHON_DIR = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(PYTHON_DIR))
 
-from selune import ModelsDev, clean_reasoning_options, cost, model, reasoning_options
+from selune import (
+    ModelsDev,
+    clean_reasoning_options,
+    cost,
+    env_guard,
+    has_env,
+    model,
+    reasoning_options,
+)
 from selune import modelsdev as modelsdev_module
+from selune.cli import run as run_command
 from selune.provider import write_provider
 
 
@@ -82,6 +91,20 @@ class ConfigHelpersTest(unittest.TestCase):
                 {"type": "budget_tokens", "min": 1024},
             ],
         )
+
+    def test_env_guard_reports_missing_credentials(self) -> None:
+        with mock.patch.dict("os.environ", {}, clear=True):
+            self.assertFalse(has_env("SELUNE_MISSING_KEY"))
+            self.assertEqual(
+                env_guard("SELUNE_MISSING_KEY")(),
+                "SELUNE_MISSING_KEY is not set",
+            )
+        with mock.patch.dict("os.environ", {"KEY": "$PLACEHOLDER"}, clear=True):
+            self.assertFalse(has_env("KEY"))
+            self.assertIsNotNone(env_guard("KEY")())
+        with mock.patch.dict("os.environ", {"KEY": "secret"}, clear=True):
+            self.assertTrue(has_env("KEY"))
+            self.assertIsNone(env_guard("KEY")())
 
 
 class ModelsDevTest(unittest.TestCase):
@@ -179,6 +202,31 @@ class WriteProviderTest(unittest.TestCase):
                 existing["models"][0]["peaks"],
             )
             self.assertEqual(written_model["cost"], {})
+
+    def test_run_skips_without_touching_existing_config(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            configs = Path(temporary)
+            existing = configs / "demo.json"
+            existing.write_text('{"id": "demo"}')
+            before = existing.read_text()
+            fetch = mock.Mock(side_effect=AssertionError("must not fetch"))
+            build = mock.Mock(side_effect=AssertionError("must not build"))
+
+            with mock.patch(
+                "sys.argv",
+                ["demo.py", "--configs", str(configs)],
+            ):
+                code = run_command(
+                    "demo",
+                    fetch,
+                    build,
+                    skip_reason=lambda: "DEMO_KEY is not set",
+                )
+
+            self.assertEqual(code, 0)
+            self.assertEqual(existing.read_text(), before)
+            fetch.assert_not_called()
+            build.assert_not_called()
 
 
 class GeneratorBuildTest(OfflineTestCase):
@@ -368,6 +416,34 @@ class GeneratorBuildTest(OfflineTestCase):
         entry = data["models"][0]
         self.assertEqual(entry["cost"], {"input": 1.0, "output": 2.0, "cache_read": 0.5})
         self.assertTrue(entry["attachment"])
+
+    def test_xai_alias_and_pricing(self) -> None:
+        module = _load_command("xai")
+        payload = {
+            "models": [
+                {
+                    "id": "grok-4.5-full",
+                    "aliases": ["grok-4.5"],
+                    "input_modalities": ["text", "image"],
+                    "prompt_text_token_price": 12500,
+                    "completion_text_token_price": 25000,
+                    "cached_prompt_text_token_price": 2000,
+                },
+                {
+                    "id": "grok-4.5-multi-agent",
+                    "aliases": [],
+                    "input_modalities": ["text"],
+                    "prompt_text_token_price": 0,
+                    "completion_text_token_price": 0,
+                    "cached_prompt_text_token_price": 0,
+                },
+            ]
+        }
+        data = module.build(payload)
+        self.assertEqual([item["id"] for item in data["models"]], ["grok-4.5"])
+        entry = data["models"][0]
+        self.assertEqual(entry["cost"], {"input": 1.25, "output": 2.5, "cache_read": 0.2})
+        self.assertEqual(entry["limit"]["context"], 500000)
 
     def test_synthetic_overrides_features(self) -> None:
         module = _load_command("synthetic")

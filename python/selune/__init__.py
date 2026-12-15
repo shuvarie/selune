@@ -1,6 +1,6 @@
 """Helpers shared by Selune's provider generation commands."""
 
-from .api import FetchError, fetch_json, require_env
+from .api import FetchError, env_guard, fetch_json, has_env, require_env
 from .cli import run
 from .config import (
     clean_reasoning_options,
@@ -19,7 +19,9 @@ __all__ = [
     "clean_reasoning_options",
     "cost",
     "default_configs_dir",
+    "env_guard",
     "fetch_json",
+    "has_env",
     "model",
     "reasoning_options",
     "require_env",
