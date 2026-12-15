@@ -272,7 +272,7 @@
     },
     {
       "id": "inkling-2-small:cloud",
-      "modelCode": "thinkingmachines/Inkling-2-Small:cloud",
+      "modelCode": "thinkingmachines/Inkling-2-Small",
       "name": "Inkling 2 Small",
       "reasoning": true,
       "reasoning_options": [

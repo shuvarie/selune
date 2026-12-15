@@ -418,8 +418,8 @@ OVERRIDES = {
         "fp8",
     ),
     ("cortecs", "cosmos3-super-reasoner"): ("nvidia", "cosmos3-super-reasoner", None),    ("chutes", "google/gemma-4-31B-turbo-TEE"): ("google", "gemma-4-31B-turbo", "tee"),
-    ("ollama-cloud", "mistral-large-3:675b"): ("mistralai", "mistral-large-3", "675b"),
-    ("ollama-cloud", "qwen3.5:397b"): ("qwen", "Qwen3.5-397B-A17B", None),
+    ("ollama-cloud", "mistral-large-3:675b-cloud"): ("mistralai", "mistral-large-3", "675b"),
+    ("ollama-cloud", "qwen3.5:397b-cloud"): ("qwen", "Qwen3.5-397B-A17B", None),
     ("bedrock", "us.meta.llama4-scout-17b-instruct-v1:0"): (
         "meta-llama",
         "Llama-4-Scout-17B-128E-Instruct",
@@ -484,7 +484,8 @@ def decode(provider: str, mid: str) -> tuple[str | None, str, list[str]]:
     if provider == "ollama-cloud":
         body, sep, tag = mid.partition(":")
         if sep:
-            return (*split_org_model(f"{body}-{tag}"), [])
+            tag = re.sub(r"(?:^|-)cloud$", "", tag, flags=re.IGNORECASE)
+            mid = f"{body}-{tag}" if tag else body
         return (*split_org_model(mid), [])
     if provider == "venice":
         for prefix in VENICE_ORG_PREFIXES:
