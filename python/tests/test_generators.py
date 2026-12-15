@@ -369,34 +369,6 @@ class GeneratorBuildTest(OfflineTestCase):
         self.assertEqual(entry["cost"], {"input": 1.0, "output": 2.0, "cache_read": 0.5})
         self.assertTrue(entry["attachment"])
 
-    def test_xai_alias_and_pricing(self) -> None:
-        module = _load_command("xai")
-        payload = {
-            "models": [
-                {
-                    "id": "grok-4.5-full",
-                    "aliases": ["grok-4.5"],
-                    "input_modalities": ["text", "image"],
-                    "prompt_text_token_price": 12500,
-                    "completion_text_token_price": 25000,
-                    "cached_prompt_text_token_price": 2000,
-                },
-                {
-                    "id": "grok-4.5-multi-agent",
-                    "aliases": [],
-                    "input_modalities": ["text"],
-                    "prompt_text_token_price": 0,
-                    "completion_text_token_price": 0,
-                    "cached_prompt_text_token_price": 0,
-                },
-            ]
-        }
-        data = module.build(payload)
-        self.assertEqual([item["id"] for item in data["models"]], ["grok-4.5"])
-        entry = data["models"][0]
-        self.assertEqual(entry["cost"], {"input": 1.25, "output": 2.5, "cache_read": 0.2})
-        self.assertEqual(entry["limit"]["context"], 500000)
-
     def test_synthetic_overrides_features(self) -> None:
         module = _load_command("synthetic")
         payload = {

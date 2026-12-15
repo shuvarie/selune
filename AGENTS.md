@@ -137,6 +137,9 @@ corresponding `python/cmd/<id>.py` and `.github/workflows/sync.yml`). If
 models.dev is unreachable, enrichment is skipped and the command falls back to
 the upstream API data; set `SELUNE_MODELS_DEV=0` to disable it explicitly.
 
+xAI (`configs/xai.json`) is maintained manually: its API requires a private
+`XAI_API_KEY`, so there is no generator command for it.
+
 ## Adding a provider config
 
 1. If the provider has an upstream models API, add a generator command at
