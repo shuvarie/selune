@@ -9,6 +9,35 @@
   "default_small_model_id": "accounts/fireworks/models/glm-5p3-flash",
   "models": [
     {
+      "id": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048576,
+        "output": 943718
+      },
+      "cost": {
+        "input": 0.15,
+        "output": 0.6,
+        "cache_read": 0.003
+      }
+    },
+    {
       "id": "accounts/fireworks/models/deepseek-v4p1-flash-1017",
       "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "name": "DeepSeek V4.1 Flash 1017",
