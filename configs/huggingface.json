@@ -114,8 +114,8 @@
         "output": 8192
       },
       "cost": {
-        "input": 0.15,
-        "output": 0.6
+        "input": 0.075,
+        "output": 0.3
       }
     },
     {
@@ -206,21 +206,6 @@
       "cost": {
         "input": 0.3,
         "output": 1.2
-      }
-    },
-    {
-      "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16:fireworks-ai",
-      "modelCode": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16:fireworks-ai",
-      "name": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16 (fireworks-ai)",
-      "reasoning": false,
-      "attachment": false,
-      "limit": {
-        "context": 262144,
-        "output": 8192
-      },
-      "cost": {
-        "input": 0.025,
-        "output": 0.1
       }
     },
     {

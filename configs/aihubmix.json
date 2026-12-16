@@ -1679,33 +1679,6 @@
       }
     },
     {
-      "id": "coding-kimi-k3-free",
-      "modelCode": "moonshotai/Kimi-K3:coding-free",
-      "name": "Coding Kimi K3 (free)",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "high",
-            "max"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 1048576,
-        "output": 104857
-      },
-      "cost": {
-        "input": 0.0,
-        "output": 0.0,
-        "cache_read": 0.0,
-        "cache_write": 0.0
-      }
-    },
-    {
       "id": "coding-minimax-m2",
       "modelCode": "minimaxai/MiniMax-M2:coding",
       "name": "Coding MiniMax M2",
@@ -6075,58 +6048,6 @@
       "cost": {
         "input": 0.05,
         "output": 0.05,
-        "cache_read": 0.0,
-        "cache_write": 0.0
-      }
-    },
-    {
-      "id": "k2.6-code-preview-free",
-      "modelCode": "moonshotai/k2.6-code-preview-free",
-      "name": "K2.6 Code Preview (free)",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 262144,
-        "output": 26214
-      },
-      "cost": {
-        "input": 0.0,
-        "output": 0.0,
-        "cache_read": 0.0,
-        "cache_write": 0.0
-      }
-    },
-    {
-      "id": "kimi-for-coding-free",
-      "modelCode": "moonshotai/kimi-for-coding:free",
-      "name": "Kimi For Coding (free)",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        },
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 256000,
-        "output": 32768
-      },
-      "cost": {
-        "input": 0.0,
-        "output": 0.0,
         "cache_read": 0.0,
         "cache_write": 0.0
       }

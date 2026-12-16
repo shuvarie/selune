@@ -71,6 +71,35 @@
       }
     },
     {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-kestrel-1017",
+      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash-kestrel-1017",
+      "name": "DeepSeek V4.1 Flash 1017 (kestrel-1)",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048560,
+        "output": 393216
+      },
+      "cost": {
+        "input": 0.15,
+        "output": 0.6,
+        "cache_read": 0.015
+      }
+    },
+    {
       "id": "deepseek-v4.1-flash-flex",
       "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash:flex",
       "name": "DeepSeek V4.1 Flash Flex",
@@ -505,13 +534,13 @@
       ],
       "attachment": true,
       "limit": {
-        "context": 262128,
-        "output": 131072
+        "context": 1048560,
+        "output": 262144
       },
       "cost": {
-        "input": 0.45,
-        "output": 3.2,
-        "cache_read": 0.25
+        "input": 0.06,
+        "output": 0.36,
+        "cache_read": 0.003
       }
     },
     {
@@ -535,13 +564,13 @@
       ],
       "attachment": true,
       "limit": {
-        "context": 262128,
-        "output": 131072
+        "context": 1048560,
+        "output": 262144
       },
       "cost": {
-        "input": 0.2925,
-        "output": 2.08,
-        "cache_read": 0.1625
+        "input": 0.039,
+        "output": 0.234,
+        "cache_read": 0.00195
       }
     },
     {
@@ -674,6 +703,64 @@
         "input": 0.2925,
         "output": 2.08,
         "cache_read": 0.1625
+      }
+    },
+    {
+      "id": "qwen4-35b",
+      "modelCode": "qwen/qwen4-35b",
+      "name": "Qwen4 35B",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048560,
+        "output": 262144
+      },
+      "cost": {
+        "input": 0.06,
+        "output": 0.36,
+        "cache_read": 0.003
+      }
+    },
+    {
+      "id": "qwen4-35b-flex",
+      "modelCode": "qwen/qwen4-35b:flex",
+      "name": "Qwen4 35B (flex)",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048560,
+        "output": 262144
+      },
+      "cost": {
+        "input": 0.039,
+        "output": 0.234,
+        "cache_read": 0.00195
       }
     }
   ]
