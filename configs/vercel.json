@@ -123,6 +123,60 @@
       }
     },
     {
+      "id": "quiverai/arrow-2.5",
+      "modelCode": "quiverai/arrow-2.5",
+      "name": "Arrow 2.5",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 131072,
+        "output": 65536
+      },
+      "cost": {
+        "input": 0.0,
+        "output": 0.0
+      }
+    },
+    {
+      "id": "quiverai/arrow-2.5-telos",
+      "modelCode": "quiverai/arrow-2.5-telos",
+      "name": "Arrow 2.5 Telos",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 131072,
+        "output": 125000
+      },
+      "cost": {
+        "input": 6.0,
+        "output": 30.0,
+        "cache_read": 0.6,
+        "cache_write": 7.5
+      }
+    },
+    {
       "id": "reflection/beam",
       "modelCode": "reflection/beam",
       "name": "Beam 1.0",
@@ -2969,10 +3023,10 @@
         "output": 128000
       },
       "cost": {
-        "input": 4.0,
-        "output": 20.0,
-        "cache_read": 0.4,
-        "cache_write": 5.0
+        "input": 5.0,
+        "output": 30.0,
+        "cache_read": 0.5,
+        "cache_write": 6.25
       }
     },
     {
@@ -3002,10 +3056,10 @@
         "output": 128000
       },
       "cost": {
-        "input": 2.0,
-        "output": 10.0,
-        "cache_read": 0.2,
-        "cache_write": 2.5
+        "input": 2.5,
+        "output": 15.0,
+        "cache_read": 0.25,
+        "cache_write": 3.125
       }
     },
     {
@@ -3032,10 +3086,10 @@
         "output": 128000
       },
       "cost": {
-        "input": 8.0,
-        "output": 40.0,
-        "cache_read": 0.8,
-        "cache_write": 10.0
+        "input": 10.0,
+        "output": 60.0,
+        "cache_read": 1.0,
+        "cache_write": 12.5
       }
     },
     {
@@ -6337,8 +6391,9 @@
         "output": 1048576
       },
       "cost": {
-        "input": 0.0,
-        "output": 0.0
+        "input": 0.07,
+        "output": 0.35,
+        "cache_read": 0.002
       }
     },
     {

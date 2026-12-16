@@ -901,9 +901,9 @@
         "output": 262144
       },
       "cost": {
-        "input": 0.3,
-        "output": 1.2,
-        "cache_read": 0.0075
+        "input": 0.22,
+        "output": 0.89,
+        "cache_read": 0.006
       }
     },
     {
@@ -2691,9 +2691,9 @@
         "output": 131072
       },
       "cost": {
-        "input": 0.1875,
-        "output": 0.75,
-        "cache_read": 0.01875
+        "input": 0.15,
+        "output": 0.6,
+        "cache_read": 0.015
       }
     },
     {
@@ -2885,9 +2885,9 @@
         "output": 131072
       },
       "cost": {
-        "input": 2.0,
-        "output": 10.0,
-        "cache_read": 0.2
+        "input": 1.0,
+        "output": 5.0,
+        "cache_read": 0.1
       },
       "options": {
         "temperature": 0.95,

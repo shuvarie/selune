@@ -523,7 +523,7 @@
     {
       "id": "deepseek-v4.1-flash-fast",
       "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash:fast",
-      "name": "DeepSeek V4.1 Flash Fast",
+      "name": "DeepSeek V4.1 Flash 1214 Fast",
       "reasoning": true,
       "reasoning_options": [
         {
@@ -552,7 +552,7 @@
     {
       "id": "deepseek-v4.1-flash-ultra-fast",
       "modelCode": "deepseek-ai/deepseek-v4.1-flash-ultra-fast",
-      "name": "DeepSeek V4.1 Flash Ultra Fast",
+      "name": "DeepSeek V4.1 Flash 1214 Ultra Fast",
       "reasoning": true,
       "reasoning_options": [
         {

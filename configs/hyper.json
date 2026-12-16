@@ -87,6 +87,32 @@
       }
     },
     {
+      "id": "deepseek-v4.1-flash-1214",
+      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1000000,
+        "output": 262144
+      },
+      "cost": {
+        "input": 0.35,
+        "output": 1.4,
+        "cache_read": 0.01
+      }
+    },
+    {
       "id": "ergo-1.0",
       "modelCode": "amazon/ergo-1.0",
       "name": "Ergo 1.0",

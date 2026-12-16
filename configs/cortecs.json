@@ -489,8 +489,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.302,
-        "output": 1.21
+        "input": 0.3,
+        "output": 1.2
       }
     },
     {
@@ -1589,8 +1589,8 @@
         "output": 26214
       },
       "cost": {
-        "input": 0.914,
-        "output": 3.208
+        "input": 0.757,
+        "output": 3.32
       }
     },
     {
@@ -1604,8 +1604,8 @@
         "output": 26214
       },
       "cost": {
-        "input": 0.577,
-        "output": 3.208
+        "input": 0.598,
+        "output": 3.32
       }
     },
     {
@@ -1958,8 +1958,8 @@
         "output": 26214
       },
       "cost": {
-        "input": 0.093,
-        "output": 0.55
+        "input": 0.096,
+        "output": 0.569
       }
     },
     {
@@ -1984,8 +1984,8 @@
         "output": 26214
       },
       "cost": {
-        "input": 0.132,
-        "output": 1.375
+        "input": 0.137,
+        "output": 1.423
       }
     },
     {
@@ -2119,8 +2119,8 @@
         "output": 26214
       },
       "cost": {
-        "input": 0.093,
-        "output": 0.55
+        "input": 0.096,
+        "output": 0.569
       }
     },
     {
@@ -2195,8 +2195,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.049,
-        "output": 0.299
+        "input": 0.051,
+        "output": 0.309
       }
     },
     {
@@ -2406,8 +2406,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.302,
-        "output": 1.21
+        "input": 0.3,
+        "output": 1.2
       }
     },
     {
@@ -3502,8 +3502,8 @@
         "output": 26214
       },
       "cost": {
-        "input": 0.577,
-        "output": 3.208
+        "input": 0.598,
+        "output": 3.32
       }
     },
     {
@@ -4115,8 +4115,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.049,
-        "output": 0.299
+        "input": 0.051,
+        "output": 0.309
       }
     },
     {
@@ -4143,8 +4143,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.049,
-        "output": 0.299
+        "input": 0.051,
+        "output": 0.309
       }
     },
     {
@@ -4171,8 +4171,8 @@
         "output": 26214
       },
       "cost": {
-        "input": 0.132,
-        "output": 1.375
+        "input": 0.137,
+        "output": 1.423
       }
     },
     {
@@ -4315,8 +4315,8 @@
         "output": 26214
       },
       "cost": {
-        "input": 0.093,
-        "output": 0.55
+        "input": 0.096,
+        "output": 0.569
       }
     },
     {
@@ -4457,8 +4457,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.049,
-        "output": 0.299
+        "input": 0.051,
+        "output": 0.309
       }
     },
     {
