@@ -574,78 +574,6 @@
       }
     },
     {
-      "id": "qwen3.6-35b",
-      "modelCode": "qwen/qwen3.6-35b",
-      "name": "Qwen3.6 35B",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "high"
-          ]
-        },
-        {
-          "type": "budget_tokens"
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 262128,
-        "output": 131072
-      },
-      "cost": {
-        "input": 0.29,
-        "output": 1.15,
-        "cache_read": 0.029
-      }
-    },
-    {
-      "id": "qwen3.6-35b-fast",
-      "modelCode": "qwen/qwen3.6-35b:fast",
-      "name": "Qwen3.6 35B Fast",
-      "reasoning": false,
-      "attachment": true,
-      "limit": {
-        "context": 262128,
-        "output": 131072
-      },
-      "cost": {
-        "input": 0.29,
-        "output": 1.15,
-        "cache_read": 0.029
-      }
-    },
-    {
-      "id": "qwen3.6-35b-flex",
-      "modelCode": "qwen/qwen3.6-35b:flex",
-      "name": "Qwen3.6 35B Flex",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "high"
-          ]
-        },
-        {
-          "type": "budget_tokens"
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 262128,
-        "output": 131072
-      },
-      "cost": {
-        "input": 0.1885,
-        "output": 0.7475,
-        "cache_read": 0.01885
-      }
-    },
-    {
       "id": "qwen-3.8-27b",
       "modelCode": "qwen/Qwen3.8-27B",
       "name": "Qwen3.8 27B",
@@ -761,6 +689,35 @@
         "input": 0.039,
         "output": 0.234,
         "cache_read": 0.00195
+      }
+    },
+    {
+      "id": "qwen4-35b-fast",
+      "modelCode": "qwen/qwen4-35b:fast",
+      "name": "Qwen4 35B Fast",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048560,
+        "output": 262144
+      },
+      "cost": {
+        "input": 0.06,
+        "output": 0.36,
+        "cache_read": 0.003
       }
     }
   ]

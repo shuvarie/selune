@@ -135,9 +135,9 @@
         "output": 131072
       },
       "cost": {
-        "input": 1.1,
-        "output": 3.25,
-        "cache_read": 0.035
+        "input": 1.2,
+        "output": 3.6,
+        "cache_read": 0.06
       }
     },
     {
@@ -253,9 +253,13 @@
         {
           "type": "effort",
           "values": [
+            "none",
+            "minimal",
             "low",
             "medium",
-            "high"
+            "high",
+            "xhigh",
+            "max"
           ]
         }
       ],
@@ -275,6 +279,16 @@
       "modelCode": "google/gemma-4-26b-a4b-it",
       "name": "Gemma 4 26B A4B IT",
       "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
       "attachment": false,
       "limit": {
         "context": 256000,

@@ -67,35 +67,6 @@
       }
     },
     {
-      "id": "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE",
-      "modelCode": "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED:tee",
-      "name": "DeepSeek V4.1 Flash 1017 UNCENSORED TEE",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        },
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "high",
-            "max"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 1048576,
-        "output": 393216
-      },
-      "cost": {
-        "input": 0.35,
-        "output": 1.4,
-        "cache_read": 0.049
-      }
-    },
-    {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE",
       "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash-1214:tee",
       "name": "DeepSeek V4.1 Flash 1214 TEE",
@@ -119,9 +90,38 @@
         "output": 393216
       },
       "cost": {
-        "input": 0.35,
+        "input": 0.55,
         "output": 1.4,
-        "cache_read": 0.049
+        "cache_read": 0.077
+      }
+    },
+    {
+      "id": "dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-TEE",
+      "modelCode": "dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED:tee",
+      "name": "DeepSeek V4.1 Flash 1214 UNCENSORED TEE",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048576,
+        "output": 393216
+      },
+      "cost": {
+        "input": 0.55,
+        "output": 1.4,
+        "cache_read": 0.077
       }
     },
     {
@@ -261,9 +261,9 @@
         "output": 65536
       },
       "cost": {
-        "input": 0.032,
-        "output": 0.117,
-        "cache_read": 0.00864
+        "input": 0.04,
+        "output": 0.146,
+        "cache_read": 0.0108
       }
     },
     {
@@ -311,9 +311,9 @@
         "output": 65536
       },
       "cost": {
-        "input": 0.0241,
-        "output": 0.0965,
-        "cache_read": 0.0114
+        "input": 0.06,
+        "output": 0.24,
+        "cache_read": 0.02838
       }
     },
     {
@@ -369,9 +369,9 @@
         "output": 262144
       },
       "cost": {
-        "input": 0.18,
-        "output": 1.5,
-        "cache_read": 0.045
+        "input": 0.225,
+        "output": 1.88,
+        "cache_read": 0.05625
       }
     },
     {
@@ -390,9 +390,9 @@
         "output": 65536
       },
       "cost": {
-        "input": 0.249,
-        "output": 2.43,
-        "cache_read": 0.09462
+        "input": 0.31,
+        "output": 3.04,
+        "cache_read": 0.1178
       }
     },
     {
@@ -422,9 +422,9 @@
         "output": 65536
       },
       "cost": {
-        "input": 0.06,
-        "output": 1.25,
-        "cache_read": 0.01632
+        "input": 0.075,
+        "output": 1.56,
+        "cache_read": 0.0204
       }
     },
     {
@@ -496,9 +496,9 @@
         "output": 65536
       },
       "cost": {
-        "input": 0.029,
-        "output": 0.175,
-        "cache_read": 0.00145
+        "input": 0.036,
+        "output": 0.22,
+        "cache_read": 0.0018
       }
     },
     {
@@ -515,6 +515,27 @@
         "input": 1.5,
         "output": 4.5,
         "cache_read": 0.075
+      }
+    },
+    {
+      "id": "sn120/SN120-I-9B-TEE",
+      "modelCode": "sn120/SN120-I-9B:tee",
+      "name": "SN120 I 9B TEE",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 262144,
+        "output": 262144
+      },
+      "cost": {
+        "input": 0.0306,
+        "output": 0.1223,
+        "cache_read": 0.00306
       }
     },
     {

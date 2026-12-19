@@ -743,6 +743,35 @@
       }
     },
     {
+      "id": "muse-ember-1.1",
+      "modelCode": "meta-llama/muse-ember-1.1",
+      "name": "Muse Ember 1.1",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048576,
+        "output": 270000
+      },
+      "cost": {
+        "input": 0.07,
+        "output": 0.35,
+        "cache_read": 0.002
+      }
+    },
+    {
       "id": "muse-spark-1.2-contributor",
       "modelCode": "meta-llama/muse-spark-1.2-contributor",
       "name": "Muse Spark 1.2 Contributor",
