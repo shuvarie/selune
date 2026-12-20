@@ -156,9 +156,9 @@
         "output": 65535
       },
       "cost": {
-        "input": 0.94,
-        "output": 2.95,
-        "cache_read": 0.17014
+        "input": 1.25,
+        "output": 4.0,
+        "cache_read": 0.2
       }
     },
     {
