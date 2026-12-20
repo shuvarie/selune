@@ -605,6 +605,32 @@
       }
     },
     {
+      "id": "glm-5.3-fast",
+      "modelCode": "zai-org/GLM-5.3:fast",
+      "name": "GLM-5.3 Fast",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "cost": {
+        "input": 2.8,
+        "output": 8.8,
+        "cache_read": 0.52
+      }
+    },
+    {
       "id": "glm-5.3-flash",
       "modelCode": "zai-org/GLM-5.3-Flash",
       "name": "GLM-5.3-Flash",
@@ -1598,6 +1624,34 @@
       }
     },
     {
+      "id": "gemini-helium",
+      "modelCode": "google/gemini-helium",
+      "name": "Gemini Helium",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "cost": {
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.075
+      }
+    },
+    {
       "id": "grok-4.5",
       "modelCode": "xai-org/grok-4.5",
       "name": "Grok 4.5",
@@ -1751,6 +1805,33 @@
       }
     },
     {
+      "id": "kimi-k3.1-pro-fast",
+      "modelCode": "moonshotai/Kimi-K3.1-Pro:fast",
+      "name": "Kimi K3.1 Pro Fast",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "cost": {
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.4,
+        "cache_write": 4
+      }
+    },
+    {
       "id": "minimax-m2.5",
       "modelCode": "minimaxai/MiniMax-M2.5",
       "name": "MiniMax-M2.5",
@@ -1855,6 +1936,35 @@
         "input": 0.1,
         "output": 0.5,
         "cache_read": 0.004
+      }
+    },
+    {
+      "id": "muse-ember-1.1",
+      "modelCode": "meta-llama/muse-ember-1.1",
+      "name": "Muse Ember 1.1",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048576,
+        "output": 270000
+      },
+      "cost": {
+        "input": 0.07,
+        "output": 0.35,
+        "cache_read": 0.002
       }
     },
     {
@@ -2196,6 +2306,21 @@
       }
     },
     {
+      "id": "gemini-decision-2",
+      "modelCode": "google/gemini-decision-2",
+      "name": "gemini-decision-2",
+      "reasoning": false,
+      "attachment": false,
+      "limit": {
+        "context": 200000,
+        "output": 20000
+      },
+      "cost": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
       "id": "gemini-embedding-001",
       "modelCode": "google/gemini-embedding-001",
       "name": "gemini-embedding-001",
@@ -2466,6 +2591,21 @@
       }
     },
     {
+      "id": "jev-1.16",
+      "modelCode": "opencode/jev-1.16",
+      "name": "jev-1.16",
+      "reasoning": false,
+      "attachment": false,
+      "limit": {
+        "context": 200000,
+        "output": 20000
+      },
+      "cost": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
       "id": "kokoro-82m",
       "modelCode": "opencode/kokoro-82m",
       "name": "kokoro-82m",
@@ -2484,6 +2624,36 @@
       "id": "mistral-embed",
       "modelCode": "mistralai/mistral-embed",
       "name": "mistral-embed",
+      "reasoning": false,
+      "attachment": false,
+      "limit": {
+        "context": 200000,
+        "output": 20000
+      },
+      "cost": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "id": "muse-image-2.0",
+      "modelCode": "meta-llama/muse-image-2.0",
+      "name": "muse-image-2.0",
+      "reasoning": false,
+      "attachment": false,
+      "limit": {
+        "context": 200000,
+        "output": 20000
+      },
+      "cost": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "id": "muse-video-2.0",
+      "modelCode": "meta-llama/muse-video-2.0",
+      "name": "muse-video-2.0",
       "reasoning": false,
       "attachment": false,
       "limit": {

@@ -209,6 +209,21 @@
       }
     },
     {
+      "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16:fireworks-ai",
+      "modelCode": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16:fireworks-ai",
+      "name": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16 (fireworks-ai)",
+      "reasoning": false,
+      "attachment": false,
+      "limit": {
+        "context": 262144,
+        "output": 8192
+      },
+      "cost": {
+        "input": 0.025,
+        "output": 0.1
+      }
+    },
+    {
       "id": "openai/gpt-oss-120b:cerebras",
       "modelCode": "openai/gpt-oss-120b:cerebras",
       "name": "openai/gpt-oss-120b (cerebras)",
@@ -281,6 +296,21 @@
       "cost": {
         "input": 0.035,
         "output": 0.1405
+      }
+    },
+    {
+      "id": "thinkingmachines/Inkling-2-Small:cerebras",
+      "modelCode": "thinkingmachines/Inkling-2-Small:cerebras",
+      "name": "thinkingmachines/Inkling-2-Small (cerebras)",
+      "reasoning": false,
+      "attachment": false,
+      "limit": {
+        "context": 262144,
+        "output": 8192
+      },
+      "cost": {
+        "input": 0.19,
+        "output": 1.5
       }
     },
     {
