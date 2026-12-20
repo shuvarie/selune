@@ -394,31 +394,6 @@
       }
     },
     {
-      "id": "deepseek-v4-pro-0813",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Pro-0813",
-      "name": "DeepSeek V4 Pro 0813",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": false,
-      "limit": {
-        "context": 1048576,
-        "output": 104857
-      },
-      "cost": {
-        "input": 1.795,
-        "output": 3.59
-      }
-    },
-    {
       "id": "deepseek-v4.1-flash",
       "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash",
       "name": "DeepSeek V4.1 Flash",
@@ -464,8 +439,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.182,
-        "output": 0.547
+        "input": 0.191,
+        "output": 0.572
       }
     },
     {
@@ -489,8 +464,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.3,
-        "output": 1.2
+        "input": 0.143,
+        "output": 0.476
       }
     },
     {
@@ -595,8 +570,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.459,
-        "output": 1.836
+        "input": 0.476,
+        "output": 1.906
       }
     },
     {
@@ -620,8 +595,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.09,
-        "output": 0.314
+        "input": 0.095,
+        "output": 0.334
       }
     },
     {
@@ -641,12 +616,12 @@
       ],
       "attachment": true,
       "limit": {
-        "context": 1000000,
-        "output": 100000
+        "context": 1048576,
+        "output": 104857
       },
       "cost": {
-        "input": 1.445,
-        "output": 4.542
+        "input": 1.283,
+        "output": 4.032
       }
     },
     {
@@ -666,8 +641,8 @@
       ],
       "attachment": false,
       "limit": {
-        "context": 131000,
-        "output": 13100
+        "context": 131072,
+        "output": 13107
       },
       "cost": {
         "input": 0.08,
@@ -1175,6 +1150,31 @@
       }
     },
     {
+      "id": "gpt-6.3-astra",
+      "modelCode": "openai/gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1050000,
+        "output": 105000
+      },
+      "cost": {
+        "input": 8.348,
+        "output": 41.738
+      }
+    },
+    {
       "id": "gemini-2.5-flash",
       "modelCode": "google/gemini-2.5-flash",
       "name": "Gemini 2.5 Flash",
@@ -1508,8 +1508,8 @@
       "reasoning": true,
       "attachment": true,
       "limit": {
-        "context": 262000,
-        "output": 26200
+        "context": 262144,
+        "output": 26214
       },
       "cost": {
         "input": 0.09,
@@ -1589,8 +1589,8 @@
         "output": 26214
       },
       "cost": {
-        "input": 0.757,
-        "output": 3.32
+        "input": 0.679,
+        "output": 3.249
       }
     },
     {
@@ -1604,8 +1604,8 @@
         "output": 26214
       },
       "cost": {
-        "input": 0.598,
-        "output": 3.32
+        "input": 0.6,
+        "output": 3.335
       }
     },
     {
@@ -1742,8 +1742,8 @@
       ],
       "attachment": true,
       "limit": {
-        "context": 1048576,
-        "output": 104857
+        "context": 1000000,
+        "output": 100000
       },
       "cost": {
         "input": 0.137,
@@ -1943,23 +1943,29 @@
       }
     },
     {
-      "id": "orion-plus",
-      "modelCode": "substrate-ai/orion-plus",
-      "name": "Orion Plus",
+      "id": "orion-plus-27.1",
+      "modelCode": "substrate-ai/orion-plus-27.1",
+      "name": "Orion Plus 27.1",
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "toggle"
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "medium",
+            "xhigh"
+          ]
         }
       ],
       "attachment": true,
       "limit": {
-        "context": 262144,
-        "output": 26214
+        "context": 1048576,
+        "output": 104857
       },
       "cost": {
-        "input": 0.096,
-        "output": 0.569
+        "input": 0.051,
+        "output": 0.311
       }
     },
     {
@@ -1985,7 +1991,7 @@
       },
       "cost": {
         "input": 0.137,
-        "output": 1.423
+        "output": 1.429
       }
     },
     {
@@ -2115,37 +2121,12 @@
       "reasoning": true,
       "attachment": true,
       "limit": {
-        "context": 262144,
-        "output": 26214
+        "context": 262000,
+        "output": 26200
       },
       "cost": {
-        "input": 0.096,
-        "output": 0.569
-      }
-    },
-    {
-      "id": "qwen3.8-2.4t-a95b",
-      "modelCode": "qwen/Qwen3.8-2.4T-A95B",
-      "name": "Qwen3.8 2.4T A95B",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "xhigh"
-          ]
-        }
-      ],
-      "attachment": false,
-      "limit": {
-        "context": 262144,
-        "output": 26214
-      },
-      "cost": {
-        "input": 2.244,
-        "output": 5.386
+        "input": 0.17,
+        "output": 1.15
       }
     },
     {
@@ -2169,8 +2150,8 @@
         "output": 100000
       },
       "cost": {
-        "input": 0.09,
-        "output": 0.359
+        "input": 0.095,
+        "output": 0.381
       }
     },
     {
@@ -2196,7 +2177,7 @@
       },
       "cost": {
         "input": 0.051,
-        "output": 0.309
+        "output": 0.311
       }
     },
     {
@@ -2383,6 +2364,62 @@
       }
     },
     {
+      "id": "deepseek-tng-r1t2-chimera",
+      "modelCode": "deepseek-ai/deepseek-tng-r1t2-chimera",
+      "name": "deepseek-tng-r1t2-chimera",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 65536,
+        "output": 6553
+      },
+      "cost": {
+        "input": 1.0,
+        "output": 3.0
+      }
+    },
+    {
+      "id": "deepseek-tng-r1t2-chimera:latest",
+      "modelCode": "deepseek-ai/deepseek-tng-r1t2-chimera:latest",
+      "name": "deepseek-tng-r1t2-chimera:latest",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 65536,
+        "output": 6553
+      },
+      "cost": {
+        "input": 1.0,
+        "output": 3.0
+      }
+    },
+    {
       "id": "deepseek-v4-flash:latest",
       "modelCode": "deepseek-ai/deepseek-v4-flash:latest",
       "name": "deepseek-v4-flash:latest",
@@ -2406,8 +2443,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.3,
-        "output": 1.2
+        "input": 0.143,
+        "output": 0.476
       }
     },
     {
@@ -2430,12 +2467,12 @@
       ],
       "attachment": false,
       "limit": {
-        "context": 1048576,
-        "output": 104857
+        "context": 1000000,
+        "output": 100000
       },
       "cost": {
-        "input": 1.795,
-        "output": 3.59
+        "input": 1.526,
+        "output": 3.052
       }
     },
     {
@@ -2740,8 +2777,8 @@
       ],
       "attachment": false,
       "limit": {
-        "context": 262000,
-        "output": 26200
+        "context": 262144,
+        "output": 26214
       },
       "cost": {
         "input": 0.09,
@@ -2815,8 +2852,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.09,
-        "output": 0.314
+        "input": 0.095,
+        "output": 0.334
       }
     },
     {
@@ -2839,12 +2876,12 @@
       ],
       "attachment": false,
       "limit": {
-        "context": 1000000,
-        "output": 100000
+        "context": 1048576,
+        "output": 104857
       },
       "cost": {
-        "input": 1.445,
-        "output": 4.542
+        "input": 1.283,
+        "output": 4.032
       }
     },
     {
@@ -3179,8 +3216,8 @@
         "output": 105000
       },
       "cost": {
-        "input": 8.909,
-        "output": 44.544
+        "input": 8.348,
+        "output": 41.738
       }
     },
     {
@@ -3315,8 +3352,8 @@
       ],
       "attachment": false,
       "limit": {
-        "context": 131000,
-        "output": 13100
+        "context": 131072,
+        "output": 13107
       },
       "cost": {
         "input": 0.08,
@@ -3392,6 +3429,62 @@
       "cost": {
         "input": 0.894,
         "output": 2.683
+      }
+    },
+    {
+      "id": "hy4-flash",
+      "modelCode": "tencent/Hy4-flash",
+      "name": "hy4-flash",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 1048576,
+        "output": 104857
+      },
+      "cost": {
+        "input": 0.3,
+        "output": 0.6
+      }
+    },
+    {
+      "id": "hy4-flash:latest",
+      "modelCode": "tencent/Hy4-flash:latest",
+      "name": "hy4-flash:latest",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 1048576,
+        "output": 104857
+      },
+      "cost": {
+        "input": 0.3,
+        "output": 0.6
       }
     },
     {
@@ -3502,8 +3595,8 @@
         "output": 26214
       },
       "cost": {
-        "input": 0.598,
-        "output": 3.32
+        "input": 0.6,
+        "output": 3.335
       }
     },
     {
@@ -3651,8 +3744,8 @@
       ],
       "attachment": false,
       "limit": {
-        "context": 1048576,
-        "output": 104857
+        "context": 1000000,
+        "output": 100000
       },
       "cost": {
         "input": 0.137,
@@ -4092,34 +4185,6 @@
       }
     },
     {
-      "id": "orion-plus-27.1",
-      "modelCode": "substrate-ai/orion-plus-27.1",
-      "name": "orion-plus-27.1",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        },
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": false,
-      "limit": {
-        "context": 1048576,
-        "output": 104857
-      },
-      "cost": {
-        "input": 0.051,
-        "output": 0.309
-      }
-    },
-    {
       "id": "orion-plus:latest",
       "modelCode": "substrate-ai/orion-plus:latest",
       "name": "orion-plus:latest",
@@ -4144,7 +4209,7 @@
       },
       "cost": {
         "input": 0.051,
-        "output": 0.309
+        "output": 0.311
       }
     },
     {
@@ -4172,7 +4237,7 @@
       },
       "cost": {
         "input": 0.137,
-        "output": 1.423
+        "output": 1.429
       }
     },
     {
@@ -4188,34 +4253,6 @@
       "cost": {
         "input": 1.789,
         "output": 5.366
-      }
-    },
-    {
-      "id": "qwen-3-2.4t:latest",
-      "modelCode": "qwen/qwen-3-2.4t:latest",
-      "name": "qwen-3-2.4t:latest",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        },
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": false,
-      "limit": {
-        "context": 262144,
-        "output": 26214
-      },
-      "cost": {
-        "input": 2.244,
-        "output": 5.386
       }
     },
     {
@@ -4257,8 +4294,8 @@
         "output": 100000
       },
       "cost": {
-        "input": 0.09,
-        "output": 0.359
+        "input": 0.095,
+        "output": 0.381
       }
     },
     {
@@ -4311,12 +4348,12 @@
       ],
       "attachment": false,
       "limit": {
-        "context": 262144,
-        "output": 26214
+        "context": 262000,
+        "output": 26200
       },
       "cost": {
-        "input": 0.096,
-        "output": 0.569
+        "input": 0.17,
+        "output": 1.15
       }
     },
     {
@@ -4458,7 +4495,7 @@
       },
       "cost": {
         "input": 0.051,
-        "output": 0.309
+        "output": 0.311
       }
     },
     {
