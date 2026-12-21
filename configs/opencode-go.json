@@ -199,6 +199,32 @@
       }
     },
     {
+      "id": "glm-5.3-fast",
+      "modelCode": "zai-org/GLM-5.3:fast",
+      "name": "GLM-5.3 Fast",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "cost": {
+        "input": 2.8,
+        "output": 8.8,
+        "cache_read": 0.52
+      }
+    },
+    {
       "id": "glm-5.3-flash",
       "modelCode": "zai-org/GLM-5.3-Flash",
       "name": "GLM-5.3-Flash",
@@ -540,6 +566,33 @@
         "output": 10,
         "cache_read": 0.2,
         "cache_write": 2
+      }
+    },
+    {
+      "id": "kimi-k3.1-pro-fast",
+      "modelCode": "moonshotai/Kimi-K3.1-Pro:fast",
+      "name": "Kimi K3.1 Pro Fast",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "cost": {
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.4,
+        "cache_write": 4
       }
     },
     {

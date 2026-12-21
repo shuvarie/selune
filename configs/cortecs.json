@@ -344,6 +344,21 @@
       }
     },
     {
+      "id": "deepseek-tng-r1t2-chimera",
+      "modelCode": "deepseek-ai/deepseek-tng-r1t2-chimera",
+      "name": "DeepSeek R1T2 Chimera",
+      "reasoning": true,
+      "attachment": false,
+      "limit": {
+        "context": 65536,
+        "output": 6553
+      },
+      "cost": {
+        "input": 1.0,
+        "output": 3.0
+      }
+    },
+    {
       "id": "deepseek-v4-flash-0731",
       "modelCode": "deepseek-ai/DeepSeek-V4-Flash-0731",
       "name": "DeepSeek V4 Flash 0731",
@@ -1547,6 +1562,29 @@
       }
     },
     {
+      "id": "hy4-flash",
+      "modelCode": "tencent/Hy4-flash",
+      "name": "Hy4 flash",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "high"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048576,
+        "output": 104857
+      },
+      "cost": {
+        "input": 0.3,
+        "output": 0.6
+      }
+    },
+    {
       "id": "inkling-2-small",
       "modelCode": "thinkingmachines/Inkling-2-Small",
       "name": "Inkling 2 Small",
@@ -2361,34 +2399,6 @@
       "cost": {
         "input": 0.33,
         "output": 0.99
-      }
-    },
-    {
-      "id": "deepseek-tng-r1t2-chimera",
-      "modelCode": "deepseek-ai/deepseek-tng-r1t2-chimera",
-      "name": "deepseek-tng-r1t2-chimera",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        },
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": false,
-      "limit": {
-        "context": 65536,
-        "output": 6553
-      },
-      "cost": {
-        "input": 1.0,
-        "output": 3.0
       }
     },
     {
@@ -3429,34 +3439,6 @@
       "cost": {
         "input": 0.894,
         "output": 2.683
-      }
-    },
-    {
-      "id": "hy4-flash",
-      "modelCode": "tencent/Hy4-flash",
-      "name": "hy4-flash",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        },
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": false,
-      "limit": {
-        "context": 1048576,
-        "output": 104857
-      },
-      "cost": {
-        "input": 0.3,
-        "output": 0.6
       }
     },
     {

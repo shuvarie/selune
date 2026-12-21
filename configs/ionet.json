@@ -357,6 +357,23 @@
       }
     },
     {
+      "id": "meta-models/Muse-Glimmer-1.5-30B",
+      "modelCode": "meta-models/Muse-Glimmer-1.5-30B",
+      "name": "Meta: Muse Glimmer 1.5",
+      "reasoning": false,
+      "attachment": true,
+      "limit": {
+        "context": 262144,
+        "output": 65536
+      },
+      "cost": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.04,
+        "cache_write": 0.0
+      }
+    },
+    {
       "id": "MiniMaxAI/MiniMax-M2.5",
       "modelCode": "minimaxai/MiniMax-M2.5",
       "name": "MiniMaxAI/MiniMax-M2.5",

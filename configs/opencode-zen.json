@@ -1748,6 +1748,31 @@
       }
     },
     {
+      "id": "hy4",
+      "modelCode": "tencent/hy4",
+      "name": "Hy4",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "high"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "cost": {
+        "input": 0.834,
+        "output": 2.501,
+        "cache_read": 0.042
+      }
+    },
+    {
       "id": "kimi-k3",
       "modelCode": "moonshotai/Kimi-K3",
       "name": "Kimi K3",
@@ -1829,6 +1854,35 @@
         "output": 20,
         "cache_read": 0.4,
         "cache_write": 4
+      }
+    },
+    {
+      "id": "minimax-m3.1-flash",
+      "modelCode": "minimaxai/MiniMax-M3.1-Flash",
+      "name": "MiniMax M3.1 Flash",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1000000,
+        "output": 524288
+      },
+      "cost": {
+        "input": 0.15,
+        "output": 0.6,
+        "cache_read": 0.015,
+        "cache_write": 0.15
       }
     },
     {
@@ -2050,6 +2104,27 @@
         "input": 4,
         "output": 20,
         "cache_read": 0.2
+      }
+    },
+    {
+      "id": "nemotron-3.5-super-vl",
+      "modelCode": "nvidia/nemotron-3.5-super-vl",
+      "name": "Nemotron 3.5 Super VL",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 262144,
+        "output": 262144
+      },
+      "cost": {
+        "input": 0.15,
+        "output": 0.5,
+        "cache_read": 0.02
       }
     },
     {
@@ -2609,6 +2684,66 @@
       "id": "kokoro-82m",
       "modelCode": "opencode/kokoro-82m",
       "name": "kokoro-82m",
+      "reasoning": false,
+      "attachment": false,
+      "limit": {
+        "context": 200000,
+        "output": 20000
+      },
+      "cost": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "id": "minimax-h3-highspeed",
+      "modelCode": "minimaxai/minimax-h3-highspeed",
+      "name": "minimax-h3-highspeed",
+      "reasoning": false,
+      "attachment": false,
+      "limit": {
+        "context": 200000,
+        "output": 20000
+      },
+      "cost": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "id": "minimax-h3-image",
+      "modelCode": "minimaxai/minimax-h3-image",
+      "name": "minimax-h3-image",
+      "reasoning": false,
+      "attachment": false,
+      "limit": {
+        "context": 200000,
+        "output": 20000
+      },
+      "cost": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "id": "minimax-h3-lite",
+      "modelCode": "minimaxai/minimax-h3-lite",
+      "name": "minimax-h3-lite",
+      "reasoning": false,
+      "attachment": false,
+      "limit": {
+        "context": 200000,
+        "output": 20000
+      },
+      "cost": {
+        "input": 0,
+        "output": 0
+      }
+    },
+    {
+      "id": "minimax-h3-video",
+      "modelCode": "minimaxai/minimax-h3-video",
+      "name": "minimax-h3-video",
       "reasoning": false,
       "attachment": false,
       "limit": {
