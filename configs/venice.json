@@ -913,6 +913,35 @@
       }
     },
     {
+      "id": "deepseek-v4-1-flash-1214-unrestricted",
+      "modelCode": "deepseek-ai/deepseek-v4-1-flash-1214-unrestricted",
+      "name": "DeepSeek V4.1 Flash 1214 Unrestricted",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "cost": {
+        "input": 0.075,
+        "output": 0.3,
+        "cache_read": 0.00375
+      }
+    },
+    {
       "id": "deepseek-v4-1-flash-uncensored",
       "modelCode": "deepseek-ai/deepseek-v4-1-flash-uncensored",
       "name": "DeepSeek V4.1 Flash Uncensored",
