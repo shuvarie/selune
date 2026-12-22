@@ -990,7 +990,7 @@
     },
     {
       "id": "claude-opus-5-6",
-      "modelCode": "anthropic/claude-opus-5.6",
+      "modelCode": "anthropic/claude-opus-5-6",
       "name": "Claude Opus 5.6",
       "reasoning": true,
       "reasoning_options": [
@@ -1202,7 +1202,7 @@
     },
     {
       "id": "claude-sonnet-5-6",
-      "modelCode": "anthropic/claude-sonnet-5.6",
+      "modelCode": "anthropic/claude-sonnet-5-6",
       "name": "Claude Sonnet 5.6",
       "reasoning": true,
       "reasoning_options": [
@@ -4367,57 +4367,6 @@
       }
     },
     {
-      "id": "gpt-4o-mini-audio-preview",
-      "modelCode": "openai/gpt-4o-mini-audio-preview",
-      "name": "GPT 4o Mini Audio Preview",
-      "reasoning": false,
-      "attachment": false,
-      "limit": {
-        "context": 128000,
-        "output": 16384
-      },
-      "cost": {
-        "input": 0.15,
-        "output": 0.6,
-        "cache_read": 0.0,
-        "cache_write": 0.0
-      }
-    },
-    {
-      "id": "gpt-4o-mini-search-preview",
-      "modelCode": "openai/gpt-4o-mini-search-preview",
-      "name": "GPT 4o Mini Search Preview",
-      "reasoning": false,
-      "attachment": true,
-      "limit": {
-        "context": 128000,
-        "output": 16384
-      },
-      "cost": {
-        "input": 0.15,
-        "output": 0.6,
-        "cache_read": 0.075,
-        "cache_write": 0.0
-      }
-    },
-    {
-      "id": "gpt-4o-search-preview",
-      "modelCode": "openai/gpt-4o-search-preview",
-      "name": "GPT 4o Search Preview",
-      "reasoning": false,
-      "attachment": true,
-      "limit": {
-        "context": 128000,
-        "output": 16384
-      },
-      "cost": {
-        "input": 2.5,
-        "output": 10.0,
-        "cache_read": 1.25,
-        "cache_write": 0.0
-      }
-    },
-    {
       "id": "gpt-5",
       "modelCode": "openai/gpt-5",
       "name": "GPT-5",
@@ -7013,23 +6962,6 @@
       }
     },
     {
-      "id": "nemotron-3-ultra-550b-a55b-free",
-      "modelCode": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "name": "Nemotron 3 Ultra 550B A55B (free)",
-      "reasoning": true,
-      "attachment": false,
-      "limit": {
-        "context": 1048576,
-        "output": 104857
-      },
-      "cost": {
-        "input": 0.0,
-        "output": 0.0,
-        "cache_read": 0.0,
-        "cache_write": 0.0
-      }
-    },
-    {
       "id": "nemotron-3.5-lightning-free",
       "modelCode": "nvidia/nemotron-lightning-3.5-30b-a3b:free",
       "name": "Nemotron 3.5 Lightning 30B A3B (free)",
@@ -7111,33 +7043,6 @@
       }
     },
     {
-      "id": "o3",
-      "modelCode": "openai/o3",
-      "name": "o3",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 200000,
-        "output": 100000
-      },
-      "cost": {
-        "input": 2.0,
-        "output": 8.0,
-        "cache_read": 0.5,
-        "cache_write": 0.0
-      }
-    },
-    {
       "id": "o3-mini",
       "modelCode": "openai/o3-mini",
       "name": "O3 Mini",
@@ -7164,63 +7069,6 @@
         "input": 1.1,
         "output": 4.4,
         "cache_read": 0.55,
-        "cache_write": 0.0
-      }
-    },
-    {
-      "id": "o3-pro",
-      "modelCode": "openai/o3-pro",
-      "name": "O3 Pro",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        },
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 200000,
-        "output": 100000
-      },
-      "cost": {
-        "input": 20.0,
-        "output": 80.0,
-        "cache_read": 20.0,
-        "cache_write": 0.0
-      }
-    },
-    {
-      "id": "o4-mini",
-      "modelCode": "openai/o4-mini",
-      "name": "o4-mini",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 200000,
-        "output": 100000
-      },
-      "cost": {
-        "input": 1.1,
-        "output": 4.4,
-        "cache_read": 0.275,
         "cache_write": 0.0
       }
     },
@@ -7326,7 +7174,7 @@
       "cost": {
         "input": 0.137,
         "output": 1.37,
-        "cache_read": 0.0274,
+        "cache_read": 0.0,
         "cache_write": 0.17125
       }
     },
