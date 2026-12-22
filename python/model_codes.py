@@ -27,6 +27,7 @@ from pathlib import Path
 RE_ORG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 RE_MODEL = re.compile(r"^[A-Za-z0-9]+(?:[.-][A-Za-z0-9]+)*$")
 RE_VARIANT = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+RE_CLAUDE_VERSION = re.compile(r"^(claude-[a-z]+)-(\d{1,2})-(\d{1,2})$")
 
 # Hosts whose ids mirror upstream naming, and how much their casing counts.
 # huggingface.json carries literal upstream repo ids and wins outright; the
@@ -538,6 +539,15 @@ def resolve(provider: str, org: str | None, model: str, flags: list) -> tuple[st
     return None, model
 
 
+def dotted_claude_version(org: str | None, model: str) -> str:
+    if org != "anthropic":
+        return model
+    match = RE_CLAUDE_VERSION.match(model)
+    if match is None:
+        return model
+    return f"{match.group(1)}-{match.group(2)}.{match.group(3)}"
+
+
 def strip_dates_and_versions(model: str, raw_keys: set[str]) -> tuple[str, bool]:
     """Strip API-alias date/version suffixes when the bare form exists.
     Returns (model, stripped_flag)."""
@@ -688,6 +698,9 @@ def main() -> int:
         if e["provider"] == "chutes" and model.lower().endswith("-tee") and not tokens:
             tokens, model = ["tee"], model[: -len("-tee")]
         e["model"], e["tokens"] = model, tokens + e["forced"]
+
+    for e in entries:
+        e["model"] = dotted_claude_version(e["org"], e["model"])
 
     # Pass 5: canonical casing consensus (tiered: HF > official API > others),
     # then assemble codes. Intra-provider same-code entries are notes: they are

@@ -37,7 +37,7 @@
     },
     {
       "id": "us.anthropic.claude-haiku-5-5",
-      "modelCode": "anthropic/claude-haiku-5-5",
+      "modelCode": "anthropic/claude-haiku-5.5",
       "name": "Claude Haiku 5.5 (US)",
       "reasoning": true,
       "reasoning_options": [
@@ -69,7 +69,7 @@
     },
     {
       "id": "us.anthropic.claude-sonnet-5-5",
-      "modelCode": "anthropic/claude-sonnet-5-5",
+      "modelCode": "anthropic/claude-sonnet-5.5",
       "name": "Claude Sonnet 5.5 (US)",
       "reasoning": true,
       "reasoning_options": [
@@ -158,7 +158,7 @@
     },
     {
       "id": "us.anthropic.claude-sonnet-4-6",
-      "modelCode": "anthropic/claude-sonnet-4-6",
+      "modelCode": "anthropic/claude-sonnet-4.6",
       "name": "Claude Sonnet 4.6 (US)",
       "reasoning": true,
       "reasoning_options": [
@@ -219,7 +219,7 @@
     },
     {
       "id": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
-      "modelCode": "anthropic/claude-haiku-4-5",
+      "modelCode": "anthropic/claude-haiku-4.5",
       "name": "Claude Haiku 4.5 (US)",
       "reasoning": true,
       "reasoning_options": [
@@ -309,7 +309,7 @@
     },
     {
       "id": "us.anthropic.claude-opus-4-7",
-      "modelCode": "anthropic/claude-opus-4-7",
+      "modelCode": "anthropic/claude-opus-4.7",
       "name": "Claude Opus 4.7 (US)",
       "reasoning": true,
       "reasoning_options": [
@@ -341,7 +341,7 @@
     },
     {
       "id": "us.anthropic.claude-opus-4-6-v1",
-      "modelCode": "anthropic/claude-opus-4-6",
+      "modelCode": "anthropic/claude-opus-4.6",
       "name": "Claude Opus 4.6 (US)",
       "reasoning": true,
       "reasoning_options": [
@@ -376,7 +376,7 @@
     },
     {
       "id": "us.anthropic.claude-opus-4-5-20251101-v1:0",
-      "modelCode": "anthropic/claude-opus-4-5",
+      "modelCode": "anthropic/claude-opus-4.5",
       "name": "Claude Opus 4.5 (US)",
       "reasoning": true,
       "reasoning_options": [
@@ -520,7 +520,7 @@
     },
     {
       "id": "us.anthropic.claude-fable-5-1",
-      "modelCode": "anthropic/claude-fable-5-1",
+      "modelCode": "anthropic/claude-fable-5.1",
       "name": "Claude Fable 5.1 (US)",
       "reasoning": true,
       "reasoning_options": [
@@ -1090,7 +1090,7 @@
     },
     {
       "id": "us.anthropic.claude-fable-5-2",
-      "modelCode": "anthropic/claude-fable-5-2",
+      "modelCode": "anthropic/claude-fable-5.2",
       "name": "Claude Fable 5.2 (US)",
       "reasoning": true,
       "reasoning_options": [
@@ -1119,7 +1119,7 @@
     },
     {
       "id": "us.anthropic.claude-opus-5-6",
-      "modelCode": "anthropic/claude-opus-5-6",
+      "modelCode": "anthropic/claude-opus-5.6",
       "name": "Claude Opus 5.6 (US)",
       "reasoning": true,
       "reasoning_options": [
@@ -1148,7 +1148,7 @@
     },
     {
       "id": "us.anthropic.claude-sonnet-5-6",
-      "modelCode": "anthropic/claude-sonnet-5-6",
+      "modelCode": "anthropic/claude-sonnet-5.6",
       "name": "Claude Sonnet 5.6 (US)",
       "reasoning": true,
       "reasoning_options": [

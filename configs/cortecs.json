@@ -10,7 +10,7 @@
   "models": [
     {
       "id": "claude-haiku-4-5",
-      "modelCode": "anthropic/claude-haiku-4-5",
+      "modelCode": "anthropic/claude-haiku-4.5",
       "name": "Claude Haiku 4.5 (latest)",
       "reasoning": true,
       "reasoning_options": [
@@ -39,7 +39,7 @@
     },
     {
       "id": "claude-haiku-5.5",
-      "modelCode": "anthropic/claude-haiku-5-5",
+      "modelCode": "anthropic/claude-haiku-5.5",
       "name": "Claude Haiku 5.5",
       "reasoning": true,
       "reasoning_options": [
@@ -64,7 +64,7 @@
     },
     {
       "id": "claude-opus4-5",
-      "modelCode": "anthropic/claude-opus-4-5",
+      "modelCode": "anthropic/claude-opus-4.5",
       "name": "Claude Opus 4.5 (latest)",
       "reasoning": true,
       "reasoning_options": [
@@ -93,7 +93,7 @@
     },
     {
       "id": "claude-opus4-6",
-      "modelCode": "anthropic/claude-opus-4-6",
+      "modelCode": "anthropic/claude-opus-4.6",
       "name": "Claude Opus 4.6",
       "reasoning": true,
       "reasoning_options": [
@@ -122,7 +122,7 @@
     },
     {
       "id": "claude-opus4-7",
-      "modelCode": "anthropic/claude-opus-4-7",
+      "modelCode": "anthropic/claude-opus-4.7",
       "name": "Claude Opus 4.7",
       "reasoning": true,
       "reasoning_options": [
@@ -251,7 +251,7 @@
     },
     {
       "id": "claude-4-6-sonnet",
-      "modelCode": "anthropic/claude-sonnet-4-6",
+      "modelCode": "anthropic/claude-sonnet-4.6",
       "name": "Claude Sonnet 4.6",
       "reasoning": true,
       "reasoning_options": [
@@ -305,7 +305,7 @@
     },
     {
       "id": "claude-sonnet-5.5",
-      "modelCode": "anthropic/claude-sonnet-5-5",
+      "modelCode": "anthropic/claude-sonnet-5.5",
       "name": "Claude Sonnet 5.5",
       "reasoning": true,
       "reasoning_options": [

@@ -8,7 +8,7 @@
   "models": [
     {
       "id": "eu.anthropic.claude-haiku-5-5",
-      "modelCode": "anthropic/claude-haiku-5-5",
+      "modelCode": "anthropic/claude-haiku-5.5",
       "name": "Claude Haiku 5.5 (EU)",
       "reasoning": true,
       "reasoning_options": [
@@ -40,7 +40,7 @@
     },
     {
       "id": "eu.anthropic.claude-sonnet-5-5",
-      "modelCode": "anthropic/claude-sonnet-5-5",
+      "modelCode": "anthropic/claude-sonnet-5.5",
       "name": "Claude Sonnet 5.5 (EU)",
       "reasoning": true,
       "reasoning_options": [
@@ -101,7 +101,7 @@
     },
     {
       "id": "eu.anthropic.claude-sonnet-4-6",
-      "modelCode": "anthropic/claude-sonnet-4-6",
+      "modelCode": "anthropic/claude-sonnet-4.6",
       "name": "Claude Sonnet 4.6 (EU)",
       "reasoning": true,
       "reasoning_options": [
@@ -162,7 +162,7 @@
     },
     {
       "id": "eu.anthropic.claude-haiku-4-5-20251001-v1:0",
-      "modelCode": "anthropic/claude-haiku-4-5",
+      "modelCode": "anthropic/claude-haiku-4.5",
       "name": "Claude Haiku 4.5 (EU)",
       "reasoning": true,
       "reasoning_options": [
@@ -252,7 +252,7 @@
     },
     {
       "id": "eu.anthropic.claude-opus-4-7",
-      "modelCode": "anthropic/claude-opus-4-7",
+      "modelCode": "anthropic/claude-opus-4.7",
       "name": "Claude Opus 4.7 (EU)",
       "reasoning": true,
       "reasoning_options": [
@@ -284,7 +284,7 @@
     },
     {
       "id": "eu.anthropic.claude-opus-4-6-v1",
-      "modelCode": "anthropic/claude-opus-4-6",
+      "modelCode": "anthropic/claude-opus-4.6",
       "name": "Claude Opus 4.6 (EU)",
       "reasoning": true,
       "reasoning_options": [
@@ -319,7 +319,7 @@
     },
     {
       "id": "eu.anthropic.claude-opus-4-5-20251101-v1:0",
-      "modelCode": "anthropic/claude-opus-4-5",
+      "modelCode": "anthropic/claude-opus-4.5",
       "name": "Claude Opus 4.5 (EU)",
       "reasoning": true,
       "reasoning_options": [
@@ -507,7 +507,7 @@
     },
     {
       "id": "eu.anthropic.claude-opus-5-6",
-      "modelCode": "anthropic/claude-opus-5-6",
+      "modelCode": "anthropic/claude-opus-5.6",
       "name": "Claude Opus 5.6 (EU)",
       "reasoning": true,
       "reasoning_options": [
@@ -536,7 +536,7 @@
     },
     {
       "id": "eu.anthropic.claude-sonnet-5-6",
-      "modelCode": "anthropic/claude-sonnet-5-6",
+      "modelCode": "anthropic/claude-sonnet-5.6",
       "name": "Claude Sonnet 5.6 (EU)",
       "reasoning": true,
       "reasoning_options": [

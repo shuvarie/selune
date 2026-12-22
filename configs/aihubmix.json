@@ -235,7 +235,7 @@
     },
     {
       "id": "anthropic-opus-4-6",
-      "modelCode": "anthropic/claude-opus-4-6",
+      "modelCode": "anthropic/claude-opus-4.6",
       "name": "Anthropic Opus 4.6",
       "reasoning": true,
       "reasoning_options": [
@@ -517,7 +517,7 @@
     },
     {
       "id": "claude-fable-5-1",
-      "modelCode": "anthropic/claude-fable-5-1",
+      "modelCode": "anthropic/claude-fable-5.1",
       "name": "Claude Fable 5.1",
       "reasoning": true,
       "reasoning_options": [
@@ -549,7 +549,7 @@
     },
     {
       "id": "claude-fable-5-2",
-      "modelCode": "anthropic/claude-fable-5-2",
+      "modelCode": "anthropic/claude-fable-5.2",
       "name": "Claude Fable 5.2",
       "reasoning": true,
       "reasoning_options": [
@@ -578,7 +578,7 @@
     },
     {
       "id": "claude-haiku-4-5",
-      "modelCode": "anthropic/claude-haiku-4-5",
+      "modelCode": "anthropic/claude-haiku-4.5",
       "name": "Claude Haiku 4.5 (latest)",
       "reasoning": true,
       "reasoning_options": [
@@ -603,7 +603,7 @@
     },
     {
       "id": "claude-haiku-5-5",
-      "modelCode": "anthropic/claude-haiku-5-5",
+      "modelCode": "anthropic/claude-haiku-5.5",
       "name": "Claude Haiku 5.5",
       "reasoning": true,
       "reasoning_options": [
@@ -660,7 +660,7 @@
     },
     {
       "id": "claude-opus-4-5",
-      "modelCode": "anthropic/claude-opus-4-5",
+      "modelCode": "anthropic/claude-opus-4.5",
       "name": "Claude Opus 4.5 (latest)",
       "reasoning": true,
       "reasoning_options": [
@@ -694,7 +694,7 @@
     },
     {
       "id": "claude-opus-4-5-think",
-      "modelCode": "anthropic/claude-opus-4-5:think",
+      "modelCode": "anthropic/claude-opus-4.5:think",
       "name": "Claude Opus 4.5 Thinking",
       "reasoning": true,
       "reasoning_options": [
@@ -728,7 +728,7 @@
     },
     {
       "id": "claude-opus-4-6",
-      "modelCode": "anthropic/claude-opus-4-6",
+      "modelCode": "anthropic/claude-opus-4.6",
       "name": "Claude Opus 4.6",
       "reasoning": true,
       "reasoning_options": [
@@ -763,7 +763,7 @@
     },
     {
       "id": "claude-opus-4-6-think",
-      "modelCode": "anthropic/claude-opus-4-6:think",
+      "modelCode": "anthropic/claude-opus-4.6:think",
       "name": "Claude Opus 4.6 Thinking",
       "reasoning": true,
       "reasoning_options": [
@@ -798,7 +798,7 @@
     },
     {
       "id": "claude-opus-4-7",
-      "modelCode": "anthropic/claude-opus-4-7",
+      "modelCode": "anthropic/claude-opus-4.7",
       "name": "Claude Opus 4.7",
       "reasoning": true,
       "reasoning_options": [
@@ -830,7 +830,7 @@
     },
     {
       "id": "claude-opus-4-7-think",
-      "modelCode": "anthropic/claude-opus-4-7:think",
+      "modelCode": "anthropic/claude-opus-4.7:think",
       "name": "Claude Opus 4.7 Thinking",
       "reasoning": true,
       "reasoning_options": [
@@ -990,7 +990,7 @@
     },
     {
       "id": "claude-opus-5-6",
-      "modelCode": "anthropic/claude-opus-5-6",
+      "modelCode": "anthropic/claude-opus-5.6",
       "name": "Claude Opus 5.6",
       "reasoning": true,
       "reasoning_options": [
@@ -1071,7 +1071,7 @@
     },
     {
       "id": "claude-sonnet-4-6",
-      "modelCode": "anthropic/claude-sonnet-4-6",
+      "modelCode": "anthropic/claude-sonnet-4.6",
       "name": "Claude Sonnet 4.6",
       "reasoning": true,
       "reasoning_options": [
@@ -1106,7 +1106,7 @@
     },
     {
       "id": "claude-sonnet-4-6-think",
-      "modelCode": "anthropic/claude-sonnet-4-6:think",
+      "modelCode": "anthropic/claude-sonnet-4.6:think",
       "name": "Claude Sonnet 4.6 Thinking",
       "reasoning": true,
       "reasoning_options": [
@@ -1173,7 +1173,7 @@
     },
     {
       "id": "claude-sonnet-5-5",
-      "modelCode": "anthropic/claude-sonnet-5-5",
+      "modelCode": "anthropic/claude-sonnet-5.5",
       "name": "Claude Sonnet 5.5",
       "reasoning": true,
       "reasoning_options": [
@@ -1202,7 +1202,7 @@
     },
     {
       "id": "claude-sonnet-5-6",
-      "modelCode": "anthropic/claude-sonnet-5-6",
+      "modelCode": "anthropic/claude-sonnet-5.6",
       "name": "Claude Sonnet 5.6",
       "reasoning": true,
       "reasoning_options": [

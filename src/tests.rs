@@ -280,9 +280,10 @@ fn provider_lookup_by_model_code() {
         .iter()
         .find(|p| p.id == InferenceProvider("anthropic".into()))
         .unwrap();
-    let code: ModelCode = "anthropic/claude-sonnet-4-6".parse().unwrap();
+    let expected = anthropic.models.first().expect("anthropic has models");
+    let code: ModelCode = expected.model_code.to_string().parse().unwrap();
     let model = anthropic.model_by_code(&code).unwrap();
-    assert_eq!(model.id, "claude-sonnet-4-6");
+    assert_eq!(model.id, expected.id);
     assert_eq!(model.model_code, code);
 }
 
