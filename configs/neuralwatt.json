@@ -71,35 +71,6 @@
       }
     },
     {
-      "id": "deepseek-ai/DeepSeek-V4.1-Flash-kestrel-1017",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash-kestrel-1017",
-      "name": "DeepSeek V4.1 Flash 1017 (kestrel-1)",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        },
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 1048560,
-        "output": 393216
-      },
-      "cost": {
-        "input": 0.15,
-        "output": 0.6,
-        "cache_read": 0.015
-      }
-    },
-    {
       "id": "deepseek-v4.1-flash-flex",
       "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash:flex",
       "name": "DeepSeek V4.1 Flash Flex",

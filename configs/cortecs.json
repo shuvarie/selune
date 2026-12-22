@@ -379,8 +379,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.224,
-        "output": 0.269
+        "input": 0.238,
+        "output": 0.286
       }
     },
     {
@@ -541,30 +541,6 @@
       }
     },
     {
-      "id": "glm-5.2",
-      "modelCode": "zai-org/glm-5.2",
-      "name": "GLM-5.2",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "high",
-            "max"
-          ]
-        }
-      ],
-      "attachment": false,
-      "limit": {
-        "context": 1048576,
-        "output": 104857
-      },
-      "cost": {
-        "input": 1.331,
-        "output": 3.993
-      }
-    },
-    {
       "id": "glm-5.3",
       "modelCode": "zai-org/GLM-5.3",
       "name": "GLM-5.3",
@@ -586,7 +562,7 @@
       },
       "cost": {
         "input": 0.476,
-        "output": 1.906
+        "output": 1.905
       }
     },
     {
@@ -611,7 +587,7 @@
       },
       "cost": {
         "input": 0.095,
-        "output": 0.334
+        "output": 0.333
       }
     },
     {
@@ -1643,7 +1619,7 @@
       },
       "cost": {
         "input": 0.6,
-        "output": 3.335
+        "output": 3.334
       }
     },
     {
@@ -2863,7 +2839,7 @@
       },
       "cost": {
         "input": 0.095,
-        "output": 0.334
+        "output": 0.333
       }
     },
     {
@@ -3578,7 +3554,7 @@
       },
       "cost": {
         "input": 0.6,
-        "output": 3.335
+        "output": 3.334
       }
     },
     {
