@@ -3638,6 +3638,35 @@
       }
     },
     {
+      "id": "gemini-helium",
+      "modelCode": "google/gemini-helium",
+      "name": "Gemini Helium",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "cost": {
+        "input": 1.65,
+        "output": 8.25,
+        "cache_read": 0.0825,
+        "cache_write": 0.0
+      }
+    },
+    {
       "id": "gemini-nano-banana-2.1",
       "modelCode": "google/gemini-nano-banana-2.1",
       "name": "Gemini Nano Banana 2.1",
@@ -6002,6 +6031,33 @@
         "input": 0.845,
         "output": 2.535,
         "cache_read": 0.04225,
+        "cache_write": 0.0
+      }
+    },
+    {
+      "id": "intellect-4-free",
+      "modelCode": "primeintellect/intellect-4:free",
+      "name": "Intellect 4 (free)",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "cost": {
+        "input": 0.0,
+        "output": 0.0,
+        "cache_read": 0.0,
         "cache_write": 0.0
       }
     },
