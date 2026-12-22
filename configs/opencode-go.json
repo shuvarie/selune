@@ -596,6 +596,33 @@
       }
     },
     {
+      "id": "kimi-k3.2-flash",
+      "modelCode": "moonshotai/Kimi-K3.2-Flash",
+      "name": "Kimi K3.2 Flash",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "cost": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.006,
+        "cache_write": 0.3
+      }
+    },
+    {
       "id": "longcat-2.0",
       "modelCode": "meituan-longcat/longcat-2.0",
       "name": "LongCat-2.0",

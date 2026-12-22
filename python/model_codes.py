@@ -330,6 +330,8 @@ KEY_ALIASES = {
 # Explicit (provider, id) -> (org, model, variant) for ids the generic rules
 # cannot resolve unambiguously.
 OVERRIDES = {
+    ("opencode-go", "kimi-k3.2-flash"): ("moonshotai", "Kimi-K3.2-Flash", None),
+    ("kimi-code", "k3.2-flash"): ("moonshotai", "Kimi-K3.2-Flash", None),
     ("moonshotai", "kimi-k3.1-pro"): ("moonshotai", "Kimi-K3.1-Pro", None),
     ("moonshotai", "kimi-k3.1-pro-highspeed"): ("moonshotai", "Kimi-K3.1-Pro", "highspeed"),
     ("moonshotai-cn", "kimi-k3.1-pro"): ("moonshotai", "Kimi-K3.1-Pro", None),
