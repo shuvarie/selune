@@ -113,6 +113,32 @@
       }
     },
     {
+      "id": "deepseek-v4.1-flash-1214-economy",
+      "modelCode": "deepseek-ai/deepseek-v4.1-flash-1214-economy",
+      "name": "DeepSeek V4.1 Flash 1214 (Economy)",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1000000,
+        "output": 384000
+      },
+      "cost": {
+        "input": 0.2,
+        "output": 0.75,
+        "cache_read": 0.004
+      }
+    },
+    {
       "id": "ergo-1.0",
       "modelCode": "amazon/ergo-1.0",
       "name": "Ergo 1.0",
@@ -241,7 +267,33 @@
       "cost": {
         "input": 1.7,
         "output": 5,
-        "cache_read": 0.16
+        "cache_read": 0.28
+      }
+    },
+    {
+      "id": "glm-5.4-economy",
+      "modelCode": "zai-org/glm-5.4-economy",
+      "name": "GLM-5.4 (Economy)",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "cost": {
+        "input": 1.1,
+        "output": 3.6,
+        "cache_read": 0.24
       }
     },
     {

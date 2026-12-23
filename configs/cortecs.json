@@ -479,7 +479,7 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.143,
+        "input": 0.114,
         "output": 0.476
       }
     },
@@ -1603,7 +1603,7 @@
         "output": 26214
       },
       "cost": {
-        "input": 0.679,
+        "input": 0.554,
         "output": 3.249
       }
     },
@@ -2135,8 +2135,8 @@
       "reasoning": true,
       "attachment": true,
       "limit": {
-        "context": 262000,
-        "output": 26200
+        "context": 256000,
+        "output": 25600
       },
       "cost": {
         "input": 0.17,
@@ -2429,7 +2429,7 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.143,
+        "input": 0.114,
         "output": 0.476
       }
     },
@@ -4306,8 +4306,8 @@
       ],
       "attachment": false,
       "limit": {
-        "context": 262000,
-        "output": 26200
+        "context": 256000,
+        "output": 25600
       },
       "cost": {
         "input": 0.17,
