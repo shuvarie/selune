@@ -6310,8 +6310,8 @@
       ],
       "attachment": true,
       "limit": {
-        "context": 1000000,
-        "output": 262144
+        "context": 1048576,
+        "output": 1048576
       },
       "cost": {
         "input": 0.8,
@@ -7805,6 +7805,66 @@
       }
     },
     {
+      "id": "upstage/solar-mini-4.5",
+      "modelCode": "upstage/solar-mini-4-5",
+      "name": "Solar Mini 4.5",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 524288,
+        "output": 131072
+      },
+      "cost": {
+        "input": 0.03,
+        "output": 0.12,
+        "cache_read": 0.003
+      }
+    },
+    {
+      "id": "upstage/solar-pro-4",
+      "modelCode": "upstage/solar-pro-4",
+      "name": "Solar Pro 4",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 524288,
+        "output": 131072
+      },
+      "cost": {
+        "input": 0.15,
+        "output": 0.6,
+        "cache_read": 0.03
+      }
+    },
+    {
       "id": "stepfun/step-3.7-flash",
       "modelCode": "stepfun-ai/step-3.7-flash",
       "name": "Step 3.7 Flash",
@@ -7953,13 +8013,13 @@
       ],
       "attachment": true,
       "limit": {
-        "context": 1024000,
-        "output": 64000
+        "context": 1048576,
+        "output": 131072
       },
       "cost": {
-        "input": 0.417,
-        "output": 1.2505,
-        "cache_read": 0.021
+        "input": 0.834,
+        "output": 2.501,
+        "cache_read": 0.042
       }
     },
     {

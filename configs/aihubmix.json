@@ -1011,10 +1011,10 @@
         "output": 128000
       },
       "cost": {
-        "input": 4.0,
-        "output": 20.0,
-        "cache_read": 0.2,
-        "cache_write": 5.0
+        "input": 4.4,
+        "output": 22.0,
+        "cache_read": 0.22,
+        "cache_write": 5.5
       }
     },
     {
@@ -1223,10 +1223,10 @@
         "output": 128000
       },
       "cost": {
-        "input": 2.0,
-        "output": 10.0,
-        "cache_read": 0.1,
-        "cache_write": 2.5
+        "input": 2.2,
+        "output": 11.0,
+        "cache_read": 0.11,
+        "cache_write": 2.75
       }
     },
     {
@@ -2173,6 +2173,36 @@
       }
     },
     {
+      "id": "daisyrose-27b",
+      "modelCode": "aihubmix/daisyrose-27b",
+      "name": "Daisyrose 27B",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "xhigh"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 262144,
+        "output": 26214
+      },
+      "cost": {
+        "input": 0.2,
+        "output": 2.5,
+        "cache_read": 0.05,
+        "cache_write": 0.0
+      }
+    },
+    {
       "id": "deepseek-v3.2",
       "modelCode": "deepseek-ai/deepseek-v3.2",
       "name": "DeepSeek V3.2",
@@ -2825,6 +2855,51 @@
       }
     },
     {
+      "id": "doubao-seed-2-2-turbo",
+      "modelCode": "bytedance-seed/doubao-seed-2-2-turbo",
+      "name": "Doubao Seed 2.2 Turbo",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "cost": {
+        "input": 0.46475,
+        "output": 2.32375,
+        "cache_read": 0.09295,
+        "cache_write": 0.0
+      }
+    },
+    {
+      "id": "ergo-1.0",
+      "modelCode": "amazon/ergo-1.0",
+      "name": "Ergo 1.0",
+      "reasoning": false,
+      "attachment": false,
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "cost": {
+        "input": 1.0,
+        "output": 3.0,
+        "cache_read": 0.03,
+        "cache_write": 0.0
+      }
+    },
+    {
       "id": "ernie-4.5",
       "modelCode": "baidu/ernie-4.5",
       "name": "ERNIE 4.5",
@@ -3030,6 +3105,23 @@
       "cost": {
         "input": 0.136,
         "output": 0.544,
+        "cache_read": 0.0,
+        "cache_write": 0.0
+      }
+    },
+    {
+      "id": "flint-v1.1-free",
+      "modelCode": "aihubmix/flint-v1.1:free",
+      "name": "Flint V1.1 (free)",
+      "reasoning": false,
+      "attachment": false,
+      "limit": {
+        "context": 262144,
+        "output": 26214
+      },
+      "cost": {
+        "input": 0.0,
+        "output": 0.0,
         "cache_read": 0.0,
         "cache_write": 0.0
       }
@@ -6042,6 +6134,36 @@
       }
     },
     {
+      "id": "inkling-2-small",
+      "modelCode": "thinkingmachines/Inkling-2-Small",
+      "name": "Inkling 2 Small",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048576,
+        "output": 104857
+      },
+      "cost": {
+        "input": 0.3,
+        "output": 1.0,
+        "cache_read": 0.03,
+        "cache_write": 0.0
+      }
+    },
+    {
       "id": "intellect-4-free",
       "modelCode": "primeintellect/intellect-4:free",
       "name": "Intellect 4 (free)",
@@ -6412,6 +6534,28 @@
         "input": 0.06,
         "output": 0.18,
         "cache_read": 0.012,
+        "cache_write": 0.0
+      }
+    },
+    {
+      "id": "ling-3.1-flash",
+      "modelCode": "inclusionai/ling-3.1-flash",
+      "name": "Ling 3.1 Flash",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 1000000,
+        "output": 100000
+      },
+      "cost": {
+        "input": 0.3,
+        "output": 0.9,
+        "cache_read": 0.06,
         "cache_write": 0.0
       }
     },
@@ -7764,6 +7908,37 @@
       }
     },
     {
+      "id": "solar-mini-4-5",
+      "modelCode": "upstage/solar-mini-4-5",
+      "name": "Solar Mini 4.5",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 524288,
+        "output": 131072
+      },
+      "cost": {
+        "input": 0.1,
+        "output": 0.4,
+        "cache_read": 0.01,
+        "cache_write": 0.0
+      }
+    },
+    {
       "id": "solar-pro4",
       "modelCode": "upstage/solar-pro4",
       "name": "Solar Pro4",
@@ -7835,6 +8010,35 @@
         "input": 0.22,
         "output": 1.32,
         "cache_read": 0.044,
+        "cache_write": 0.0
+      }
+    },
+    {
+      "id": "step-5",
+      "modelCode": "stepfun-ai/step-5",
+      "name": "Step 5",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1000000,
+        "output": 64000
+      },
+      "cost": {
+        "input": 1.08,
+        "output": 3.0888,
+        "cache_read": 0.108,
         "cache_write": 0.0
       }
     },
@@ -7925,7 +8129,7 @@
         "output": 20480
       },
       "cost": {
-        "input": 0.98591,
+        "input": 0.70423,
         "output": 3.09859,
         "cache_read": 0.16901,
         "cache_write": 0.0

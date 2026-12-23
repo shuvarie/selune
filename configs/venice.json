@@ -763,33 +763,6 @@
       }
     },
     {
-      "id": "deepseek-v4-1-flash",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash",
-      "name": "DeepSeek V4.1 Flash",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "low",
-            "high",
-            "max"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 1000000,
-        "output": 262144
-      },
-      "cost": {
-        "input": 0.3,
-        "output": 1.2,
-        "cache_read": 0.0075
-      }
-    },
-    {
       "id": "deepseek-v4-1-flash-1214",
       "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "name": "DeepSeek V4.1 Flash (1214)",
@@ -919,14 +892,12 @@
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "toggle"
-        },
-        {
           "type": "effort",
           "values": [
+            "none",
             "low",
-            "medium",
-            "high"
+            "high",
+            "max"
           ]
         }
       ],
@@ -2961,33 +2932,6 @@
         "input": 5.0,
         "output": 25.0,
         "cache_read": 0.25
-      }
-    },
-    {
-      "id": "nvidia-nemotron-3-ultra-550b-a55b",
-      "modelCode": "nvidia/nemotron-3-ultra-550b-a55b",
-      "name": "NVIDIA Nemotron 3 Ultra",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": false,
-      "limit": {
-        "context": 256000,
-        "output": 32768
-      },
-      "cost": {
-        "input": 0.5,
-        "output": 2.2,
-        "cache_read": 0.1
       }
     },
     {
