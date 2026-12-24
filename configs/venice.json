@@ -138,6 +138,22 @@
       }
     },
     {
+      "id": "arlen-1",
+      "modelCode": "venice/arlen-1",
+      "name": "Arlen",
+      "reasoning": true,
+      "attachment": true,
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "cost": {
+        "input": 1.875,
+        "output": 6.25,
+        "cache_read": 0.1875
+      }
+    },
+    {
       "id": "claude-fable-5",
       "modelCode": "anthropic/claude-fable-5",
       "name": "Claude Fable 5",
@@ -1177,6 +1193,35 @@
         "input": 0.0825,
         "output": 0.275,
         "cache_read": 0.0165
+      }
+    },
+    {
+      "id": "z-ai-glm-5-4",
+      "modelCode": "zai-org/glm-5.4",
+      "name": "GLM 5.4",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "cost": {
+        "input": 1.4,
+        "output": 4.4,
+        "cache_read": 0.26
       }
     },
     {
@@ -2464,7 +2509,7 @@
           ]
         }
       ],
-      "attachment": false,
+      "attachment": true,
       "limit": {
         "context": 1048576,
         "output": 64000

@@ -5523,7 +5523,7 @@
     {
       "id": "gpt-6.3-astra",
       "modelCode": "openai/gpt-6.3-astra",
-      "name": "GPT 6.3 Astra",
+      "name": "GPT-6.3 Astra",
       "reasoning": true,
       "reasoning_options": [
         {
@@ -5532,8 +5532,7 @@
             "low",
             "medium",
             "high",
-            "xhigh",
-            "max"
+            "xhigh"
           ]
         }
       ],
@@ -7106,6 +7105,23 @@
       }
     },
     {
+      "id": "nemotron-3-ultra-550b-a55b-free",
+      "modelCode": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "name": "Nemotron 3 Ultra 550B A55B (free)",
+      "reasoning": true,
+      "attachment": false,
+      "limit": {
+        "context": 1048576,
+        "output": 104857
+      },
+      "cost": {
+        "input": 0.0,
+        "output": 0.0,
+        "cache_read": 0.0,
+        "cache_write": 0.0
+      }
+    },
+    {
       "id": "nemotron-3.5-lightning-free",
       "modelCode": "nvidia/nemotron-lightning-3.5-30b-a3b:free",
       "name": "Nemotron 3.5 Lightning 30B A3B (free)",
@@ -8036,9 +8052,9 @@
         "output": 64000
       },
       "cost": {
-        "input": 1.08,
-        "output": 3.0888,
-        "cache_read": 0.108,
+        "input": 1.13,
+        "output": 3.24,
+        "cache_read": 0.113,
         "cache_write": 0.0
       }
     },
@@ -8063,9 +8079,9 @@
         "output": 64000
       },
       "cost": {
-        "input": 1.08,
-        "output": 3.0888,
-        "cache_read": 0.108,
+        "input": 1.13,
+        "output": 3.24,
+        "cache_read": 0.113,
         "cache_write": 0.0
       }
     },

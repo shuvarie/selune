@@ -179,6 +179,34 @@
       }
     },
     {
+      "id": "vercel/auto",
+      "modelCode": "vercel/auto",
+      "name": "Auto",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 872000,
+        "output": 128000
+      },
+      "cost": {
+        "input": 0.0,
+        "output": 0.0
+      }
+    },
+    {
       "id": "reflection/beam",
       "modelCode": "reflection/beam",
       "name": "Beam 1.0",
@@ -8038,7 +8066,7 @@
       ],
       "attachment": true,
       "limit": {
-        "context": 1024000,
+        "context": 262144,
         "output": 64000
       },
       "cost": {
@@ -8070,6 +8098,34 @@
         "input": 0.834,
         "output": 2.501,
         "cache_read": 0.042
+      }
+    },
+    {
+      "id": "tencent/hy4.1-flash",
+      "modelCode": "tencent/hy4.1-flash",
+      "name": "Tencent Hy4.1 Flash",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "high"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1024000,
+        "output": 64000
+      },
+      "cost": {
+        "input": 0.07,
+        "output": 0.281,
+        "cache_read": 0.003
       }
     },
     {

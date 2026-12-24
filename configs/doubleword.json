@@ -361,7 +361,7 @@
     },
     {
       "id": "Qwen/Qwen3-14B-FP8",
-      "modelCode": "qwen/Qwen3-14B:fp8",
+      "modelCode": "qwen/Qwen3-14B-FP8",
       "name": "Qwen3 14B FP8",
       "reasoning": true,
       "attachment": false,
