@@ -467,31 +467,6 @@
       }
     },
     {
-      "id": "hy4-flash",
-      "modelCode": "tencent/Hy4-flash",
-      "name": "Hy4 flash",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "high"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 1048576,
-        "output": 65536
-      },
-      "cost": {
-        "input": 0.07,
-        "output": 0.281,
-        "cache_read": 0.003
-      }
-    },
-    {
       "id": "hy4-preview",
       "modelCode": "tencent/hy4-preview",
       "name": "Hy4 preview",
@@ -514,6 +489,31 @@
         "input": 0.834,
         "output": 2.501,
         "cache_read": 0.042
+      }
+    },
+    {
+      "id": "hy4-flash",
+      "modelCode": "tencent/Hy4-flash",
+      "name": "Hy4.1 flash",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "high"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "cost": {
+        "input": 0.07,
+        "output": 0.281,
+        "cache_read": 0.003
       }
     },
     {
@@ -1114,6 +1114,58 @@
         "input": 1,
         "output": 2.7,
         "cache_read": 0.1
+      }
+    },
+    {
+      "id": "subq-savant-1.4",
+      "modelCode": "opencode/subq-savant-1.4",
+      "name": "SubQ Savant 1.4",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 4194304,
+        "output": 4194304
+      },
+      "cost": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache_read": 0.01
+      }
+    },
+    {
+      "id": "subq-savant-1.5",
+      "modelCode": "opencode/subq-savant-1.5",
+      "name": "SubQ Savant 1.5",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 4194304,
+        "output": 4194304
+      },
+      "cost": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache_read": 0.01
       }
     }
   ]

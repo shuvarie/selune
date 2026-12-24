@@ -379,7 +379,7 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.238,
+        "input": 0.239,
         "output": 0.286
       }
     },
@@ -400,12 +400,12 @@
       ],
       "attachment": false,
       "limit": {
-        "context": 1000000,
-        "output": 100000
+        "context": 1048576,
+        "output": 104857
       },
       "cost": {
-        "input": 1.526,
-        "output": 3.052
+        "input": 1.62,
+        "output": 3.24
       }
     },
     {
@@ -429,8 +429,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.269,
-        "output": 1.077
+        "input": 0.286,
+        "output": 1.143
       }
     },
     {
@@ -454,8 +454,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.191,
-        "output": 0.572
+        "input": 0.286,
+        "output": 0.429
       }
     },
     {
@@ -479,8 +479,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.114,
-        "output": 0.476
+        "input": 0.115,
+        "output": 0.477
       }
     },
     {
@@ -521,8 +521,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.916,
-        "output": 2.749
+        "input": 0.953,
+        "output": 2.859
       }
     },
     {
@@ -561,8 +561,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.476,
-        "output": 1.905
+        "input": 0.477,
+        "output": 1.908
       }
     },
     {
@@ -587,7 +587,7 @@
       },
       "cost": {
         "input": 0.095,
-        "output": 0.333
+        "output": 0.334
       }
     },
     {
@@ -1478,21 +1478,6 @@
       }
     },
     {
-      "id": "gemma-3-27b-it",
-      "modelCode": "google/gemma-3-27b-it",
-      "name": "Gemma 3 27B IT",
-      "reasoning": true,
-      "attachment": true,
-      "limit": {
-        "context": 131000,
-        "output": 13100
-      },
-      "cost": {
-        "input": 0.089,
-        "output": 0.268
-      }
-    },
-    {
       "id": "gemma-4-26b-a4b-it",
       "modelCode": "google/gemma-4-26b-a4b-it",
       "name": "Gemma 4 26B A4B IT",
@@ -1520,21 +1505,6 @@
       "cost": {
         "input": 0.2,
         "output": 0.35
-      }
-    },
-    {
-      "id": "hermes-4-405b",
-      "modelCode": "nousresearch/Hermes-4-405B",
-      "name": "Hermes 4 405B",
-      "reasoning": false,
-      "attachment": false,
-      "limit": {
-        "context": 128000,
-        "output": 12800
-      },
-      "cost": {
-        "input": 0.894,
-        "output": 2.683
       }
     },
     {
@@ -1603,8 +1573,8 @@
         "output": 26214
       },
       "cost": {
-        "input": 0.554,
-        "output": 3.249
+        "input": 0.544,
+        "output": 3.254
       }
     },
     {
@@ -1618,8 +1588,8 @@
         "output": 26214
       },
       "cost": {
-        "input": 0.6,
-        "output": 3.334
+        "input": 0.601,
+        "output": 3.34
       }
     },
     {
@@ -1639,8 +1609,8 @@
       ],
       "attachment": true,
       "limit": {
-        "context": 1024000,
-        "output": 102400
+        "context": 1048576,
+        "output": 104857
       },
       "cost": {
         "input": 2.693,
@@ -1658,8 +1628,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 1.833,
-        "output": 9.164
+        "input": 1.906,
+        "output": 9.529
       }
     },
     {
@@ -1729,12 +1699,12 @@
       "reasoning": true,
       "attachment": true,
       "limit": {
-        "context": 1000000,
-        "output": 100000
+        "context": 1048576,
+        "output": 104857
       },
       "cost": {
-        "input": 0.269,
-        "output": 1.077
+        "input": 0.286,
+        "output": 1.143
       }
     },
     {
@@ -1756,12 +1726,12 @@
       ],
       "attachment": true,
       "limit": {
-        "context": 1000000,
-        "output": 100000
+        "context": 1048576,
+        "output": 104857
       },
       "cost": {
-        "input": 0.137,
-        "output": 0.55
+        "input": 0.143,
+        "output": 0.572
       }
     },
     {
@@ -1888,12 +1858,12 @@
       ],
       "attachment": true,
       "limit": {
-        "context": 1000000,
-        "output": 100000
+        "context": 1048576,
+        "output": 104857
       },
       "cost": {
-        "input": 0.183,
-        "output": 0.458
+        "input": 0.15,
+        "output": 0.5
       }
     },
     {
@@ -1978,7 +1948,7 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.051,
+        "input": 0.052,
         "output": 0.311
       }
     },
@@ -2005,7 +1975,7 @@
       },
       "cost": {
         "input": 0.137,
-        "output": 1.429
+        "output": 1.431
       }
     },
     {
@@ -2160,12 +2130,12 @@
       ],
       "attachment": true,
       "limit": {
-        "context": 1000000,
-        "output": 100000
+        "context": 1048576,
+        "output": 104857
       },
       "cost": {
         "input": 0.095,
-        "output": 0.381
+        "output": 0.382
       }
     },
     {
@@ -2190,7 +2160,7 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.051,
+        "input": 0.052,
         "output": 0.311
       }
     },
@@ -2429,8 +2399,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.114,
-        "output": 0.476
+        "input": 0.115,
+        "output": 0.477
       }
     },
     {
@@ -2453,12 +2423,12 @@
       ],
       "attachment": false,
       "limit": {
-        "context": 1000000,
-        "output": 100000
+        "context": 1048576,
+        "output": 104857
       },
       "cost": {
-        "input": 1.526,
-        "output": 3.052
+        "input": 1.62,
+        "output": 3.24
       }
     },
     {
@@ -2500,8 +2470,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.916,
-        "output": 2.749
+        "input": 0.953,
+        "output": 2.859
       }
     },
     {
@@ -2729,21 +2699,6 @@
       }
     },
     {
-      "id": "gemma-3-27b:latest",
-      "modelCode": "google/gemma-3-27b:latest",
-      "name": "gemma-3-27b:latest",
-      "reasoning": false,
-      "attachment": false,
-      "limit": {
-        "context": 131000,
-        "output": 13100
-      },
-      "cost": {
-        "input": 0.089,
-        "output": 0.268
-      }
-    },
-    {
       "id": "gemma-4-26b:latest",
       "modelCode": "google/gemma-4-26b:latest",
       "name": "gemma-4-26b:latest",
@@ -2839,7 +2794,7 @@
       },
       "cost": {
         "input": 0.095,
-        "output": 0.333
+        "output": 0.334
       }
     },
     {
@@ -3403,21 +3358,6 @@
       }
     },
     {
-      "id": "hermes-4-405b:latest",
-      "modelCode": "nousresearch/Hermes-4-405B:latest",
-      "name": "hermes-4-405b:latest",
-      "reasoning": false,
-      "attachment": false,
-      "limit": {
-        "context": 128000,
-        "output": 12800
-      },
-      "cost": {
-        "input": 0.894,
-        "output": 2.683
-      }
-    },
-    {
       "id": "hy4-flash:latest",
       "modelCode": "tencent/Hy4-flash:latest",
       "name": "hy4-flash:latest",
@@ -3469,8 +3409,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.0,
-        "output": 0.0
+        "input": 0.071,
+        "output": 0.286
       }
     },
     {
@@ -3497,8 +3437,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.0,
-        "output": 0.0
+        "input": 0.071,
+        "output": 0.286
       }
     },
     {
@@ -3553,8 +3493,8 @@
         "output": 26214
       },
       "cost": {
-        "input": 0.6,
-        "output": 3.334
+        "input": 0.601,
+        "output": 3.34
       }
     },
     {
@@ -3581,8 +3521,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 1.833,
-        "output": 9.164
+        "input": 1.906,
+        "output": 9.529
       }
     },
     {
@@ -3702,12 +3642,12 @@
       ],
       "attachment": false,
       "limit": {
-        "context": 1000000,
-        "output": 100000
+        "context": 1048576,
+        "output": 104857
       },
       "cost": {
-        "input": 0.137,
-        "output": 0.55
+        "input": 0.143,
+        "output": 0.572
       }
     },
     {
@@ -3730,12 +3670,12 @@
       ],
       "attachment": false,
       "limit": {
-        "context": 1000000,
-        "output": 100000
+        "context": 1048576,
+        "output": 104857
       },
       "cost": {
-        "input": 0.269,
-        "output": 1.077
+        "input": 0.286,
+        "output": 1.143
       }
     },
     {
@@ -4007,8 +3947,8 @@
         "output": 25600
       },
       "cost": {
-        "input": 0.054,
-        "output": 0.215
+        "input": 0.063,
+        "output": 0.25
       }
     },
     {
@@ -4031,12 +3971,12 @@
       ],
       "attachment": false,
       "limit": {
-        "context": 1000000,
-        "output": 100000
+        "context": 1048576,
+        "output": 104857
       },
       "cost": {
-        "input": 0.183,
-        "output": 0.458
+        "input": 0.15,
+        "output": 0.5
       }
     },
     {
@@ -4138,8 +4078,8 @@
         "output": 25600
       },
       "cost": {
-        "input": 0.054,
-        "output": 0.215
+        "input": 0.063,
+        "output": 0.25
       }
     },
     {
@@ -4166,7 +4106,7 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.051,
+        "input": 0.052,
         "output": 0.311
       }
     },
@@ -4195,7 +4135,7 @@
       },
       "cost": {
         "input": 0.137,
-        "output": 1.429
+        "output": 1.431
       }
     },
     {
@@ -4248,12 +4188,12 @@
       ],
       "attachment": false,
       "limit": {
-        "context": 1000000,
-        "output": 100000
+        "context": 1048576,
+        "output": 104857
       },
       "cost": {
         "input": 0.095,
-        "output": 0.381
+        "output": 0.382
       }
     },
     {
@@ -4452,7 +4392,7 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.051,
+        "input": 0.052,
         "output": 0.311
       }
     },
