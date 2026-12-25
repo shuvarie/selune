@@ -2347,7 +2347,7 @@
     },
     {
       "id": "deepseek-v4-pro",
-      "modelCode": "deepseek-ai/deepseek-v4-pro",
+      "modelCode": "deepseek-ai/DeepSeek-V4-Pro",
       "name": "DeepSeek V4 Pro",
       "reasoning": true,
       "reasoning_options": [
@@ -4279,7 +4279,7 @@
     },
     {
       "id": "glm-5.3-prime",
-      "modelCode": "zai-org/glm-5.3-prime",
+      "modelCode": "zai-org/GLM-5.3-Prime",
       "name": "GLM 5.3 Prime",
       "reasoning": true,
       "reasoning_options": [
@@ -5267,23 +5267,6 @@
         "output": 20.0,
         "cache_read": 0.4,
         "cache_write": 5.0
-      }
-    },
-    {
-      "id": "gpt-5.6-sol-pro",
-      "modelCode": "openai/gpt-5.6-sol-pro",
-      "name": "GPT 5.6 Sol Pro",
-      "reasoning": false,
-      "attachment": true,
-      "limit": {
-        "context": 1050000,
-        "output": 105000
-      },
-      "cost": {
-        "input": 8.0,
-        "output": 40.0,
-        "cache_read": 0.8,
-        "cache_write": 10.0
       }
     },
     {

@@ -8,7 +8,7 @@
   "models": [
     {
       "id": "deepseek-ai/DeepSeek-V4-Pro",
-      "modelCode": "deepseek-ai/deepseek-v4-pro",
+      "modelCode": "deepseek-ai/DeepSeek-V4-Pro",
       "name": "DeepSeek V4 Pro",
       "reasoning": true,
       "attachment": false,
@@ -361,7 +361,7 @@
     },
     {
       "id": "Qwen/Qwen3-14B-FP8",
-      "modelCode": "qwen/Qwen3-14B-FP8",
+      "modelCode": "qwen/Qwen3-14B:fp8",
       "name": "Qwen3 14B FP8",
       "reasoning": true,
       "attachment": false,
