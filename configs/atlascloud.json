@@ -154,7 +154,7 @@
     },
     {
       "id": "deepseek-ai/deepseek-v4-pro",
-      "modelCode": "deepseek-ai/deepseek-v4-pro",
+      "modelCode": "deepseek-ai/DeepSeek-V4-Pro",
       "name": "DeepSeek V4 Pro",
       "reasoning": false,
       "attachment": false,

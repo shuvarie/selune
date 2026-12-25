@@ -185,14 +185,12 @@
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "toggle"
-        },
-        {
           "type": "effort",
           "values": [
             "low",
             "medium",
-            "high"
+            "high",
+            "xhigh"
           ]
         }
       ],
@@ -1543,7 +1541,7 @@
     },
     {
       "id": "deepseek/deepseek-v4-pro",
-      "modelCode": "deepseek-ai/deepseek-v4-pro",
+      "modelCode": "deepseek-ai/DeepSeek-V4-Pro",
       "name": "DeepSeek V4 Pro",
       "reasoning": true,
       "reasoning_options": [
@@ -8060,8 +8058,14 @@
           "type": "effort",
           "values": [
             "none",
+            "low",
+            "medium",
             "high"
           ]
+        },
+        {
+          "type": "budget_tokens",
+          "min": 1024
         }
       ],
       "attachment": true,
@@ -8106,9 +8110,6 @@
       "name": "Tencent Hy4.1 Flash",
       "reasoning": true,
       "reasoning_options": [
-        {
-          "type": "toggle"
-        },
         {
           "type": "effort",
           "values": [
