@@ -1139,9 +1139,9 @@
         "output": 131072
       },
       "cost": {
-        "input": 0.1725,
-        "output": 0.5174,
-        "cache_read": 0.0055,
+        "input": 0.2156,
+        "output": 0.6468,
+        "cache_read": 0.0069,
         "cache_write": 0.0
       }
     },
@@ -1222,9 +1222,9 @@
         "output": 471859
       },
       "cost": {
-        "input": 0.03,
-        "output": 0.3,
-        "cache_read": 0.0285,
+        "input": 0.05,
+        "output": 0.24,
+        "cache_read": 0.018,
         "cache_write": 0.0
       }
     },
@@ -1250,9 +1250,9 @@
         "output": 471859
       },
       "cost": {
-        "input": 0.02,
-        "output": 0.5,
-        "cache_read": 0.015,
+        "input": 0.04,
+        "output": 0.3,
+        "cache_read": 0.0111,
         "cache_write": 0.0
       }
     },
@@ -1275,12 +1275,12 @@
       "attachment": true,
       "limit": {
         "context": 1048576,
-        "output": 32768
+        "output": 471859
       },
       "cost": {
-        "input": 0.21,
-        "output": 1.1,
-        "cache_read": 0.0021,
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.006,
         "cache_write": 0.0
       }
     },
@@ -1303,12 +1303,12 @@
       "attachment": true,
       "limit": {
         "context": 1048576,
-        "output": 131072
+        "output": 471859
       },
       "cost": {
-        "input": 0.01,
-        "output": 0.12,
-        "cache_read": 0.09,
+        "input": 0.02,
+        "output": 0.1,
+        "cache_read": 0.018,
         "cache_write": 0.0
       }
     },
@@ -1479,9 +1479,9 @@
         "output": 65536
       },
       "cost": {
-        "input": 0.9,
-        "output": 2.7,
-        "cache_read": 0.0297,
+        "input": 0.85,
+        "output": 2.65,
+        "cache_read": 0.02847,
         "cache_write": 0.0
       }
     },
@@ -1743,12 +1743,12 @@
       "attachment": false,
       "limit": {
         "context": 131072,
-        "output": 58982
+        "output": 49152
       },
       "cost": {
-        "input": 0.14,
-        "output": 0.86,
-        "cache_read": 0.0,
+        "input": 0.2,
+        "output": 1.1,
+        "cache_read": 0.03,
         "cache_write": 0.0
       }
     },
@@ -1812,9 +1812,9 @@
         "output": 65536
       },
       "cost": {
-        "input": 0.4,
-        "output": 1.75,
-        "cache_read": 0.08,
+        "input": 0.32,
+        "output": 1.4,
+        "cache_read": 0.064,
         "cache_write": 0.0
       }
     },
@@ -1929,12 +1929,12 @@
       "attachment": false,
       "limit": {
         "context": 1048576,
-        "output": 65536
+        "output": 471859
       },
       "cost": {
-        "input": 0.0698,
-        "output": 1.32,
-        "cache_read": 0.0703,
+        "input": 0.0774,
+        "output": 1.554,
+        "cache_read": 0.0765,
         "cache_write": 0.0
       }
     },
@@ -2040,9 +2040,9 @@
         "output": 471859
       },
       "cost": {
-        "input": 0.18,
-        "output": 3.0,
-        "cache_read": 0.18,
+        "input": 0.24,
+        "output": 1.0,
+        "cache_read": 0.24,
         "cache_write": 0.0
       }
     },
@@ -2734,9 +2734,9 @@
         "output": 64000
       },
       "cost": {
-        "input": 0.1,
-        "output": 0.625,
-        "cache_read": 0.01,
+        "input": 0.2,
+        "output": 1.25,
+        "cache_read": 0.02,
         "cache_write": 0.0
       }
     },
@@ -2880,10 +2880,10 @@
         "output": 64000
       },
       "cost": {
-        "input": 2.5,
-        "output": 15.0,
-        "cache_read": 0.25,
-        "cache_write": 3.125
+        "input": 5.0,
+        "output": 30.0,
+        "cache_read": 0.5,
+        "cache_write": 6.25
       }
     },
     {
@@ -2910,10 +2910,10 @@
         "output": 64000
       },
       "cost": {
-        "input": 5.0,
-        "output": 30.0,
-        "cache_read": 0.5,
-        "cache_write": 6.25
+        "input": 2.5,
+        "output": 15.0,
+        "cache_read": 0.25,
+        "cache_write": 3.125
       }
     },
     {
@@ -2970,10 +2970,10 @@
         "output": 64000
       },
       "cost": {
-        "input": 2.0,
-        "output": 12.0,
-        "cache_read": 0.2,
-        "cache_write": 2.5
+        "input": 1.0,
+        "output": 6.0,
+        "cache_read": 0.1,
+        "cache_write": 1.25
       }
     },
     {
@@ -3206,10 +3206,10 @@
         "output": 64000
       },
       "cost": {
-        "input": 2.0,
-        "output": 10.0,
-        "cache_read": 0.1,
-        "cache_write": 2.5
+        "input": 1.0,
+        "output": 5.0,
+        "cache_read": 0.05,
+        "cache_write": 1.25
       }
     },
     {
@@ -3659,10 +3659,10 @@
         "output": 32768
       },
       "cost": {
-        "input": 0.75,
-        "output": 4.5,
-        "cache_read": 0.075,
-        "cache_write": 0.04167
+        "input": 1.5,
+        "output": 9.0,
+        "cache_read": 0.15,
+        "cache_write": 0.08333
       }
     },
     {
@@ -4075,7 +4075,7 @@
       },
       "cost": {
         "input": 0.069,
-        "output": 0.115,
+        "output": 0.116,
         "cache_read": 0.034,
         "cache_write": 0.0
       }
@@ -4280,12 +4280,12 @@
       "attachment": true,
       "limit": {
         "context": 1048576,
-        "output": 32768
+        "output": 65536
       },
       "cost": {
-        "input": 0.417,
-        "output": 1.2505,
-        "cache_read": 0.021,
+        "input": 0.834,
+        "output": 2.501,
+        "cache_read": 0.042,
         "cache_write": 0.0
       }
     },
@@ -4313,7 +4313,7 @@
     },
     {
       "id": "tencent/hy4.1-flash",
-      "modelCode": "tencent/hy4.1-flash",
+      "modelCode": "tencent/Hy4.1-Flash",
       "name": "Hy4.1 flash",
       "reasoning": true,
       "reasoning_options": [
@@ -4713,6 +4713,35 @@
       }
     },
     {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "modelCode": "moonshotai/Kimi-K3.2-Flash",
+      "name": "Kimi K3.2 Flash",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048576,
+        "output": 471859
+      },
+      "cost": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.006,
+        "cache_write": 0.0
+      }
+    },
+    {
       "id": "liquid/lfm-2.5-24b-a2b",
       "modelCode": "liquid/lfm-2.5-24b-a2b",
       "name": "LFM2.5-24B-A2B",
@@ -4971,7 +5000,7 @@
       "attachment": true,
       "limit": {
         "context": 1048576,
-        "output": 65536
+        "output": 471859
       },
       "cost": {
         "input": 0.14,
@@ -5751,23 +5780,6 @@
       }
     },
     {
-      "id": "google/gemini-3-pro-image",
-      "modelCode": "google/gemini-3-pro-image",
-      "name": "Nano Banana Pro",
-      "reasoning": true,
-      "attachment": true,
-      "limit": {
-        "context": 131072,
-        "output": 16384
-      },
-      "cost": {
-        "input": 2.0,
-        "output": 12.0,
-        "cache_read": 0.2,
-        "cache_write": 0.375
-      }
-    },
-    {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "modelCode": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "name": "Nemotron 3 Nano Omni (free)",
@@ -5813,11 +5825,11 @@
       "attachment": false,
       "limit": {
         "context": 262144,
-        "output": 117964
+        "output": 8192
       },
       "cost": {
-        "input": 0.06,
-        "output": 0.32,
+        "input": 0.075,
+        "output": 0.4,
         "cache_read": 0.0,
         "cache_write": 0.0
       }
@@ -6373,12 +6385,12 @@
       ],
       "attachment": false,
       "limit": {
-        "context": 40960,
-        "output": 8192
+        "context": 131072,
+        "output": 58982
       },
       "cost": {
-        "input": 0.08,
-        "output": 0.28,
+        "input": 0.14,
+        "output": 0.57,
         "cache_read": 0.0,
         "cache_write": 0.0
       }
@@ -6510,11 +6522,11 @@
       "attachment": false,
       "limit": {
         "context": 262144,
-        "output": 117964
+        "output": 8192
       },
       "cost": {
-        "input": 0.072,
-        "output": 0.88,
+        "input": 0.09,
+        "output": 1.1,
         "cache_read": 0.0,
         "cache_write": 0.0
       }
@@ -6554,11 +6566,11 @@
       "attachment": true,
       "limit": {
         "context": 262144,
-        "output": 32768
+        "output": 40960
       },
       "cost": {
-        "input": 0.195,
-        "output": 1.56,
+        "input": 0.208,
+        "output": 2.08,
         "cache_read": 0.0,
         "cache_write": 0.0
       }
@@ -6576,12 +6588,12 @@
       "attachment": true,
       "limit": {
         "context": 262144,
-        "output": 40960
+        "output": 65536
       },
       "cost": {
-        "input": 0.112,
-        "output": 0.8,
-        "cache_read": 0.04,
+        "input": 0.065,
+        "output": 0.75,
+        "cache_read": 0.0325,
         "cache_write": 0.0
       }
     },
@@ -6669,7 +6681,7 @@
       "cost": {
         "input": 0.3,
         "output": 1.8,
-        "cache_read": 0.0,
+        "cache_read": 0.03,
         "cache_write": 0.375
       }
     },
@@ -6733,8 +6745,8 @@
         "output": 40960
       },
       "cost": {
-        "input": 0.256,
-        "output": 2.56,
+        "input": 0.32,
+        "output": 3.2,
         "cache_read": 0.0,
         "cache_write": 0.0
       }
@@ -6801,7 +6813,7 @@
       "cost": {
         "input": 0.1875,
         "output": 1.125,
-        "cache_read": 0.0,
+        "cache_read": 0.01875,
         "cache_write": 0.23438
       }
     },
@@ -6823,7 +6835,7 @@
       "cost": {
         "input": 0.325,
         "output": 1.95,
-        "cache_read": 0.0,
+        "cache_read": 0.0325,
         "cache_write": 0.40625
       }
     },
@@ -6843,7 +6855,7 @@
       "attachment": true,
       "limit": {
         "context": 1000000,
-        "output": 32768
+        "output": 65536
       },
       "cost": {
         "input": 0.03,
@@ -7441,6 +7453,36 @@
         "input": 0.05,
         "output": 0.25,
         "cache_read": 0.005,
+        "cache_write": 0.0
+      }
+    },
+    {
+      "id": "tencent/hy4.1-flash:tee",
+      "modelCode": "tencent/Hy4.1-Flash:tee",
+      "name": "Tencent: Hy4.1 flash (TEE)",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048576,
+        "output": 32768
+      },
+      "cost": {
+        "input": 0.15,
+        "output": 0.6,
+        "cache_read": 0.015,
         "cache_write": 0.0
       }
     },

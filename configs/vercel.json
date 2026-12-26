@@ -5716,54 +5716,6 @@
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "toggle"
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 262000,
-        "output": 262000
-      },
-      "cost": {
-        "input": 0.95,
-        "output": 4.0,
-        "cache_read": 0.16
-      }
-    },
-    {
-      "id": "moonshotai/kimi-k2.7-code",
-      "modelCode": "moonshotai/kimi-k2.7-code",
-      "name": "Kimi K2.7 Code",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 256000,
-        "output": 32768
-      },
-      "cost": {
-        "input": 0.95,
-        "output": 4.0,
-        "cache_read": 0.19
-      }
-    },
-    {
-      "id": "moonshotai/kimi-k2.7-code-highspeed",
-      "modelCode": "moonshotai/kimi-k2.7-code:highspeed",
-      "name": "Kimi K2.7 Code High Speed",
-      "reasoning": true,
-      "reasoning_options": [
-        {
           "type": "effort",
           "values": [
             "none",
@@ -5776,12 +5728,12 @@
       "attachment": true,
       "limit": {
         "context": 262144,
-        "output": 32768
+        "output": 262144
       },
       "cost": {
-        "input": 1.9,
-        "output": 8.0,
-        "cache_read": 0.38
+        "input": 0.95,
+        "output": 4.0,
+        "cache_read": 0.19
       }
     },
     {
@@ -5889,6 +5841,35 @@
         "output": 20.0,
         "cache_read": 0.2,
         "cache_write": 5.0
+      }
+    },
+    {
+      "id": "moonshotai/kimi-k3.2-flash",
+      "modelCode": "moonshotai/Kimi-K3.2-Flash",
+      "name": "Kimi K3.2 Flash",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "cost": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.006,
+        "cache_write": 0.3
       }
     },
     {
@@ -8106,7 +8087,7 @@
     },
     {
       "id": "tencent/hy4.1-flash",
-      "modelCode": "tencent/hy4.1-flash",
+      "modelCode": "tencent/Hy4.1-Flash",
       "name": "Tencent Hy4.1 Flash",
       "reasoning": true,
       "reasoning_options": [

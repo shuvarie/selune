@@ -379,8 +379,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.239,
-        "output": 0.287
+        "input": 0.238,
+        "output": 0.286
       }
     },
     {
@@ -454,8 +454,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.287,
-        "output": 0.43
+        "input": 0.286,
+        "output": 0.429
       }
     },
     {
@@ -479,8 +479,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.115,
-        "output": 0.478
+        "input": 0.114,
+        "output": 0.477
       }
     },
     {
@@ -561,8 +561,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.478,
-        "output": 1.91
+        "input": 0.477,
+        "output": 1.907
       }
     },
     {
@@ -586,7 +586,7 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.096,
+        "input": 0.095,
         "output": 0.334
       }
     },
@@ -611,8 +611,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 1.334,
-        "output": 4.193
+        "input": 1.144,
+        "output": 4.006
       }
     },
     {
@@ -1532,7 +1532,7 @@
     },
     {
       "id": "hy4.1-flash",
-      "modelCode": "tencent/hy4.1-flash",
+      "modelCode": "tencent/Hy4.1-Flash",
       "name": "Hy4.1 flash",
       "reasoning": true,
       "reasoning_options": [
@@ -1597,7 +1597,7 @@
       },
       "cost": {
         "input": 0.544,
-        "output": 3.257
+        "output": 3.252
       }
     },
     {
@@ -1611,8 +1611,8 @@
         "output": 26214
       },
       "cost": {
-        "input": 0.602,
-        "output": 3.343
+        "input": 0.601,
+        "output": 3.338
       }
     },
     {
@@ -1971,7 +1971,7 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.052,
+        "input": 0.051,
         "output": 0.311
       }
     },
@@ -1997,8 +1997,8 @@
         "output": 26214
       },
       "cost": {
-        "input": 0.138,
-        "output": 1.433
+        "input": 0.137,
+        "output": 1.431
       }
     },
     {
@@ -2157,8 +2157,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.096,
-        "output": 0.382
+        "input": 0.095,
+        "output": 0.381
       }
     },
     {
@@ -2183,7 +2183,7 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.052,
+        "input": 0.051,
         "output": 0.311
       }
     },
@@ -2422,8 +2422,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.115,
-        "output": 0.478
+        "input": 0.114,
+        "output": 0.477
       }
     },
     {
@@ -2816,7 +2816,7 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.096,
+        "input": 0.095,
         "output": 0.334
       }
     },
@@ -2844,8 +2844,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 1.334,
-        "output": 4.193
+        "input": 1.144,
+        "output": 4.006
       }
     },
     {
@@ -3516,8 +3516,8 @@
         "output": 26214
       },
       "cost": {
-        "input": 0.602,
-        "output": 3.343
+        "input": 0.601,
+        "output": 3.338
       }
     },
     {
@@ -4129,7 +4129,7 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.052,
+        "input": 0.051,
         "output": 0.311
       }
     },
@@ -4157,8 +4157,8 @@
         "output": 26214
       },
       "cost": {
-        "input": 0.138,
-        "output": 1.433
+        "input": 0.137,
+        "output": 1.431
       }
     },
     {
@@ -4215,8 +4215,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.096,
-        "output": 0.382
+        "input": 0.095,
+        "output": 0.381
       }
     },
     {
@@ -4415,7 +4415,7 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.052,
+        "input": 0.051,
         "output": 0.311
       }
     },

@@ -9,6 +9,63 @@
   "default_small_model_id": "google/gemma-4-31B-turbo-TEE",
   "models": [
     {
+      "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "modelCode": "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "name": "DeepSeek V4 Flash 0731",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 1000000,
+        "output": 393216
+      },
+      "cost": {
+        "input": 0.411,
+        "output": 1.232,
+        "cache_read": 0.041
+      }
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4-Pro",
+      "modelCode": "deepseek-ai/DeepSeek-V4-Pro",
+      "name": "DeepSeek V4 Pro",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 1000000,
+        "output": 393216
+      },
+      "cost": {
+        "input": 1.6,
+        "output": 3.2,
+        "cache_read": 0.133
+      }
+    },
+    {
       "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
       "modelCode": "deepseek-ai/DeepSeek-V4-Pro-0813",
       "name": "DeepSeek V4 Pro 0813",
@@ -38,9 +95,67 @@
       }
     },
     {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "name": "DeepSeek V4.1 Flash",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1000000,
+        "output": 393216
+      },
+      "cost": {
+        "input": 0.2,
+        "output": 0.8,
+        "cache_read": 0.005
+      }
+    },
+    {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
       "name": "DeepSeek V4.1 Flash 1017",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1000000,
+        "output": 393216
+      },
+      "cost": {
+        "input": 0.2,
+        "output": 0.8,
+        "cache_read": 0.005
+      }
+    },
+    {
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
       "reasoning": true,
       "reasoning_options": [
         {
@@ -122,122 +237,6 @@
         "input": 0.55,
         "output": 1.4,
         "cache_read": 0.077
-      }
-    },
-    {
-      "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "name": "DeepSeek-V4-Flash-0731",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        },
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": false,
-      "limit": {
-        "context": 1000000,
-        "output": 393216
-      },
-      "cost": {
-        "input": 0.411,
-        "output": 1.232,
-        "cache_read": 0.041
-      }
-    },
-    {
-      "id": "deepseek-ai/DeepSeek-V4-Pro",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Pro",
-      "name": "DeepSeek-V4-Pro",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        },
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": false,
-      "limit": {
-        "context": 1000000,
-        "output": 393216
-      },
-      "cost": {
-        "input": 1.6,
-        "output": 3.2,
-        "cache_read": 0.133
-      }
-    },
-    {
-      "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash",
-      "name": "DeepSeek-V4.1-Flash",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        },
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 1000000,
-        "output": 393216
-      },
-      "cost": {
-        "input": 0.2,
-        "output": 0.8,
-        "cache_read": 0.005
-      }
-    },
-    {
-      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "name": "DeepSeek-V4.1-Flash-1214",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        },
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 1000000,
-        "output": 393216
-      },
-      "cost": {
-        "input": 0.2,
-        "output": 0.8,
-        "cache_read": 0.005
       }
     },
     {
@@ -324,6 +323,16 @@
       "modelCode": "zai-org/GLM-5.3",
       "name": "GLM 5.3",
       "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
       "attachment": false,
       "limit": {
         "context": 1048576,
@@ -364,18 +373,15 @@
     {
       "id": "zai-org/GLM-5.3-Prime",
       "modelCode": "zai-org/GLM-5.3-Prime",
-      "name": "GLM-5.3-Prime",
+      "name": "GLM 5.3 Prime",
       "reasoning": true,
       "reasoning_options": [
-        {
-          "type": "toggle"
-        },
         {
           "type": "effort",
           "values": [
             "low",
-            "medium",
-            "high"
+            "high",
+            "max"
           ]
         }
       ],
@@ -397,14 +403,11 @@
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "toggle"
-        },
-        {
           "type": "effort",
           "values": [
             "low",
-            "medium",
-            "high"
+            "high",
+            "max"
           ]
         }
       ],
@@ -459,6 +462,31 @@
         "input": 0.4,
         "output": 1.2,
         "cache_read": 0.2
+      }
+    },
+    {
+      "id": "tencent/Hy4.1-Flash-TEE",
+      "modelCode": "tencent/Hy4.1-Flash:tee",
+      "name": "Hy4.1 Flash TEE",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "high"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "cost": {
+        "input": 0.15,
+        "output": 0.6,
+        "cache_read": 0.015
       }
     },
     {
@@ -525,6 +553,33 @@
         "input": 2.3,
         "output": 12.0,
         "cache_read": 0.17411
+      }
+    },
+    {
+      "id": "moonshotai/Kimi-K3.1-Pro-TEE",
+      "modelCode": "moonshotai/Kimi-K3.1-Pro:tee",
+      "name": "Kimi K3.1 Pro TEE",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048576,
+        "output": 65535
+      },
+      "cost": {
+        "input": 2.0,
+        "output": 10.0,
+        "cache_read": 0.2
       }
     },
     {
@@ -631,6 +686,35 @@
       }
     },
     {
+      "id": "Qwen/Qwen3.8-Flash",
+      "modelCode": "qwen/qwen3.8-flash",
+      "name": "Qwen3.8 Flash",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "xhigh"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "cost": {
+        "input": 0.142,
+        "output": 0.446,
+        "cache_read": 0.0152
+      }
+    },
+    {
       "id": "Qwen/Qwen3.8-Max-0902",
       "modelCode": "qwen/Qwen3.8-Max-0902",
       "name": "Qwen3.8 Max 0902",
@@ -644,35 +728,6 @@
         "input": 2.0,
         "output": 6.0,
         "cache_read": 0.25
-      }
-    },
-    {
-      "id": "Qwen/Qwen3.8-Flash",
-      "modelCode": "qwen/qwen3.8-flash",
-      "name": "Qwen3.8-Flash",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        },
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 1000000,
-        "output": 131072
-      },
-      "cost": {
-        "input": 0.142,
-        "output": 0.446,
-        "cache_read": 0.0152
       }
     },
     {
