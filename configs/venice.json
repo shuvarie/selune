@@ -2711,6 +2711,33 @@
       }
     },
     {
+      "id": "kimi-k3-2-flash",
+      "modelCode": "moonshotai/Kimi-K3.2-Flash",
+      "name": "Kimi K3.2 Flash",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "cost": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.006
+      }
+    },
+    {
       "id": "llama-3.2-3b",
       "modelCode": "meta-llama/llama-3.2-3b",
       "name": "Llama 3.2 3B",
