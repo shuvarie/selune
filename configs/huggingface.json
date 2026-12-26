@@ -314,6 +314,21 @@
       }
     },
     {
+      "id": "thinkingmachines/Inkling-2-Small:fireworks-ai",
+      "modelCode": "thinkingmachines/Inkling-2-Small:fireworks-ai",
+      "name": "thinkingmachines/Inkling-2-Small (fireworks-ai)",
+      "reasoning": false,
+      "attachment": false,
+      "limit": {
+        "context": 1048576,
+        "output": 8192
+      },
+      "cost": {
+        "input": 0.3,
+        "output": 1.0
+      }
+    },
+    {
       "id": "zai-org/GLM-5.3:fireworks-ai",
       "modelCode": "zai-org/GLM-5.3:fireworks-ai",
       "name": "zai-org/GLM-5.3 (fireworks-ai)",
