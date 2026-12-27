@@ -2875,9 +2875,9 @@
         "output": 256000
       },
       "cost": {
-        "input": 0.084,
-        "output": 0.24,
-        "cache_read": 0.01
+        "input": 0.168,
+        "output": 0.48,
+        "cache_read": 0.02
       }
     },
     {
@@ -2901,9 +2901,9 @@
         "output": 256000
       },
       "cost": {
-        "input": 0.042,
-        "output": 0.12,
-        "cache_read": 0.005
+        "input": 0.084,
+        "output": 0.24,
+        "cache_read": 0.01
       }
     },
     {
