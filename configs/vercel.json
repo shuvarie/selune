@@ -6094,32 +6094,6 @@
       }
     },
     {
-      "id": "inception/mercury-3",
-      "modelCode": "mercury-3",
-      "name": "Mercury 3",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      ],
-      "attachment": false,
-      "limit": {
-        "context": 1000000,
-        "output": 131072
-      },
-      "cost": {
-        "input": 0.1,
-        "output": 0.35,
-        "cache_read": 0.01
-      }
-    },
-    {
       "id": "xiaomi/mimo-v2.6-flash",
       "modelCode": "mimo-v2.6-flash",
       "name": "MiMo V2.6 Flash",
@@ -8001,7 +7975,7 @@
     },
     {
       "id": "tencent/hy4-flash",
-      "modelCode": "hy4-flash",
+      "modelCode": "Hy4-flash",
       "name": "Tencent Hy4 Flash",
       "reasoning": true,
       "reasoning_options": [

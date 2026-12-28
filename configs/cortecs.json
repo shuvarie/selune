@@ -404,8 +404,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 1.62,
-        "output": 3.24
+        "input": 1.621,
+        "output": 3.243
       }
     },
     {
@@ -430,7 +430,7 @@
       },
       "cost": {
         "input": 0.286,
-        "output": 1.143
+        "output": 1.144
       }
     },
     {
@@ -454,7 +454,7 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.286,
+        "input": 0.191,
         "output": 0.429
       }
     },
@@ -479,7 +479,7 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.114,
+        "input": 0.095,
         "output": 0.477
       }
     },
@@ -521,8 +521,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.953,
-        "output": 2.859
+        "input": 0.954,
+        "output": 2.861
       }
     },
     {
@@ -1509,7 +1509,7 @@
     },
     {
       "id": "hy4-flash",
-      "modelCode": "hy4-flash",
+      "modelCode": "Hy4-flash",
       "name": "Hy4 flash",
       "reasoning": true,
       "reasoning_options": [
@@ -1577,7 +1577,7 @@
       },
       "cost": {
         "input": 0.286,
-        "output": 0.953
+        "output": 0.954
       }
     },
     {
@@ -1636,8 +1636,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 2.859,
-        "output": 14.294
+        "input": 2.861,
+        "output": 14.306
       }
     },
     {
@@ -1651,8 +1651,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 1.906,
-        "output": 9.529
+        "input": 1.907,
+        "output": 9.537
       }
     },
     {
@@ -1727,7 +1727,7 @@
       },
       "cost": {
         "input": 0.286,
-        "output": 1.143
+        "output": 1.144
       }
     },
     {
@@ -2422,7 +2422,7 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.114,
+        "input": 0.095,
         "output": 0.477
       }
     },
@@ -2450,8 +2450,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 1.62,
-        "output": 3.24
+        "input": 1.621,
+        "output": 3.243
       }
     },
     {
@@ -2493,8 +2493,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.953,
-        "output": 2.859
+        "input": 0.954,
+        "output": 2.861
       }
     },
     {
@@ -3382,7 +3382,7 @@
     },
     {
       "id": "hy4-flash:latest",
-      "modelCode": "hy4-flash:latest",
+      "modelCode": "Hy4-flash:latest",
       "name": "hy4-flash:latest",
       "reasoning": true,
       "reasoning_options": [
@@ -3432,7 +3432,7 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.071,
+        "input": 0.072,
         "output": 0.286
       }
     },
@@ -3460,7 +3460,7 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.071,
+        "input": 0.072,
         "output": 0.286
       }
     },
@@ -3489,7 +3489,7 @@
       },
       "cost": {
         "input": 0.286,
-        "output": 0.953
+        "output": 0.954
       }
     },
     {
@@ -3544,8 +3544,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 1.906,
-        "output": 9.529
+        "input": 1.907,
+        "output": 9.537
       }
     },
     {
@@ -3698,7 +3698,7 @@
       },
       "cost": {
         "input": 0.286,
-        "output": 1.143
+        "output": 1.144
       }
     },
     {
