@@ -836,36 +836,6 @@
       }
     },
     {
-      "id": "anthropic/claude-opus-4.8-fast",
-      "modelCode": "claude-opus-4.8:fast",
-      "name": "Claude Opus 4.8 (Fast)",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 1000000,
-        "output": 128000
-      },
-      "cost": {
-        "input": 10.0,
-        "output": 50.0,
-        "cache_read": 1.0,
-        "cache_write": 12.5
-      }
-    },
-    {
       "id": "anthropic/claude-opus-5",
       "modelCode": "claude-opus-5",
       "name": "Claude Opus 5",
@@ -2312,7 +2282,7 @@
       "attachment": false,
       "limit": {
         "context": 1000000,
-        "output": 1000000
+        "output": 131072
       },
       "cost": {
         "input": 1.4,
@@ -5081,8 +5051,8 @@
       ],
       "attachment": true,
       "limit": {
-        "context": 1000000,
-        "output": 1000000
+        "context": 1048576,
+        "output": 1048576
       },
       "cost": {
         "input": 3.0,
@@ -5108,8 +5078,8 @@
       ],
       "attachment": true,
       "limit": {
-        "context": 1000000,
-        "output": 1000000
+        "context": 1048576,
+        "output": 1048576
       },
       "cost": {
         "input": 6.0,
@@ -8031,7 +8001,7 @@
     },
     {
       "id": "tencent/hy4-flash",
-      "modelCode": "Hy4-flash",
+      "modelCode": "hy4-flash",
       "name": "Tencent Hy4 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -8101,13 +8071,13 @@
       ],
       "attachment": true,
       "limit": {
-        "context": 1024000,
-        "output": 64000
+        "context": 1048576,
+        "output": 131072
       },
       "cost": {
-        "input": 0.07,
-        "output": 0.281,
-        "cache_read": 0.003
+        "input": 0.056,
+        "output": 0.2248,
+        "cache_read": 0.0024
       }
     },
     {
