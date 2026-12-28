@@ -3110,6 +3110,23 @@
       }
     },
     {
+      "id": "flint-latest-free",
+      "modelCode": "flint-latest-free",
+      "name": "Flint (free)",
+      "reasoning": false,
+      "attachment": false,
+      "limit": {
+        "context": 262144,
+        "output": 26214
+      },
+      "cost": {
+        "input": 0.0,
+        "output": 0.0,
+        "cache_read": 0.0,
+        "cache_write": 0.0
+      }
+    },
+    {
       "id": "flint-v1.1-free",
       "modelCode": "flint-v1.1:free",
       "name": "Flint V1.1 (free)",
@@ -4353,6 +4370,36 @@
         "input": 0.7042,
         "output": 3.09848,
         "cache_read": 0.16901,
+        "cache_write": 0.0
+      }
+    },
+    {
+      "id": "glm-latest-free",
+      "modelCode": "glm-latest-free",
+      "name": "GLM (free)",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "cost": {
+        "input": 0.0,
+        "output": 0.0,
+        "cache_read": 0.0,
         "cache_write": 0.0
       }
     },
@@ -6059,7 +6106,7 @@
     },
     {
       "id": "hy4-flash",
-      "modelCode": "Hy4-flash",
+      "modelCode": "hy4-flash",
       "name": "Hy4 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -7212,6 +7259,37 @@
         "input": 1.1,
         "output": 4.4,
         "cache_read": 0.55,
+        "cache_write": 0.0
+      }
+    },
+    {
+      "id": "oc-deepseek-v4-1-flash-economy",
+      "modelCode": "oc-deepseek-v4-1-flash-economy",
+      "name": "Oc Deepseek V4.1 Flash Economy",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1000000,
+        "output": 393216
+      },
+      "cost": {
+        "input": 0.0375,
+        "output": 0.15,
+        "cache_read": 0.0008,
         "cache_write": 0.0
       }
     },

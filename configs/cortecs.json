@@ -1509,7 +1509,7 @@
     },
     {
       "id": "hy4-flash",
-      "modelCode": "Hy4-flash",
+      "modelCode": "hy4-flash",
       "name": "Hy4 flash",
       "reasoning": true,
       "reasoning_options": [
@@ -3382,7 +3382,7 @@
     },
     {
       "id": "hy4-flash:latest",
-      "modelCode": "Hy4-flash:latest",
+      "modelCode": "hy4-flash:latest",
       "name": "hy4-flash:latest",
       "reasoning": true,
       "reasoning_options": [
