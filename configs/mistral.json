@@ -6,7 +6,7 @@
   "models": [
     {
       "id": "mistral-large-4",
-      "modelCode": "mistralai/mistral-large-4",
+      "modelCode": "mistral-large-4",
       "name": "Mistral Large 4",
       "reasoning": true,
       "reasoning_options": [
@@ -31,7 +31,7 @@
     },
     {
       "id": "codestral-2508",
-      "modelCode": "mistralai/codestral-2508",
+      "modelCode": "codestral-2508",
       "name": "Codestral 25.08",
       "reasoning": false,
       "attachment": false,
@@ -47,7 +47,7 @@
     },
     {
       "id": "ministral-14b-2512",
-      "modelCode": "mistralai/ministral-14b-2512",
+      "modelCode": "ministral-14b-2512",
       "name": "Ministral 3 14B",
       "reasoning": false,
       "attachment": true,
@@ -63,7 +63,7 @@
     },
     {
       "id": "ministral-8b-2512",
-      "modelCode": "mistralai/ministral-8b-2512",
+      "modelCode": "ministral-8b-2512",
       "name": "Ministral 3 8B",
       "reasoning": false,
       "attachment": true,
@@ -79,7 +79,7 @@
     },
     {
       "id": "ministral-3b-2512",
-      "modelCode": "mistralai/ministral-3b-2512",
+      "modelCode": "ministral-3b-2512",
       "name": "Ministral 3 3B",
       "reasoning": false,
       "attachment": true,
@@ -95,7 +95,7 @@
     },
     {
       "id": "voxtral-small-2507",
-      "modelCode": "mistralai/voxtral-small-2507",
+      "modelCode": "voxtral-small-2507",
       "name": "Voxtral Small",
       "reasoning": false,
       "attachment": true,
@@ -110,7 +110,7 @@
     },
     {
       "id": "mistral-embed",
-      "modelCode": "mistralai/mistral-embed",
+      "modelCode": "mistral-embed",
       "name": "Mistral Embed",
       "reasoning": false,
       "attachment": false,
@@ -125,7 +125,7 @@
     },
     {
       "id": "zai-glm-5-3",
-      "modelCode": "zai-org/GLM-5.3",
+      "modelCode": "GLM-5.3",
       "name": "GLM-5.3",
       "reasoning": true,
       "reasoning_options": [
@@ -151,7 +151,7 @@
     },
     {
       "id": "mistral-medium-latest",
-      "modelCode": "mistralai/mistral-medium-latest",
+      "modelCode": "mistral-medium-latest",
       "name": "Mistral Medium",
       "reasoning": true,
       "reasoning_options": [
@@ -176,7 +176,7 @@
     },
     {
       "id": "mistral-medium-2604",
-      "modelCode": "mistralai/mistral-medium-2604",
+      "modelCode": "mistral-medium-2604",
       "name": "Mistral Medium 3.5",
       "reasoning": true,
       "reasoning_options": [
@@ -201,7 +201,7 @@
     },
     {
       "id": "mistral-large-2512",
-      "modelCode": "mistralai/mistral-large-2512",
+      "modelCode": "mistral-large-2512",
       "name": "Mistral Large 3",
       "reasoning": false,
       "attachment": true,
@@ -217,7 +217,7 @@
     },
     {
       "id": "voxtral-small-latest",
-      "modelCode": "mistralai/voxtral-small-latest",
+      "modelCode": "voxtral-small-latest",
       "name": "Voxtral Small",
       "reasoning": false,
       "attachment": true,
@@ -232,7 +232,7 @@
     },
     {
       "id": "ministral-8b-latest",
-      "modelCode": "mistralai/ministral-8b-latest",
+      "modelCode": "ministral-8b-latest",
       "name": "Ministral 8B",
       "reasoning": false,
       "attachment": false,
@@ -247,7 +247,7 @@
     },
     {
       "id": "voxtral-mini-tts-latest",
-      "modelCode": "mistralai/voxtral-mini-tts-latest",
+      "modelCode": "voxtral-mini-tts-latest",
       "name": "Voxtral Mini TTS",
       "reasoning": false,
       "attachment": false,
@@ -259,7 +259,7 @@
     },
     {
       "id": "mistral-small-latest",
-      "modelCode": "mistralai/mistral-small-latest",
+      "modelCode": "mistral-small-latest",
       "name": "Mistral Small",
       "reasoning": true,
       "reasoning_options": [
@@ -284,7 +284,7 @@
     },
     {
       "id": "mistral-large-latest",
-      "modelCode": "mistralai/mistral-large-latest",
+      "modelCode": "mistral-large-latest",
       "name": "Mistral Large",
       "reasoning": false,
       "attachment": true,
@@ -300,7 +300,7 @@
     },
     {
       "id": "mistral-small-2603",
-      "modelCode": "mistralai/mistral-small-2603",
+      "modelCode": "mistral-small-2603",
       "name": "Mistral Small 4",
       "reasoning": true,
       "reasoning_options": [
@@ -325,7 +325,7 @@
     },
     {
       "id": "codestral-latest",
-      "modelCode": "mistralai/codestral-latest",
+      "modelCode": "codestral-latest",
       "name": "Codestral",
       "reasoning": false,
       "attachment": false,
@@ -341,7 +341,7 @@
     },
     {
       "id": "ministral-3b-latest",
-      "modelCode": "mistralai/ministral-3b-latest",
+      "modelCode": "ministral-3b-latest",
       "name": "Ministral 3B",
       "reasoning": false,
       "attachment": false,

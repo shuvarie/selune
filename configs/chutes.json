@@ -10,7 +10,7 @@
   "models": [
     {
       "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "modelCode": "DeepSeek-V4-Flash-0731",
       "name": "DeepSeek V4 Flash 0731",
       "reasoning": true,
       "reasoning_options": [
@@ -39,7 +39,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4-Pro",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Pro",
+      "modelCode": "DeepSeek-V4-Pro",
       "name": "DeepSeek V4 Pro",
       "reasoning": true,
       "reasoning_options": [
@@ -67,7 +67,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Pro-0813",
+      "modelCode": "DeepSeek-V4-Pro-0813",
       "name": "DeepSeek V4 Pro 0813",
       "reasoning": true,
       "reasoning_options": [
@@ -96,7 +96,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "modelCode": "DeepSeek-V4.1-Flash",
       "name": "DeepSeek V4.1 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -125,7 +125,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "modelCode": "DeepSeek-V4.1-Flash-1017",
       "name": "DeepSeek V4.1 Flash 1017",
       "reasoning": true,
       "reasoning_options": [
@@ -154,7 +154,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "modelCode": "DeepSeek-V4.1-Flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "reasoning": true,
       "reasoning_options": [
@@ -183,7 +183,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash-1214:tee",
+      "modelCode": "DeepSeek-V4.1-Flash-1214:tee",
       "name": "DeepSeek V4.1 Flash 1214 TEE",
       "reasoning": true,
       "reasoning_options": [
@@ -212,7 +212,7 @@
     },
     {
       "id": "dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-TEE",
-      "modelCode": "dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED:tee",
+      "modelCode": "DeepSeek-V4.1-Flash-1214-UNCENSORED:tee",
       "name": "DeepSeek V4.1 Flash 1214 UNCENSORED TEE",
       "reasoning": true,
       "reasoning_options": [
@@ -241,7 +241,7 @@
     },
     {
       "id": "Amazon-FMR/Ergo-TEE",
-      "modelCode": "amazon/ergo-1.0:tee",
+      "modelCode": "ergo-1.0:tee",
       "name": "Ergo TEE",
       "reasoning": true,
       "attachment": false,
@@ -257,7 +257,7 @@
     },
     {
       "id": "zai-org/GLM-5.1-TEE",
-      "modelCode": "zai-org/glm-5.1:tee",
+      "modelCode": "glm-5.1:tee",
       "name": "GLM 5.1 TEE",
       "reasoning": true,
       "reasoning_options": [
@@ -278,7 +278,7 @@
     },
     {
       "id": "zai-org/GLM-5.2-Fast",
-      "modelCode": "zai-org/glm-5.2:fast",
+      "modelCode": "glm-5.2:fast",
       "name": "GLM 5.2 Fast",
       "reasoning": true,
       "reasoning_options": [
@@ -299,7 +299,7 @@
     },
     {
       "id": "zai-org/GLM-5.2-TEE",
-      "modelCode": "zai-org/glm-5.2:tee",
+      "modelCode": "glm-5.2:tee",
       "name": "GLM 5.2 TEE",
       "reasoning": true,
       "reasoning_options": [
@@ -320,7 +320,7 @@
     },
     {
       "id": "zai-org/GLM-5.3",
-      "modelCode": "zai-org/GLM-5.3",
+      "modelCode": "GLM-5.3",
       "name": "GLM 5.3",
       "reasoning": true,
       "reasoning_options": [
@@ -346,7 +346,7 @@
     },
     {
       "id": "dealignai/GLM-5.3-Flash-UNCENSORED-TEE",
-      "modelCode": "dealignai/GLM-5.3-Flash-UNCENSORED:tee",
+      "modelCode": "GLM-5.3-Flash-UNCENSORED:tee",
       "name": "GLM 5.3 Flash UNCENSORED TEE",
       "reasoning": true,
       "reasoning_options": [
@@ -372,7 +372,7 @@
     },
     {
       "id": "zai-org/GLM-5.3-Prime",
-      "modelCode": "zai-org/GLM-5.3-Prime",
+      "modelCode": "GLM-5.3-Prime",
       "name": "GLM 5.3 Prime",
       "reasoning": true,
       "reasoning_options": [
@@ -398,7 +398,7 @@
     },
     {
       "id": "zai-org/GLM-5.4",
-      "modelCode": "zai-org/glm-5.4",
+      "modelCode": "glm-5.4",
       "name": "GLM-5.4",
       "reasoning": true,
       "reasoning_options": [
@@ -424,7 +424,7 @@
     },
     {
       "id": "google/gemma-4-26B-A4B-it-TEE",
-      "modelCode": "google/gemma-4-26b-a4b-it:tee",
+      "modelCode": "gemma-4-26b-a4b-it:tee",
       "name": "Gemma 4 26B A4B IT TEE",
       "reasoning": true,
       "reasoning_options": [
@@ -445,7 +445,7 @@
     },
     {
       "id": "coder3101/gemma-4-31B-it-heretic-TEE",
-      "modelCode": "coder3101/gemma-4-31B-it-heretic:tee",
+      "modelCode": "gemma-4-31B-it-heretic:tee",
       "name": "Gemma 4 31B IT Heretic TEE",
       "reasoning": true,
       "reasoning_options": [
@@ -466,7 +466,7 @@
     },
     {
       "id": "tencent/Hy4.1-Flash-TEE",
-      "modelCode": "tencent/Hy4.1-Flash:tee",
+      "modelCode": "Hy4.1-Flash:tee",
       "name": "Hy4.1 Flash TEE",
       "reasoning": true,
       "reasoning_options": [
@@ -491,7 +491,7 @@
     },
     {
       "id": "thinkingmachines/Inkling-2-Mini-TEE",
-      "modelCode": "thinkingmachines/inkling-2-mini:tee",
+      "modelCode": "inkling-2-mini:tee",
       "name": "Inkling 2 Mini TEE",
       "reasoning": true,
       "reasoning_options": [
@@ -520,7 +520,7 @@
     },
     {
       "id": "moonshotai/Kimi-K2.7-Code",
-      "modelCode": "moonshotai/kimi-k2.7-code",
+      "modelCode": "kimi-k2.7-code",
       "name": "Kimi K2.7 Code",
       "reasoning": true,
       "attachment": true,
@@ -536,7 +536,7 @@
     },
     {
       "id": "moonshotai/Kimi-K3-TEE",
-      "modelCode": "moonshotai/Kimi-K3:tee",
+      "modelCode": "Kimi-K3:tee",
       "name": "Kimi K3 TEE",
       "reasoning": true,
       "reasoning_options": [
@@ -557,7 +557,7 @@
     },
     {
       "id": "moonshotai/Kimi-K3.1-Pro-TEE",
-      "modelCode": "moonshotai/Kimi-K3.1-Pro:tee",
+      "modelCode": "Kimi-K3.1-Pro:tee",
       "name": "Kimi K3.1 Pro TEE",
       "reasoning": true,
       "reasoning_options": [
@@ -584,7 +584,7 @@
     },
     {
       "id": "Qwen/Qwen3.5-27B-TEE",
-      "modelCode": "qwen/qwen3.5-27b:tee",
+      "modelCode": "qwen3.5-27b:tee",
       "name": "Qwen3.5 27B TEE",
       "reasoning": true,
       "reasoning_options": [
@@ -605,7 +605,7 @@
     },
     {
       "id": "Qwen/Qwen3.6-27B-TEE",
-      "modelCode": "qwen/qwen3.6-27b:tee",
+      "modelCode": "qwen3.6-27b:tee",
       "name": "Qwen3.6 27B TEE",
       "reasoning": true,
       "reasoning_options": [
@@ -626,7 +626,7 @@
     },
     {
       "id": "Qwen/Qwen3.8-2.4T-A95B",
-      "modelCode": "qwen/Qwen3.8-2.4T-A95B",
+      "modelCode": "Qwen3.8-2.4T-A95B",
       "name": "Qwen3.8 2.4T A95B",
       "reasoning": true,
       "attachment": false,
@@ -642,7 +642,7 @@
     },
     {
       "id": "Qwen/Qwen3.8-27B-TEE",
-      "modelCode": "qwen/Qwen3.8-27B:tee",
+      "modelCode": "Qwen3.8-27B:tee",
       "name": "Qwen3.8 27B TEE",
       "reasoning": true,
       "attachment": true,
@@ -658,7 +658,7 @@
     },
     {
       "id": "orcarouter/Qwen3.8-27B-Uncensored-TEE",
-      "modelCode": "orcarouter/Qwen3.8-27B-Uncensored:tee",
+      "modelCode": "Qwen3.8-27B-Uncensored:tee",
       "name": "Qwen3.8 27B Uncensored TEE",
       "reasoning": true,
       "reasoning_options": [
@@ -687,7 +687,7 @@
     },
     {
       "id": "Qwen/Qwen3.8-Flash",
-      "modelCode": "qwen/qwen3.8-flash",
+      "modelCode": "qwen3.8-flash",
       "name": "Qwen3.8 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -716,7 +716,7 @@
     },
     {
       "id": "Qwen/Qwen3.8-Max-0902",
-      "modelCode": "qwen/Qwen3.8-Max-0902",
+      "modelCode": "Qwen3.8-Max-0902",
       "name": "Qwen3.8 Max 0902",
       "reasoning": true,
       "attachment": true,
@@ -732,7 +732,7 @@
     },
     {
       "id": "Qwen/Qwen4-35B-A3B-TEE",
-      "modelCode": "qwen/Qwen4-35B-A3B:tee",
+      "modelCode": "Qwen4-35B-A3B:tee",
       "name": "Qwen4 35B A3B TEE",
       "reasoning": true,
       "reasoning_options": [
@@ -761,7 +761,7 @@
     },
     {
       "id": "Qwen/Qwen4-Max",
-      "modelCode": "qwen/Qwen4-Max",
+      "modelCode": "Qwen4-Max",
       "name": "Qwen4 Max",
       "reasoning": true,
       "attachment": true,
@@ -777,7 +777,7 @@
     },
     {
       "id": "sn120/SN120-I-9B-TEE",
-      "modelCode": "sn120/SN120-I-9B:tee",
+      "modelCode": "SN120-I-9B:tee",
       "name": "SN120 I 9B TEE",
       "reasoning": true,
       "reasoning_options": [
@@ -798,7 +798,7 @@
     },
     {
       "id": "google/gemma-4-31B-turbo-TEE",
-      "modelCode": "google/gemma-4-31B-turbo:tee",
+      "modelCode": "gemma-4-31B-turbo:tee",
       "name": "gemma 4 31B turbo TEE",
       "reasoning": true,
       "reasoning_options": [

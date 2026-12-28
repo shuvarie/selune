@@ -11,7 +11,7 @@
   "models": [
     {
       "id": "kimi-k3.1-pro-highspeed",
-      "modelCode": "moonshotai/Kimi-K3.1-Pro:highspeed",
+      "modelCode": "Kimi-K3.1-Pro:highspeed",
       "name": "Kimi K3.1 Pro HighSpeed",
       "reasoning": true,
       "attachment": true,
@@ -37,7 +37,7 @@
     },
     {
       "id": "kimi-k3.1-pro",
-      "modelCode": "moonshotai/Kimi-K3.1-Pro",
+      "modelCode": "Kimi-K3.1-Pro",
       "name": "Kimi K3.1 Pro",
       "reasoning": true,
       "attachment": true,
@@ -63,7 +63,7 @@
     },
     {
       "id": "kimi-k2.7-code-highspeed",
-      "modelCode": "moonshotai/kimi-k2.7-code:highspeed",
+      "modelCode": "kimi-k2.7-code:highspeed",
       "name": "Kimi K2.7 Code HighSpeed",
       "reasoning": true,
       "attachment": true,
@@ -79,7 +79,7 @@
     },
     {
       "id": "kimi-k2.6",
-      "modelCode": "moonshotai/kimi-k2.6",
+      "modelCode": "kimi-k2.6",
       "name": "Kimi K2.6",
       "reasoning": true,
       "attachment": true,
@@ -100,7 +100,7 @@
     },
     {
       "id": "kimi-k2.7-code",
-      "modelCode": "moonshotai/kimi-k2.7-code",
+      "modelCode": "kimi-k2.7-code",
       "name": "Kimi K2.7 Code HighSpeed",
       "reasoning": true,
       "attachment": true,
@@ -116,7 +116,7 @@
     },
     {
       "id": "kimi-k3",
-      "modelCode": "moonshotai/Kimi-K3",
+      "modelCode": "Kimi-K3",
       "name": "Kimi K3",
       "reasoning": true,
       "attachment": true,

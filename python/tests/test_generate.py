@@ -33,7 +33,7 @@ class GenerateRegistryTest(unittest.TestCase):
             "models": [
                 {
                     "id": "demo-model",
-                    "modelCode": "demo/model",
+                    "modelCode": "demo-model",
                     "name": "Demo Model",
                     "reasoning": False,
                     "attachment": False,

@@ -11,7 +11,7 @@
   "models": [
     {
       "id": "grok-4.3",
-      "modelCode": "xai-org/grok-4.3",
+      "modelCode": "grok-4.3",
       "name": "Grok 4.3",
       "reasoning": true,
       "reasoning_options": [
@@ -38,7 +38,7 @@
     },
     {
       "id": "grok-4.20-0309-reasoning",
-      "modelCode": "xai-org/grok-4.20-0309-reasoning",
+      "modelCode": "grok-4.20-0309-reasoning",
       "name": "Grok 4.20 (Reasoning)",
       "reasoning": true,
       "attachment": true,
@@ -54,7 +54,7 @@
     },
     {
       "id": "grok-4.20-multi-agent-0309",
-      "modelCode": "xai-org/grok-4.20-multi-agent-0309",
+      "modelCode": "grok-4.20-multi-agent-0309",
       "name": "Grok 4.20 Multi-Agent",
       "reasoning": true,
       "reasoning_options": [
@@ -81,7 +81,7 @@
     },
     {
       "id": "grok-imagine-image",
-      "modelCode": "xai-org/grok-imagine-image",
+      "modelCode": "grok-imagine-image",
       "name": "Grok Imagine Image",
       "reasoning": false,
       "attachment": true,
@@ -93,7 +93,7 @@
     },
     {
       "id": "grok-imagine-video",
-      "modelCode": "xai-org/grok-imagine-video",
+      "modelCode": "grok-imagine-video",
       "name": "Grok Imagine Video",
       "reasoning": false,
       "attachment": true,
@@ -105,7 +105,7 @@
     },
     {
       "id": "grok-4.5",
-      "modelCode": "xai-org/grok-4.5",
+      "modelCode": "grok-4.5",
       "name": "Grok 4.5",
       "reasoning": true,
       "reasoning_options": [
@@ -131,7 +131,7 @@
     },
     {
       "id": "grok-build-0.1",
-      "modelCode": "xai-org/grok-build-0.1",
+      "modelCode": "grok-build-0.1",
       "name": "Grok Build 0.1",
       "reasoning": true,
       "attachment": true,
@@ -147,7 +147,7 @@
     },
     {
       "id": "grok-imagine-video-1.5",
-      "modelCode": "xai-org/grok-imagine-video-1.5",
+      "modelCode": "grok-imagine-video-1.5",
       "name": "Grok Imagine Video 1.5",
       "reasoning": false,
       "attachment": true,
@@ -159,7 +159,7 @@
     },
     {
       "id": "grok-4.6",
-      "modelCode": "xai-org/grok-4.6",
+      "modelCode": "grok-4.6",
       "name": "Grok 4.6",
       "reasoning": true,
       "reasoning_options": [
@@ -186,7 +186,7 @@
     },
     {
       "id": "grok-imagine-image-quality",
-      "modelCode": "xai-org/grok-imagine-image-quality",
+      "modelCode": "grok-imagine-image-quality",
       "name": "Grok Imagine Image Quality",
       "reasoning": false,
       "attachment": true,
@@ -198,7 +198,7 @@
     },
     {
       "id": "grok-4.20-0309-non-reasoning",
-      "modelCode": "xai-org/grok-4.20-0309-non-reasoning",
+      "modelCode": "grok-4.20-0309-non-reasoning",
       "name": "Grok 4.20 (Non-Reasoning)",
       "reasoning": false,
       "attachment": true,
@@ -214,7 +214,7 @@
     },
     {
       "id": "grok-4.7",
-      "modelCode": "xai-org/grok-4.7",
+      "modelCode": "grok-4.7",
       "name": "Grok 4.7",
       "reasoning": true,
       "reasoning_options": [
@@ -241,7 +241,7 @@
     },
     {
       "id": "grok-imagine-image-2.0",
-      "modelCode": "xai-org/grok-imagine-image-2.0",
+      "modelCode": "grok-imagine-image-2.0",
       "name": "Grok Imagine Image 2.0",
       "reasoning": false,
       "attachment": true,
@@ -253,7 +253,7 @@
     },
     {
       "id": "grok-imagine-video-1.5-lite",
-      "modelCode": "xai-org/grok-imagine-video-1.5-lite",
+      "modelCode": "grok-imagine-video-1.5-lite",
       "name": "Grok Imagine Video 1.5 Lite",
       "reasoning": false,
       "attachment": true,

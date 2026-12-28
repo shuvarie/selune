@@ -20,8 +20,7 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parent.parent
 
 RE_MODEL_CODE = re.compile(
-    r"^[a-z0-9]+(?:-[a-z0-9]+)*"  # org: lowercase kebab-case
-    r"/[A-Za-z0-9]+(?:[.-][A-Za-z0-9]+)*"  # model: kebab-case, dots allowed
+    r"^[A-Za-z0-9]+(?:[.-][A-Za-z0-9]+)*"  # model: kebab-case, dots allowed
     r"(?::[a-z0-9]+(?:-[a-z0-9]+)*)?$"  # optional variant: lowercase kebab-case
 )
 

@@ -7,7 +7,7 @@
   "models": [
     {
       "id": "voyage-4-large",
-      "modelCode": "voyageai/voyage-4-large",
+      "modelCode": "voyage-4-large",
       "name": "Voyage 4 Large",
       "reasoning": false,
       "attachment": false,
@@ -22,7 +22,7 @@
     },
     {
       "id": "voyage-4",
-      "modelCode": "voyageai/voyage-4",
+      "modelCode": "voyage-4",
       "name": "Voyage 4",
       "reasoning": false,
       "attachment": false,
@@ -37,7 +37,7 @@
     },
     {
       "id": "voyage-4-lite",
-      "modelCode": "voyageai/voyage-4-lite",
+      "modelCode": "voyage-4-lite",
       "name": "Voyage 4 Lite",
       "reasoning": false,
       "attachment": false,
@@ -52,7 +52,7 @@
     },
     {
       "id": "voyage-code-4",
-      "modelCode": "voyageai/voyage-code-4",
+      "modelCode": "voyage-code-4",
       "name": "Voyage Code 4",
       "reasoning": false,
       "attachment": false,
@@ -67,7 +67,7 @@
     },
     {
       "id": "voyage-3.5",
-      "modelCode": "voyageai/voyage-3.5",
+      "modelCode": "voyage-3.5",
       "name": "Voyage 3.5",
       "reasoning": false,
       "attachment": false,
@@ -79,7 +79,7 @@
     },
     {
       "id": "voyage-3.5-lite",
-      "modelCode": "voyageai/voyage-3.5-lite",
+      "modelCode": "voyage-3.5-lite",
       "name": "Voyage 3.5 Lite",
       "reasoning": false,
       "attachment": false,
@@ -91,7 +91,7 @@
     },
     {
       "id": "voyage-3-large",
-      "modelCode": "voyageai/voyage-3-large",
+      "modelCode": "voyage-3-large",
       "name": "Voyage 3 Large",
       "reasoning": false,
       "attachment": false,
@@ -103,7 +103,7 @@
     },
     {
       "id": "voyage-code-3",
-      "modelCode": "voyageai/voyage-code-3",
+      "modelCode": "voyage-code-3",
       "name": "Voyage Code 3",
       "reasoning": false,
       "attachment": false,
@@ -115,7 +115,7 @@
     },
     {
       "id": "voyage-finance-2",
-      "modelCode": "voyageai/voyage-finance-2",
+      "modelCode": "voyage-finance-2",
       "name": "Voyage Finance 2",
       "reasoning": false,
       "attachment": false,
@@ -127,7 +127,7 @@
     },
     {
       "id": "voyage-law-2",
-      "modelCode": "voyageai/voyage-law-2",
+      "modelCode": "voyage-law-2",
       "name": "Voyage Law 2",
       "reasoning": false,
       "attachment": false,

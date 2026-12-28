@@ -8,7 +8,7 @@
   "models": [
     {
       "id": "deepseek-ai/DeepSeek-V4-Pro",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Pro",
+      "modelCode": "DeepSeek-V4-Pro",
       "name": "DeepSeek V4 Pro",
       "reasoning": true,
       "attachment": false,
@@ -24,7 +24,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4-Flash",
-      "modelCode": "deepseek-ai/deepseek-v4-flash",
+      "modelCode": "deepseek-v4-flash",
       "name": "DeepSeek V4 Flash",
       "reasoning": true,
       "attachment": false,
@@ -40,7 +40,7 @@
     },
     {
       "id": "openai/gpt-oss-120b",
-      "modelCode": "openai/gpt-oss-120b",
+      "modelCode": "gpt-oss-120b",
       "name": "GPT-OSS 120B",
       "reasoning": true,
       "attachment": false,
@@ -56,7 +56,7 @@
     },
     {
       "id": "openai/gpt-oss-20b",
-      "modelCode": "openai/gpt-oss-20b",
+      "modelCode": "gpt-oss-20b",
       "name": "GPT-OSS 20B",
       "reasoning": true,
       "attachment": false,
@@ -72,7 +72,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "modelCode": "DeepSeek-V4-Flash-0731",
       "name": "DeepSeek V4 Flash 0731",
       "reasoning": true,
       "attachment": false,
@@ -88,7 +88,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Pro-0813",
+      "modelCode": "DeepSeek-V4-Pro-0813",
       "name": "DeepSeek V4 Pro 0813",
       "reasoning": true,
       "attachment": false,
@@ -104,7 +104,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "modelCode": "DeepSeek-V4.1-Flash",
       "name": "DeepSeek V4.1 Flash",
       "reasoning": true,
       "attachment": false,
@@ -120,7 +120,7 @@
     },
     {
       "id": "google/gemma-4-26b-a4b-it",
-      "modelCode": "google/gemma-4-26b-a4b-it",
+      "modelCode": "gemma-4-26b-a4b-it",
       "name": "Gemma 4 26B A4B IT",
       "reasoning": false,
       "attachment": false,
@@ -136,7 +136,7 @@
     },
     {
       "id": "google/gemma-4-31b-it",
-      "modelCode": "google/gemma-4-31b-it",
+      "modelCode": "gemma-4-31b-it",
       "name": "Gemma 4 31B IT",
       "reasoning": false,
       "attachment": false,
@@ -152,7 +152,7 @@
     },
     {
       "id": "meta-models/Muse-Glimmer-30B",
-      "modelCode": "meta-models/Muse-Glimmer-30B",
+      "modelCode": "Muse-Glimmer-30B",
       "name": "Muse Glimmer 30B",
       "reasoning": true,
       "attachment": false,
@@ -168,7 +168,7 @@
     },
     {
       "id": "moonshotai/Kimi-K2.6",
-      "modelCode": "moonshotai/kimi-k2.6",
+      "modelCode": "kimi-k2.6",
       "name": "Kimi K2.6",
       "reasoning": true,
       "attachment": false,
@@ -184,7 +184,7 @@
     },
     {
       "id": "moonshotai/Kimi-K3",
-      "modelCode": "moonshotai/Kimi-K3",
+      "modelCode": "Kimi-K3",
       "name": "Kimi K3",
       "reasoning": true,
       "attachment": false,
@@ -200,7 +200,7 @@
     },
     {
       "id": "moonshotai/Kimi-K3.1-Pro",
-      "modelCode": "moonshotai/Kimi-K3.1-Pro",
+      "modelCode": "Kimi-K3.1-Pro",
       "name": "Kimi K3.1 Pro",
       "reasoning": true,
       "attachment": true,
@@ -216,7 +216,7 @@
     },
     {
       "id": "nvidia/nemotron-3-super-120b-a12b-nvfp4",
-      "modelCode": "nvidia/nemotron-3-super-120b-a12b:nvfp4",
+      "modelCode": "nemotron-3-super-120b-a12b:nvfp4",
       "name": "Nemotron 3 Super 120B A12B NVFP4",
       "reasoning": true,
       "attachment": false,
@@ -232,7 +232,7 @@
     },
     {
       "id": "nvidia/nemotron-3-ultra-550b-a55b-nvfp4",
-      "modelCode": "nvidia/nemotron-3-ultra-550b-a55b:nvfp4",
+      "modelCode": "nemotron-3-ultra-550b-a55b:nvfp4",
       "name": "Nemotron 3 Ultra 550B A55B NVFP4",
       "reasoning": true,
       "attachment": false,
@@ -248,7 +248,7 @@
     },
     {
       "id": "tencent/Hy3-FP8",
-      "modelCode": "tencent/hy3:fp8",
+      "modelCode": "hy3:fp8",
       "name": "Hy3 FP8",
       "reasoning": true,
       "attachment": false,
@@ -265,7 +265,7 @@
     },
     {
       "id": "thinkingmachines/Inkling-NVFP4",
-      "modelCode": "thinkingmachines/inkling:nvfp4",
+      "modelCode": "inkling:nvfp4",
       "name": "Inkling NVFP4",
       "reasoning": true,
       "attachment": false,
@@ -281,7 +281,7 @@
     },
     {
       "id": "xiaomimimo/MiMo-V2.5-Pro",
-      "modelCode": "xiaomimimo/mimo-v2.5-pro",
+      "modelCode": "mimo-v2.5-pro",
       "name": "MiMo V2.5 Pro",
       "reasoning": true,
       "attachment": false,
@@ -297,7 +297,7 @@
     },
     {
       "id": "zai-org/GLM-5.1-FP8",
-      "modelCode": "zai-org/glm-5.1:fp8",
+      "modelCode": "glm-5.1:fp8",
       "name": "GLM 5.1 FP8",
       "reasoning": true,
       "attachment": false,
@@ -313,7 +313,7 @@
     },
     {
       "id": "zai-org/GLM-5.2-FP8",
-      "modelCode": "zai-org/glm-5.2:fp8",
+      "modelCode": "glm-5.2:fp8",
       "name": "GLM 5.2 FP8",
       "reasoning": true,
       "attachment": false,
@@ -329,7 +329,7 @@
     },
     {
       "id": "zai-org/GLM-5.3",
-      "modelCode": "zai-org/GLM-5.3",
+      "modelCode": "GLM-5.3",
       "name": "GLM 5.3",
       "reasoning": true,
       "attachment": false,
@@ -345,7 +345,7 @@
     },
     {
       "id": "zai-org/GLM-5.3-Flash",
-      "modelCode": "zai-org/GLM-5.3-Flash",
+      "modelCode": "GLM-5.3-Flash",
       "name": "GLM 5.3 Flash",
       "reasoning": true,
       "attachment": false,
@@ -361,7 +361,7 @@
     },
     {
       "id": "Qwen/Qwen3-14B-FP8",
-      "modelCode": "qwen/Qwen3-14B:fp8",
+      "modelCode": "Qwen3-14B:fp8",
       "name": "Qwen3 14B FP8",
       "reasoning": true,
       "attachment": false,
@@ -377,7 +377,7 @@
     },
     {
       "id": "Qwen/Qwen3-VL-235B-A22B-Instruct-FP8",
-      "modelCode": "qwen/Qwen3-VL-235B-A22B-Instruct:fp8",
+      "modelCode": "Qwen3-VL-235B-A22B-Instruct:fp8",
       "name": "Qwen3 VL 235B A22B Instruct FP8",
       "reasoning": true,
       "attachment": false,
@@ -393,7 +393,7 @@
     },
     {
       "id": "Qwen/Qwen3-VL-30B-A3B-Instruct-FP8",
-      "modelCode": "qwen/Qwen3-VL-30B-A3B-Instruct:fp8",
+      "modelCode": "Qwen3-VL-30B-A3B-Instruct:fp8",
       "name": "Qwen3 VL 30B A3B Instruct FP8",
       "reasoning": true,
       "attachment": false,
@@ -409,7 +409,7 @@
     },
     {
       "id": "Qwen/Qwen3.5-397B-A17B-FP8",
-      "modelCode": "qwen/Qwen3.5-397B-A17B:fp8",
+      "modelCode": "Qwen3.5-397B-A17B:fp8",
       "name": "Qwen3.5 397B A17B FP8",
       "reasoning": true,
       "attachment": false,
@@ -426,7 +426,7 @@
     },
     {
       "id": "Qwen/Qwen3.5-4B",
-      "modelCode": "qwen/Qwen3.5-4B",
+      "modelCode": "Qwen3.5-4B",
       "name": "Qwen3.5 4B",
       "reasoning": true,
       "attachment": false,
@@ -442,7 +442,7 @@
     },
     {
       "id": "Qwen/Qwen3.5-9B",
-      "modelCode": "qwen/Qwen3.5-9B",
+      "modelCode": "Qwen3.5-9B",
       "name": "Qwen3.5 9B",
       "reasoning": true,
       "attachment": false,
@@ -458,7 +458,7 @@
     },
     {
       "id": "Qwen/Qwen3.6-35B-A3B-FP8",
-      "modelCode": "qwen/qwen3.6-35b-a3b:fp8",
+      "modelCode": "qwen3.6-35b-a3b:fp8",
       "name": "Qwen3.6 35B A3B FP8",
       "reasoning": true,
       "attachment": false,
@@ -474,7 +474,7 @@
     },
     {
       "id": "Qwen/Qwen3.8-27B-FP8",
-      "modelCode": "qwen/Qwen3.8-27B:fp8",
+      "modelCode": "Qwen3.8-27B:fp8",
       "name": "Qwen3.8 27B FP8",
       "reasoning": true,
       "attachment": false,

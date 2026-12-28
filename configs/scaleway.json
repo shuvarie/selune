@@ -10,7 +10,7 @@
   "models": [
     {
       "id": "glm-5.3",
-      "modelCode": "zai-org/GLM-5.3",
+      "modelCode": "GLM-5.3",
       "name": "GLM-5.3",
       "reasoning": true,
       "reasoning_options": [
@@ -35,7 +35,7 @@
     },
     {
       "id": "qwen3.5-397b-a17b",
-      "modelCode": "qwen/Qwen3.5-397B-A17B",
+      "modelCode": "Qwen3.5-397B-A17B",
       "name": "Qwen3.5 397B A17B",
       "reasoning": true,
       "reasoning_options": [
@@ -61,7 +61,7 @@
     },
     {
       "id": "qwen3.6-35b-a3b",
-      "modelCode": "qwen/qwen3.6-35b-a3b",
+      "modelCode": "qwen3.6-35b-a3b",
       "name": "Qwen3.6 35B A3B",
       "reasoning": true,
       "reasoning_options": [
@@ -87,7 +87,7 @@
     },
     {
       "id": "gemma-4-26b-a4b-it",
-      "modelCode": "google/gemma-4-26b-a4b-it",
+      "modelCode": "gemma-4-26b-a4b-it",
       "name": "Gemma 4 26B A4B IT",
       "reasoning": true,
       "reasoning_options": [
@@ -113,7 +113,7 @@
     },
     {
       "id": "gpt-oss-120b",
-      "modelCode": "openai/gpt-oss-120b",
+      "modelCode": "gpt-oss-120b",
       "name": "GPT-OSS 120B",
       "reasoning": true,
       "reasoning_options": [
@@ -138,7 +138,7 @@
     },
     {
       "id": "mistral-medium-3.5-128b",
-      "modelCode": "mistralai/mistral-medium-3.5:128b",
+      "modelCode": "mistral-medium-3.5:128b",
       "name": "Mistral Medium 3.5 128B",
       "reasoning": true,
       "reasoning_options": [
@@ -162,7 +162,7 @@
     },
     {
       "id": "llama-3.3-70b-instruct",
-      "modelCode": "meta-llama/Llama-3.3-70B-Instruct",
+      "modelCode": "Llama-3.3-70B-Instruct",
       "name": "Llama-3.3-70B-Instruct",
       "reasoning": false,
       "attachment": true,
@@ -177,7 +177,7 @@
     },
     {
       "id": "qwen3-235b-a22b-instruct-2507",
-      "modelCode": "qwen/Qwen3-235B-A22B-Instruct-2507",
+      "modelCode": "Qwen3-235B-A22B-Instruct-2507",
       "name": "Qwen3 235B A22B Instruct 2507",
       "reasoning": true,
       "attachment": false,
@@ -193,7 +193,7 @@
     },
     {
       "id": "qwen3-coder-30b-a3b-instruct",
-      "modelCode": "qwen/qwen3-coder-30b-a3b-instruct",
+      "modelCode": "qwen3-coder-30b-a3b-instruct",
       "name": "Qwen3-Coder 30B-A3B Instruct",
       "reasoning": false,
       "attachment": false,
@@ -208,7 +208,7 @@
     },
     {
       "id": "mistral-small-3.2-24b-instruct-2506",
-      "modelCode": "mistralai/mistral-small-3.2-24b-instruct-2506",
+      "modelCode": "mistral-small-3.2-24b-instruct-2506",
       "name": "Mistral Small 3.2 24B Instruct (2506)",
       "reasoning": false,
       "attachment": false,
@@ -223,7 +223,7 @@
     },
     {
       "id": "deepseek-v4-flash-0731",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "modelCode": "DeepSeek-V4-Flash-0731",
       "name": "DeepSeek V4 Flash 0731",
       "reasoning": true,
       "reasoning_options": [
@@ -251,7 +251,7 @@
     },
     {
       "id": "glm-5.2",
-      "modelCode": "zai-org/glm-5.2",
+      "modelCode": "glm-5.2",
       "name": "GLM-5.2",
       "reasoning": true,
       "reasoning_options": [
@@ -277,7 +277,7 @@
     },
     {
       "id": "pixtral-12b-2409",
-      "modelCode": "mistralai/pixtral-12b-2409",
+      "modelCode": "pixtral-12b-2409",
       "name": "Pixtral 12B 2409",
       "reasoning": false,
       "attachment": true,
@@ -292,7 +292,7 @@
     },
     {
       "id": "qwen3.8-27b",
-      "modelCode": "qwen/Qwen3.8-27B",
+      "modelCode": "Qwen3.8-27B",
       "name": "Qwen3.8 27B",
       "reasoning": true,
       "reasoning_options": [

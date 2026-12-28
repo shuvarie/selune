@@ -10,7 +10,7 @@
   "models": [
     {
       "id": "Amazon-FMR/Ergo",
-      "modelCode": "amazon/ergo-1.0",
+      "modelCode": "ergo-1.0",
       "name": "Amazon: Ergo",
       "reasoning": false,
       "attachment": false,
@@ -27,7 +27,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V3.2",
-      "modelCode": "deepseek-ai/deepseek-v3.2",
+      "modelCode": "deepseek-v3.2",
       "name": "DeepSeek: DeepSeek V3.2",
       "reasoning": true,
       "reasoning_options": [
@@ -49,7 +49,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4-Flash",
-      "modelCode": "deepseek-ai/deepseek-v4-flash",
+      "modelCode": "deepseek-v4-flash",
       "name": "DeepSeek: DeepSeek V4 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -71,7 +71,7 @@
     },
     {
       "id": "MiniMaxAI/MiniMax-M2.7",
-      "modelCode": "minimaxai/MiniMax-M2.7",
+      "modelCode": "MiniMax-M2.7",
       "name": "DeepSeek: DeepSeek V4 Flash 0731",
       "reasoning": false,
       "attachment": false,
@@ -88,7 +88,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "modelCode": "DeepSeek-V4-Flash-0731",
       "name": "DeepSeek: DeepSeek V4 Flash 0731",
       "reasoning": true,
       "reasoning_options": [
@@ -110,7 +110,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4-Pro",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Pro",
+      "modelCode": "DeepSeek-V4-Pro",
       "name": "DeepSeek: DeepSeek V4 Pro",
       "reasoning": true,
       "reasoning_options": [
@@ -132,7 +132,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Pro-0813",
+      "modelCode": "DeepSeek-V4-Pro-0813",
       "name": "DeepSeek: DeepSeek V4 Pro 0813",
       "reasoning": true,
       "reasoning_options": [
@@ -154,7 +154,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "modelCode": "DeepSeek-V4.1-Flash",
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -176,7 +176,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "modelCode": "DeepSeek-V4.1-Flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "reasoning": true,
       "reasoning_options": [
@@ -198,7 +198,7 @@
     },
     {
       "id": "zai-org/GLM-4.6",
-      "modelCode": "zai-org/glm-4.6",
+      "modelCode": "glm-4.6",
       "name": "GLM 4.6",
       "reasoning": true,
       "reasoning_options": [
@@ -226,7 +226,7 @@
     },
     {
       "id": "openai/gpt-oss-120b",
-      "modelCode": "openai/gpt-oss-120b",
+      "modelCode": "gpt-oss-120b",
       "name": "GPT-OSS 120B",
       "reasoning": true,
       "reasoning_options": [
@@ -253,7 +253,7 @@
     },
     {
       "id": "openai/gpt-oss-20b",
-      "modelCode": "openai/gpt-oss-20b",
+      "modelCode": "gpt-oss-20b",
       "name": "GPT-OSS 20B",
       "reasoning": true,
       "reasoning_options": [
@@ -280,7 +280,7 @@
     },
     {
       "id": "google/gemma-4-26b-a4b-it",
-      "modelCode": "google/gemma-4-26b-a4b-it",
+      "modelCode": "gemma-4-26b-a4b-it",
       "name": "Google: Gemma 4 26B A4B",
       "reasoning": true,
       "reasoning_options": [
@@ -302,7 +302,7 @@
     },
     {
       "id": "google/gemma-4-31b-it",
-      "modelCode": "google/gemma-4-31b-it",
+      "modelCode": "gemma-4-31b-it",
       "name": "Google: Gemma 4 31B Instruct",
       "reasoning": true,
       "reasoning_options": [
@@ -324,7 +324,7 @@
     },
     {
       "id": "meta-llama/Llama-3.3-70B-Instruct",
-      "modelCode": "meta-llama/Llama-3.3-70B-Instruct",
+      "modelCode": "Llama-3.3-70B-Instruct",
       "name": "Llama 3.3 70B Instruct",
       "reasoning": false,
       "attachment": false,
@@ -341,7 +341,7 @@
     },
     {
       "id": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
-      "modelCode": "meta-llama/Llama-4-Maverick-17B-128E-Instruct:fp8",
+      "modelCode": "Llama-4-Maverick-17B-128E-Instruct:fp8",
       "name": "Llama 4 Maverick 17B 128E Instruct",
       "reasoning": false,
       "attachment": true,
@@ -358,7 +358,7 @@
     },
     {
       "id": "meta-models/Muse-Glimmer-1.5-30B",
-      "modelCode": "meta-models/Muse-Glimmer-1.5-30B",
+      "modelCode": "Muse-Glimmer-1.5-30B",
       "name": "Meta: Muse Glimmer 1.5",
       "reasoning": false,
       "attachment": true,
@@ -375,7 +375,7 @@
     },
     {
       "id": "MiniMaxAI/MiniMax-M2.5",
-      "modelCode": "minimaxai/MiniMax-M2.5",
+      "modelCode": "MiniMax-M2.5",
       "name": "MiniMaxAI/MiniMax-M2.5",
       "reasoning": false,
       "attachment": false,
@@ -392,7 +392,7 @@
     },
     {
       "id": "moonshotai/Kimi-K2.5",
-      "modelCode": "moonshotai/Kimi-K2.5",
+      "modelCode": "Kimi-K2.5",
       "name": "MoonshotAI: Kimi K2.5",
       "reasoning": true,
       "reasoning_options": [
@@ -414,7 +414,7 @@
     },
     {
       "id": "moonshotai/Kimi-K2.6",
-      "modelCode": "moonshotai/kimi-k2.6",
+      "modelCode": "kimi-k2.6",
       "name": "MoonshotAI: Kimi K2.6",
       "reasoning": true,
       "reasoning_options": [
@@ -436,7 +436,7 @@
     },
     {
       "id": "moonshotai/Kimi-K2.7-Code",
-      "modelCode": "moonshotai/kimi-k2.7-code",
+      "modelCode": "kimi-k2.7-code",
       "name": "MoonshotAI: Kimi K2.7 Code",
       "reasoning": false,
       "attachment": true,
@@ -453,7 +453,7 @@
     },
     {
       "id": "moonshotai/Kimi-K3",
-      "modelCode": "moonshotai/Kimi-K3",
+      "modelCode": "Kimi-K3",
       "name": "MoonshotAI: Kimi K3",
       "reasoning": false,
       "attachment": true,
@@ -470,7 +470,7 @@
     },
     {
       "id": "moonshotai/Kimi-K3.1-Pro",
-      "modelCode": "moonshotai/Kimi-K3.1-Pro",
+      "modelCode": "Kimi-K3.1-Pro",
       "name": "MoonshotAI: Kimi K3.1 Pro",
       "reasoning": false,
       "attachment": true,
@@ -487,7 +487,7 @@
     },
     {
       "id": "nvidia/nemotron-3.5-lightning",
-      "modelCode": "nvidia/nemotron-lightning-3.5-30b-a3b",
+      "modelCode": "nemotron-lightning-3.5-30b-a3b",
       "name": "NVIDIA: Nemotron 3.5 Lightning",
       "reasoning": false,
       "attachment": false,
@@ -504,7 +504,7 @@
     },
     {
       "id": "nvidia/nemotron-3.5-super-vl",
-      "modelCode": "nvidia/nemotron-3.5-super-vl",
+      "modelCode": "nemotron-3.5-super-vl",
       "name": "NVIDIA: Nemotron 3.5 Super VL",
       "reasoning": false,
       "attachment": true,
@@ -521,7 +521,7 @@
     },
     {
       "id": "Intel/Qwen3-Coder-480B-A35B-Instruct-int4-mixed-ar",
-      "modelCode": "intel/Qwen3-Coder-480B-A35B-Instruct-int4-mixed-ar",
+      "modelCode": "Qwen3-Coder-480B-A35B-Instruct-int4-mixed-ar",
       "name": "Qwen 3 Coder 480B",
       "reasoning": false,
       "attachment": false,
@@ -538,7 +538,7 @@
     },
     {
       "id": "Qwen/Qwen3-Next-80B-A3B-Instruct",
-      "modelCode": "qwen/Qwen3-Next-80B-A3B-Instruct",
+      "modelCode": "Qwen3-Next-80B-A3B-Instruct",
       "name": "Qwen 3 Next 80B Instruct",
       "reasoning": false,
       "attachment": false,
@@ -555,7 +555,7 @@
     },
     {
       "id": "Qwen/Qwen3.6-27B",
-      "modelCode": "qwen/qwen3.6-27b",
+      "modelCode": "qwen3.6-27b",
       "name": "Qwen: Qwen3.6 27B",
       "reasoning": false,
       "attachment": true,
@@ -572,7 +572,7 @@
     },
     {
       "id": "Qwen/Qwen3.6-35B-A3B",
-      "modelCode": "qwen/qwen3.6-35b-a3b",
+      "modelCode": "qwen3.6-35b-a3b",
       "name": "Qwen: Qwen3.6 35B A3B",
       "reasoning": false,
       "attachment": true,
@@ -589,7 +589,7 @@
     },
     {
       "id": "Qwen/Qwen3.8-27B",
-      "modelCode": "qwen/Qwen3.8-27B",
+      "modelCode": "Qwen3.8-27B",
       "name": "Qwen: Qwen3.8 27B",
       "reasoning": false,
       "attachment": true,
@@ -606,7 +606,7 @@
     },
     {
       "id": "Qwen/Qwen4-35B-A3B",
-      "modelCode": "qwen/Qwen4-35B-A3B",
+      "modelCode": "Qwen4-35B-A3B",
       "name": "Qwen: Qwen4 35B A3B",
       "reasoning": false,
       "attachment": true,
@@ -623,7 +623,7 @@
     },
     {
       "id": "reflection/Beam-1.0-501B-A23B",
-      "modelCode": "reflection/Beam-1.0-501B-A23B",
+      "modelCode": "Beam-1.0-501B-A23B",
       "name": "Reflection: Beam 1.0",
       "reasoning": false,
       "attachment": false,
@@ -640,7 +640,7 @@
     },
     {
       "id": "thinkingmachines/inkling-2-mini",
-      "modelCode": "thinkingmachines/inkling-2-mini",
+      "modelCode": "inkling-2-mini",
       "name": "Thinking Machines: Inkling 2 Mini",
       "reasoning": false,
       "attachment": true,
@@ -657,7 +657,7 @@
     },
     {
       "id": "XiaomiMiMo/MiMo-V2.6-Flash",
-      "modelCode": "xiaomimimo/mimo-v2.6-flash",
+      "modelCode": "mimo-v2.6-flash",
       "name": "Xiaomi: MiMo-V2.6-Flash",
       "reasoning": false,
       "attachment": true,
@@ -674,7 +674,7 @@
     },
     {
       "id": "zai-org/GLM-4.7",
-      "modelCode": "zai-org/glm-4.7",
+      "modelCode": "glm-4.7",
       "name": "Z.ai: GLM 4.7",
       "reasoning": true,
       "reasoning_options": [
@@ -696,7 +696,7 @@
     },
     {
       "id": "zai-org/GLM-4.7-Flash",
-      "modelCode": "zai-org/glm-4.7-flash",
+      "modelCode": "glm-4.7-flash",
       "name": "Z.ai: GLM 4.7 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -718,7 +718,7 @@
     },
     {
       "id": "zai-org/GLM-5",
-      "modelCode": "zai-org/glm-5",
+      "modelCode": "glm-5",
       "name": "Z.ai: GLM 5",
       "reasoning": true,
       "reasoning_options": [
@@ -740,7 +740,7 @@
     },
     {
       "id": "zai-org/GLM-5.1",
-      "modelCode": "zai-org/glm-5.1",
+      "modelCode": "glm-5.1",
       "name": "Z.ai: GLM 5.1",
       "reasoning": true,
       "reasoning_options": [
@@ -762,7 +762,7 @@
     },
     {
       "id": "zai-org/GLM-5.2",
-      "modelCode": "zai-org/glm-5.2",
+      "modelCode": "glm-5.2",
       "name": "Z.ai: GLM 5.2",
       "reasoning": true,
       "reasoning_options": [
@@ -784,7 +784,7 @@
     },
     {
       "id": "zai-org/GLM-5.3",
-      "modelCode": "zai-org/GLM-5.3",
+      "modelCode": "GLM-5.3",
       "name": "Z.ai: GLM 5.3",
       "reasoning": true,
       "reasoning_options": [
@@ -806,7 +806,7 @@
     },
     {
       "id": "zai-org/GLM-5.3-Flash",
-      "modelCode": "zai-org/GLM-5.3-Flash",
+      "modelCode": "GLM-5.3-Flash",
       "name": "Z.ai: GLM 5.3 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -828,7 +828,7 @@
     },
     {
       "id": "zai-org/GLM-4.5-Air",
-      "modelCode": "zai-org/glm-4.5-air",
+      "modelCode": "glm-4.5-air",
       "name": "Z.ai: GLM-4.5-Air",
       "reasoning": true,
       "reasoning_options": [

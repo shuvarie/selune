@@ -10,7 +10,7 @@
   "models": [
     {
       "id": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "modelCode": "DeepSeek-V4.1-Flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "reasoning": true,
       "reasoning_options": [
@@ -39,7 +39,7 @@
     },
     {
       "id": "accounts/fireworks/models/deepseek-v4p1-flash-1017",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "modelCode": "DeepSeek-V4.1-Flash-1017",
       "name": "DeepSeek V4.1 Flash 1017",
       "reasoning": true,
       "reasoning_options": [
@@ -68,7 +68,7 @@
     },
     {
       "id": "accounts/fireworks/models/deepseek-v4p1-flash",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "modelCode": "DeepSeek-V4.1-Flash",
       "name": "DeepSeek V4.1 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -97,7 +97,7 @@
     },
     {
       "id": "accounts/fireworks/models/ember-1",
-      "modelCode": "fireworks/ember-1",
+      "modelCode": "ember-1",
       "name": "Ember-1",
       "reasoning": true,
       "reasoning_options": [
@@ -131,7 +131,7 @@
     },
     {
       "id": "accounts/fireworks/models/glm-5p3",
-      "modelCode": "zai-org/GLM-5.3",
+      "modelCode": "GLM-5.3",
       "name": "GLM 5.3",
       "reasoning": true,
       "reasoning_options": [
@@ -157,7 +157,7 @@
     },
     {
       "id": "accounts/fireworks/models/glm-5p3-flash",
-      "modelCode": "zai-org/GLM-5.3-Flash",
+      "modelCode": "GLM-5.3-Flash",
       "name": "GLM 5.3 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -183,7 +183,7 @@
     },
     {
       "id": "accounts/fireworks/models/qwen3p8-2p4t-a95b",
-      "modelCode": "qwen/Qwen3.8-2.4T-A95B",
+      "modelCode": "Qwen3.8-2.4T-A95B",
       "name": "Qwen3.8 2.4T A95B",
       "reasoning": true,
       "reasoning_options": [
@@ -209,7 +209,7 @@
     },
     {
       "id": "accounts/fireworks/models/qwen3p8-max",
-      "modelCode": "qwen/qwen3.8-max",
+      "modelCode": "qwen3.8-max",
       "name": "Qwen 3.8 Max",
       "reasoning": true,
       "attachment": true,
@@ -226,7 +226,7 @@
     },
     {
       "id": "accounts/fireworks/models/kimi-k3",
-      "modelCode": "moonshotai/Kimi-K3",
+      "modelCode": "Kimi-K3",
       "name": "Kimi K3",
       "reasoning": true,
       "reasoning_options": [
@@ -253,7 +253,7 @@
     },
     {
       "id": "accounts/fireworks/models/minimax-m3",
-      "modelCode": "minimaxai/MiniMax-M3",
+      "modelCode": "MiniMax-M3",
       "name": "Minimax M3",
       "reasoning": true,
       "reasoning_options": [
@@ -280,7 +280,7 @@
     },
     {
       "id": "accounts/fireworks/models/gpt-oss-120b",
-      "modelCode": "openai/gpt-oss-120b",
+      "modelCode": "gpt-oss-120b",
       "name": "gpt-oss-120b",
       "reasoning": true,
       "reasoning_options": [
@@ -307,7 +307,7 @@
     },
     {
       "id": "accounts/fireworks/models/inkling",
-      "modelCode": "thinkingmachines/inkling",
+      "modelCode": "inkling",
       "name": "Inkling",
       "reasoning": true,
       "reasoning_options": [
@@ -334,7 +334,7 @@
     },
     {
       "id": "accounts/fireworks/models/nemotron-lightning-3p5-30b-a3b",
-      "modelCode": "nvidia/nemotron-lightning-3.5-30b-a3b",
+      "modelCode": "nemotron-lightning-3.5-30b-a3b",
       "name": "Nemotron Lightning 3.5 30B A3B",
       "reasoning": true,
       "reasoning_options": [
@@ -361,7 +361,7 @@
     },
     {
       "id": "accounts/fireworks/models/nemotron-3-ultra-nvfp4",
-      "modelCode": "nvidia/nemotron-3-ultra-550b-a55b:nvfp4",
+      "modelCode": "nemotron-3-ultra-550b-a55b:nvfp4",
       "name": "NVIDIA Nemotron 3 Ultra NVFP4",
       "reasoning": true,
       "reasoning_options": [

@@ -10,7 +10,7 @@
   "models": [
     {
       "id": "gemini-4-argon",
-      "modelCode": "google/gemini-4-argon",
+      "modelCode": "gemini-4-argon",
       "name": "Gemini 4 Argon",
       "reasoning": true,
       "reasoning_options": [
@@ -37,7 +37,7 @@
     },
     {
       "id": "gemini-4-carbon",
-      "modelCode": "google/gemini-4-carbon",
+      "modelCode": "gemini-4-carbon",
       "name": "Gemini 4 Carbon",
       "reasoning": true,
       "reasoning_options": [
@@ -64,7 +64,7 @@
     },
     {
       "id": "gemini-4-hydrogen",
-      "modelCode": "google/gemini-4-hydrogen",
+      "modelCode": "gemini-4-hydrogen",
       "name": "Gemini 4 Hydrogen",
       "reasoning": true,
       "reasoning_options": [
@@ -92,7 +92,7 @@
     },
     {
       "id": "gemini-4-neon",
-      "modelCode": "google/gemini-4-neon",
+      "modelCode": "gemini-4-neon",
       "name": "Gemini 4 Neon",
       "reasoning": true,
       "reasoning_options": [
@@ -120,7 +120,7 @@
     },
     {
       "id": "gemini-flash-latest",
-      "modelCode": "google/gemini-flash-latest",
+      "modelCode": "gemini-flash-latest",
       "name": "Gemini Flash Latest",
       "reasoning": true,
       "reasoning_options": [
@@ -147,7 +147,7 @@
     },
     {
       "id": "gemini-flash-lite-latest",
-      "modelCode": "google/gemini-flash-lite-latest",
+      "modelCode": "gemini-flash-lite-latest",
       "name": "Gemini Flash-Lite Latest",
       "reasoning": true,
       "reasoning_options": [
@@ -174,7 +174,7 @@
     },
     {
       "id": "gemini-omni-flash-preview",
-      "modelCode": "google/gemini-omni-flash-preview",
+      "modelCode": "gemini-omni-flash-preview",
       "name": "Gemini Omni Flash Preview",
       "reasoning": true,
       "attachment": true,
@@ -189,7 +189,7 @@
     },
     {
       "id": "gemini-3.7-flash",
-      "modelCode": "google/gemini-3.7-flash",
+      "modelCode": "gemini-3.7-flash",
       "name": "Gemini 3.7 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -216,7 +216,7 @@
     },
     {
       "id": "gemini-3.6-flash",
-      "modelCode": "google/gemini-3.6-flash",
+      "modelCode": "gemini-3.6-flash",
       "name": "Gemini 3.6 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -244,7 +244,7 @@
     },
     {
       "id": "gemini-3.5-flash",
-      "modelCode": "google/gemini-3.5-flash",
+      "modelCode": "gemini-3.5-flash",
       "name": "Gemini 3.5 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -272,7 +272,7 @@
     },
     {
       "id": "gemini-3.5-flash-lite",
-      "modelCode": "google/gemini-3.5-flash-lite",
+      "modelCode": "gemini-3.5-flash-lite",
       "name": "Gemini 3.5 Flash Lite",
       "reasoning": true,
       "reasoning_options": [
@@ -299,7 +299,7 @@
     },
     {
       "id": "gemini-3.1-pro-preview-customtools",
-      "modelCode": "google/gemini-3.1-pro-preview-customtools",
+      "modelCode": "gemini-3.1-pro-preview-customtools",
       "name": "Gemini 3.1 Pro Preview Custom Tools",
       "reasoning": true,
       "reasoning_options": [
@@ -325,7 +325,7 @@
     },
     {
       "id": "gemini-3.1-flash-lite",
-      "modelCode": "google/gemini-3.1-flash-lite",
+      "modelCode": "gemini-3.1-flash-lite",
       "name": "Gemini 3.1 Flash Lite",
       "reasoning": true,
       "reasoning_options": [
@@ -353,7 +353,7 @@
     },
     {
       "id": "gemini-3-flash-preview",
-      "modelCode": "google/gemini-3-flash-preview",
+      "modelCode": "gemini-3-flash-preview",
       "name": "Gemini 3 Flash Preview",
       "reasoning": true,
       "reasoning_options": [
@@ -381,7 +381,7 @@
     },
     {
       "id": "gemini-2.5-pro",
-      "modelCode": "google/gemini-2.5-pro",
+      "modelCode": "gemini-2.5-pro",
       "name": "Gemini 2.5 Pro",
       "reasoning": true,
       "reasoning_options": [
@@ -404,7 +404,7 @@
     },
     {
       "id": "gemini-2.5-flash",
-      "modelCode": "google/gemini-2.5-flash",
+      "modelCode": "gemini-2.5-flash",
       "name": "Gemini 2.5 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -431,7 +431,7 @@
     },
     {
       "id": "gemini-2.5-flash-lite",
-      "modelCode": "google/gemini-2.5-flash-lite",
+      "modelCode": "gemini-2.5-flash-lite",
       "name": "Gemini 2.5 Flash-Lite",
       "reasoning": true,
       "reasoning_options": [
@@ -458,7 +458,7 @@
     },
     {
       "id": "gemini-3.1-pro-preview",
-      "modelCode": "google/gemini-3.1-pro-preview",
+      "modelCode": "gemini-3.1-pro-preview",
       "name": "Gemini 3.1 Pro Preview",
       "reasoning": true,
       "reasoning_options": [
@@ -484,7 +484,7 @@
     },
     {
       "id": "gemini-3.8-flash",
-      "modelCode": "google/gemini-3.8-flash",
+      "modelCode": "gemini-3.8-flash",
       "name": "Gemini 3.8 Flash",
       "reasoning": true,
       "reasoning_options": [

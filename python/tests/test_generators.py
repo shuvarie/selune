@@ -163,7 +163,7 @@ class WriteProviderTest(unittest.TestCase):
                 "models": [
                     {
                         "id": "gpt-demo",
-                        "modelCode": "openai/gpt-demo",
+                        "modelCode": "gpt-demo",
                         "name": "Old Name",
                         "reasoning": False,
                         "attachment": False,
@@ -196,7 +196,7 @@ class WriteProviderTest(unittest.TestCase):
             self.assertEqual(written["default_small_model_id"], "gpt-demo")
             written_model = written["models"][0]
             self.assertEqual(written_model["name"], "New Name")
-            self.assertEqual(written_model["modelCode"], "openai/gpt-demo")
+            self.assertEqual(written_model["modelCode"], "gpt-demo")
             self.assertEqual(
                 written_model["peaks"],
                 existing["models"][0]["peaks"],

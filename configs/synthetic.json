@@ -10,7 +10,7 @@
   "models": [
     {
       "id": "hf:Amazon-FMR/Ergo",
-      "modelCode": "amazon/ergo-1.0",
+      "modelCode": "ergo-1.0",
       "name": "Amazon Ergo",
       "reasoning": true,
       "reasoning_options": [
@@ -39,7 +39,7 @@
     },
     {
       "id": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "modelCode": "DeepSeek-V4.1-Flash-1214",
       "name": "DeepSeek V4.1 Flash 1214",
       "reasoning": true,
       "reasoning_options": [
@@ -68,7 +68,7 @@
     },
     {
       "id": "hf:zai-org/GLM-4.7-Flash",
-      "modelCode": "zai-org/glm-4.7-flash",
+      "modelCode": "glm-4.7-flash",
       "name": "GLM-4.7-Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -96,7 +96,7 @@
     },
     {
       "id": "hf:zai-org/GLM-5.3",
-      "modelCode": "zai-org/GLM-5.3",
+      "modelCode": "GLM-5.3",
       "name": "GLM-5.3",
       "reasoning": true,
       "reasoning_options": [
@@ -123,7 +123,7 @@
     },
     {
       "id": "hf:zai-org/GLM-5.3-Flash",
-      "modelCode": "zai-org/GLM-5.3-Flash",
+      "modelCode": "GLM-5.3-Flash",
       "name": "GLM-5.3-Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -150,7 +150,7 @@
     },
     {
       "id": "hf:openai/gpt-oss-120b",
-      "modelCode": "openai/gpt-oss-120b",
+      "modelCode": "gpt-oss-120b",
       "name": "GPT OSS 120B",
       "reasoning": true,
       "reasoning_options": [
@@ -178,7 +178,7 @@
     },
     {
       "id": "hf:thinkingmachines/Inkling-2-Mini",
-      "modelCode": "thinkingmachines/inkling-2-mini",
+      "modelCode": "inkling-2-mini",
       "name": "Inkling 2 Mini",
       "reasoning": true,
       "reasoning_options": [
@@ -205,7 +205,7 @@
     },
     {
       "id": "hf:moonshotai/Kimi-K3.1-Pro",
-      "modelCode": "moonshotai/Kimi-K3.1-Pro",
+      "modelCode": "Kimi-K3.1-Pro",
       "name": "Kimi K3.1 Pro",
       "reasoning": true,
       "reasoning_options": [
@@ -232,7 +232,7 @@
     },
     {
       "id": "hf:Qwen/Qwen3.8-27B",
-      "modelCode": "qwen/Qwen3.8-27B",
+      "modelCode": "Qwen3.8-27B",
       "name": "Qwen3.8 27B",
       "reasoning": true,
       "reasoning_options": [
@@ -259,7 +259,7 @@
     },
     {
       "id": "infinite:small:vision",
-      "modelCode": "synthetic/infinite-small-vision",
+      "modelCode": "infinite-small-vision",
       "name": "infinite:small:vision",
       "reasoning": true,
       "reasoning_options": [
@@ -289,7 +289,7 @@
     },
     {
       "id": "syn:large:text",
-      "modelCode": "synthetic/syn-large-text",
+      "modelCode": "syn-large-text",
       "name": "syn:large:text",
       "reasoning": true,
       "reasoning_options": [
@@ -319,7 +319,7 @@
     },
     {
       "id": "syn:large:vision",
-      "modelCode": "synthetic/syn-large-vision",
+      "modelCode": "syn-large-vision",
       "name": "syn:large:vision",
       "reasoning": true,
       "reasoning_options": [
@@ -349,7 +349,7 @@
     },
     {
       "id": "syn:small:text",
-      "modelCode": "synthetic/syn-small-text",
+      "modelCode": "syn-small-text",
       "name": "syn:small:text",
       "reasoning": true,
       "reasoning_options": [
@@ -379,7 +379,7 @@
     },
     {
       "id": "syn:small:vision",
-      "modelCode": "synthetic/syn-small-vision",
+      "modelCode": "syn-small-vision",
       "name": "syn:small:vision",
       "reasoning": true,
       "reasoning_options": [

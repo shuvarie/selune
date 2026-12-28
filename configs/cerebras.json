@@ -10,7 +10,7 @@
   "models": [
     {
       "id": "gpt-oss-120b",
-      "modelCode": "openai/gpt-oss-120b",
+      "modelCode": "gpt-oss-120b",
       "name": "OpenAI GPT OSS",
       "reasoning": true,
       "reasoning_options": [
@@ -37,7 +37,7 @@
     },
     {
       "id": "qwen-3.8-27b",
-      "modelCode": "qwen/Qwen3.8-27B",
+      "modelCode": "Qwen3.8-27B",
       "name": "Qwen3.8 27B",
       "reasoning": true,
       "reasoning_options": [

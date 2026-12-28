@@ -31,7 +31,7 @@ JSON. This file orients AI agents (and humans) to the layout and conventions.
   the Rust client fetches.
 - **Model code population** (`python/model_codes.py`) — derives and writes the
   `modelCode` field on every model in `configs/*.json`, with `--check` (validate
-  only), `--dump <provider>` (preview), and org/alias/override tables for
+  only), `--dump <provider>` (preview), and prefix/family/override tables for
   ambiguous ids.
 - **Provider generators** (`python/cmd/*.py`, helpers in `python/selune/`) —
   one Python command per upstream API, modeled after Catwalk's `cmd/*` Go
@@ -68,15 +68,12 @@ JSON. This file orients AI agents (and humans) to the layout and conventions.
   `dialect` means the base OpenAI dialect; `dialect` must only appear on
   `openai-compat` providers.
 - **Model codes.** Every model carries a required `modelCode` string
-  (`org/model` or `org/model:variant`) identifying the same model across
-  providers. The org is the training organization's id (Hugging Face or GitHub
-  style, lowercase kebab-case — `zai-org`, `moonshotai`, `deepseek-ai`); the
+  (`model` or `model:variant`) identifying the same model across providers. The
   model id is kebab-case, case sensitive, dots allowed; the optional variant is
   a lowercase serving qualifier (`fast`, `free`, `high`, `256k`, ...). The Rust
   field is `model_code: ModelCode` with `#[serde(rename = "modelCode")]` — the
   one deliberate camelCase exception. Derive new codes with
-  `python3 python/model_codes.py` (flags unresolvable ids) and regenerate
-  `catalog.json` afterwards.
+  `python3 python/model_codes.py` and regenerate `catalog.json` afterwards.
 - **Peaks.** `peaks` on `Provider` applies to every model; `peaks` on a `Model`
   replaces the provider-wide schedule entirely, timezone included. `timezone`
   is the IANA zone (`chrono_tz::Tz`, e.g. `Asia/Shanghai`) in which the whole
@@ -148,8 +145,8 @@ disable it explicitly.
    `python/cmd/all.py`. Otherwise add `configs/<id>.json` by hand in OpenCode
    model format (Catwalk provider wrapper, see `configs/anthropic.json`).
 2. Run `python3 python/cmd/<id>.py` (or `python3 python/model_codes.py`) so every
-   model gets a `modelCode`; unresolved ids are reported as flags and handled in
-   the org/family/override tables in `python/model_codes.py`.
+   model gets a `modelCode`; ambiguous ids are handled in the family/override
+   tables in `python/model_codes.py`.
 3. Add the config to `src/embedded.rs` (`include_str!` + the `all()` array).
 4. Add a test in `src/tests.rs` or `python/tests/` if it exercises new behavior.
 5. Regenerate the hosted artifact: `python3 python/generate.py`.

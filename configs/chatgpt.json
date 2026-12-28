@@ -10,7 +10,7 @@
   "models": [
     {
       "id": "gpt-6-astra",
-      "modelCode": "openai/gpt-6-astra",
+      "modelCode": "gpt-6-astra",
       "name": "GPT-6 Astra",
       "reasoning": true,
       "attachment": true,
@@ -40,7 +40,7 @@
     },
     {
       "id": "gpt-5.6-sol",
-      "modelCode": "openai/gpt-5.6-sol",
+      "modelCode": "gpt-5.6-sol",
       "name": "GPT-5.6 Sol",
       "reasoning": true,
       "attachment": true,
@@ -71,7 +71,7 @@
     },
     {
       "id": "gpt-5.6-terra",
-      "modelCode": "openai/gpt-5.6-terra",
+      "modelCode": "gpt-5.6-terra",
       "name": "GPT-5.6 Terra",
       "reasoning": true,
       "attachment": true,
@@ -102,7 +102,7 @@
     },
     {
       "id": "gpt-5.6-luna",
-      "modelCode": "openai/gpt-5.6-luna",
+      "modelCode": "gpt-5.6-luna",
       "name": "GPT-5.6 Luna",
       "reasoning": true,
       "attachment": true,
@@ -133,7 +133,7 @@
     },
     {
       "id": "gpt-6-sol",
-      "modelCode": "openai/gpt-6-sol",
+      "modelCode": "gpt-6-sol",
       "name": "GPT-6 Sol",
       "reasoning": true,
       "reasoning_options": [
@@ -164,7 +164,7 @@
     },
     {
       "id": "gpt-6-luna",
-      "modelCode": "openai/gpt-6-luna",
+      "modelCode": "gpt-6-luna",
       "name": "GPT-6 Luna",
       "reasoning": true,
       "reasoning_options": [
@@ -195,7 +195,7 @@
     },
     {
       "id": "gpt-6.3-astra",
-      "modelCode": "openai/gpt-6.3-astra",
+      "modelCode": "gpt-6.3-astra",
       "name": "GPT-6.3 Astra",
       "reasoning": true,
       "reasoning_options": [
@@ -225,7 +225,7 @@
     },
     {
       "id": "gpt-6.2-astra",
-      "modelCode": "openai/gpt-6.2-astra",
+      "modelCode": "gpt-6.2-astra",
       "name": "GPT-6.2 Astra",
       "reasoning": true,
       "reasoning_options": [
@@ -255,7 +255,7 @@
     },
     {
       "id": "gpt-6.2-sol",
-      "modelCode": "openai/gpt-6.2-sol",
+      "modelCode": "gpt-6.2-sol",
       "name": "GPT-6.2 Sol",
       "reasoning": true,
       "reasoning_options": [
@@ -285,7 +285,7 @@
     },
     {
       "id": "gpt-6.1-sol",
-      "modelCode": "openai/gpt-6.1-sol",
+      "modelCode": "gpt-6.1-sol",
       "name": "GPT-6.1 Sol",
       "reasoning": true,
       "reasoning_options": [

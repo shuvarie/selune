@@ -10,7 +10,7 @@
   "models": [
     {
       "id": "NousResearch/Hermes-4-405B",
-      "modelCode": "nousresearch/Hermes-4-405B",
+      "modelCode": "Hermes-4-405B",
       "name": "Hermes-4-405B",
       "reasoning": true,
       "reasoning_options": [
@@ -39,7 +39,7 @@
     },
     {
       "id": "nvidia/nemotron-3-super-120b-a12b",
-      "modelCode": "nvidia/nemotron-3-super-120b-a12b",
+      "modelCode": "nemotron-3-super-120b-a12b",
       "name": "Nemotron-3-Super-120B-A12B",
       "reasoning": true,
       "reasoning_options": [
@@ -65,7 +65,7 @@
     },
     {
       "id": "Qwen/Qwen3-235B-A22B-Instruct-2507",
-      "modelCode": "qwen/Qwen3-235B-A22B-Instruct-2507",
+      "modelCode": "Qwen3-235B-A22B-Instruct-2507",
       "name": "Qwen3 235B A22B Instruct 2507",
       "reasoning": false,
       "attachment": false,
@@ -80,7 +80,7 @@
     },
     {
       "id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
-      "modelCode": "qwen/Qwen3-30B-A3B-Instruct-2507",
+      "modelCode": "Qwen3-30B-A3B-Instruct-2507",
       "name": "Qwen3-30B-A3B-Instruct-2507",
       "reasoning": false,
       "attachment": false,
@@ -98,7 +98,7 @@
     },
     {
       "id": "Qwen/Qwen3.5-397B-A17B",
-      "modelCode": "qwen/Qwen3.5-397B-A17B",
+      "modelCode": "Qwen3.5-397B-A17B",
       "name": "Qwen3.5-397B-A17B",
       "reasoning": true,
       "reasoning_options": [
@@ -121,7 +121,7 @@
     },
     {
       "id": "Qwen/Qwen3.5-397B-A17B-fast",
-      "modelCode": "qwen/Qwen3.5-397B-A17B:fast",
+      "modelCode": "Qwen3.5-397B-A17B:fast",
       "name": "Qwen3.5-397B-A17B",
       "reasoning": true,
       "reasoning_options": [
@@ -144,7 +144,7 @@
     },
     {
       "id": "openai/gpt-oss-120b",
-      "modelCode": "openai/gpt-oss-120b",
+      "modelCode": "gpt-oss-120b",
       "name": "gpt-oss-120b",
       "reasoning": true,
       "reasoning_options": [
@@ -173,7 +173,7 @@
     },
     {
       "id": "openai/gpt-oss-120b-fast",
-      "modelCode": "openai/gpt-oss-120b:fast",
+      "modelCode": "gpt-oss-120b:fast",
       "name": "gpt-oss-120b",
       "reasoning": true,
       "reasoning_options": [
@@ -202,7 +202,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "modelCode": "DeepSeek-V4.1-Flash",
       "name": "DeepSeek V4.1 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -229,7 +229,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "modelCode": "DeepSeek-V4-Flash-0731",
       "name": "DeepSeek V4 Flash 0731",
       "reasoning": true,
       "reasoning_options": [
@@ -256,7 +256,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4-Pro",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Pro",
+      "modelCode": "DeepSeek-V4-Pro",
       "name": "DeepSeek V4 Pro",
       "reasoning": true,
       "reasoning_options": [
@@ -283,7 +283,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Pro-0813",
+      "modelCode": "DeepSeek-V4-Pro-0813",
       "name": "DeepSeek V4 Pro 0813",
       "reasoning": true,
       "reasoning_options": [
@@ -310,7 +310,7 @@
     },
     {
       "id": "google/gemma-3-27b-it",
-      "modelCode": "google/gemma-3-27b-it",
+      "modelCode": "gemma-3-27b-it",
       "name": "Gemma-3-27b-it",
       "reasoning": false,
       "attachment": true,
@@ -328,7 +328,7 @@
     },
     {
       "id": "zai-org/GLM-5.2",
-      "modelCode": "zai-org/glm-5.2",
+      "modelCode": "glm-5.2",
       "name": "GLM-5.2",
       "reasoning": true,
       "reasoning_options": [
@@ -353,7 +353,7 @@
     },
     {
       "id": "zai-org/GLM-5.3",
-      "modelCode": "zai-org/GLM-5.3",
+      "modelCode": "GLM-5.3",
       "name": "GLM-5.3",
       "reasoning": true,
       "reasoning_options": [
@@ -379,7 +379,7 @@
     },
     {
       "id": "zai-org/GLM-5.4",
-      "modelCode": "zai-org/glm-5.4",
+      "modelCode": "glm-5.4",
       "name": "GLM-5.4",
       "reasoning": true,
       "reasoning_options": [
@@ -405,7 +405,7 @@
     },
     {
       "id": "zai-org/GLM-5.3-Flash",
-      "modelCode": "zai-org/GLM-5.3-Flash",
+      "modelCode": "GLM-5.3-Flash",
       "name": "GLM-5.3-Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -431,7 +431,7 @@
     },
     {
       "id": "moonshotai/Kimi-K2.7-Code",
-      "modelCode": "moonshotai/kimi-k2.7-code",
+      "modelCode": "kimi-k2.7-code",
       "name": "Kimi K2.7 Code",
       "reasoning": true,
       "attachment": false,
@@ -446,7 +446,7 @@
     },
     {
       "id": "moonshotai/Kimi-K3",
-      "modelCode": "moonshotai/Kimi-K3",
+      "modelCode": "Kimi-K3",
       "name": "Kimi K3",
       "reasoning": true,
       "reasoning_options": [
@@ -474,7 +474,7 @@
     },
     {
       "id": "thinkingmachines/Inkling-2-Small",
-      "modelCode": "thinkingmachines/Inkling-2-Small",
+      "modelCode": "Inkling-2-Small",
       "name": "Inkling 2 Small",
       "reasoning": true,
       "reasoning_options": [
@@ -502,7 +502,7 @@
     },
     {
       "id": "MiniMaxAI/MiniMax-M3",
-      "modelCode": "minimaxai/MiniMax-M3",
+      "modelCode": "MiniMax-M3",
       "name": "MiniMax-M3",
       "reasoning": true,
       "attachment": false,
@@ -517,7 +517,7 @@
     },
     {
       "id": "nvidia/Nemotron-3_5-Lightning",
-      "modelCode": "nvidia/nemotron-lightning-3.5-30b-a3b",
+      "modelCode": "nemotron-lightning-3.5-30b-a3b",
       "name": "Nemotron 3.5 Lightning 30B A3B",
       "reasoning": true,
       "reasoning_options": [
@@ -542,7 +542,7 @@
     },
     {
       "id": "nvidia/Nemotron-3-Ultra-550b-a55b",
-      "modelCode": "nvidia/nemotron-3-ultra-550b-a55b",
+      "modelCode": "nemotron-3-ultra-550b-a55b",
       "name": "Nemotron 3 Ultra 550B A55B",
       "reasoning": true,
       "reasoning_options": [
@@ -567,7 +567,7 @@
     },
     {
       "id": "Qwen/Qwen3.8-27B",
-      "modelCode": "qwen/Qwen3.8-27B",
+      "modelCode": "Qwen3.8-27B",
       "name": "Qwen3.8 27B",
       "reasoning": true,
       "reasoning_options": [

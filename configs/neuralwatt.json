@@ -10,7 +10,7 @@
   "models": [
     {
       "id": "deepseek-v4.1-flash",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "modelCode": "DeepSeek-V4.1-Flash",
       "name": "DeepSeek V4.1 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -41,7 +41,7 @@
     },
     {
       "id": "deepseek-v4.1-flash-speed",
-      "modelCode": "deepseek-ai/deepseek-v4.1-flash-speed",
+      "modelCode": "deepseek-v4.1-flash-speed",
       "name": "DeepSeek V4.1 Flash (Speed)",
       "reasoning": true,
       "reasoning_options": [
@@ -72,7 +72,7 @@
     },
     {
       "id": "deepseek-v4.1-flash-flex",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash:flex",
+      "modelCode": "DeepSeek-V4.1-Flash:flex",
       "name": "DeepSeek V4.1 Flash Flex",
       "reasoning": true,
       "reasoning_options": [
@@ -103,7 +103,7 @@
     },
     {
       "id": "glm-5.3",
-      "modelCode": "zai-org/GLM-5.3",
+      "modelCode": "GLM-5.3",
       "name": "GLM 5.3",
       "reasoning": true,
       "reasoning_options": [
@@ -132,7 +132,7 @@
     },
     {
       "id": "glm-5.3-flex",
-      "modelCode": "zai-org/GLM-5.3:flex",
+      "modelCode": "GLM-5.3:flex",
       "name": "GLM 5.3 Flex",
       "reasoning": true,
       "reasoning_options": [
@@ -161,7 +161,7 @@
     },
     {
       "id": "glm-5.3-flash",
-      "modelCode": "zai-org/GLM-5.3-Flash",
+      "modelCode": "GLM-5.3-Flash",
       "name": "GLM-5.3 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -190,7 +190,7 @@
     },
     {
       "id": "glm-5.3-flash-flex",
-      "modelCode": "zai-org/GLM-5.3-Flash:flex",
+      "modelCode": "GLM-5.3-Flash:flex",
       "name": "GLM-5.3 Flash Flex",
       "reasoning": true,
       "reasoning_options": [
@@ -219,7 +219,7 @@
     },
     {
       "id": "gemma-4-31b",
-      "modelCode": "google/gemma-4-31b",
+      "modelCode": "gemma-4-31b",
       "name": "Gemma 4 31B",
       "reasoning": true,
       "reasoning_options": [
@@ -244,7 +244,7 @@
     },
     {
       "id": "gemma-4-31b-flex",
-      "modelCode": "google/gemma-4-31b:flex",
+      "modelCode": "gemma-4-31b:flex",
       "name": "Gemma 4 31B (flex)",
       "reasoning": true,
       "reasoning_options": [
@@ -273,7 +273,7 @@
     },
     {
       "id": "kimi-k3.1-pro",
-      "modelCode": "moonshotai/Kimi-K3.1-Pro",
+      "modelCode": "Kimi-K3.1-Pro",
       "name": "Kimi K3.1 Pro",
       "reasoning": true,
       "reasoning_options": [
@@ -304,7 +304,7 @@
     },
     {
       "id": "kimi-k3.1-pro-flex",
-      "modelCode": "moonshotai/Kimi-K3.1-Pro:flex",
+      "modelCode": "Kimi-K3.1-Pro:flex",
       "name": "Kimi K3.1 Pro (flex)",
       "reasoning": true,
       "reasoning_options": [
@@ -335,7 +335,7 @@
     },
     {
       "id": "mimo-v2.6-pro",
-      "modelCode": "xiaomimimo/mimo-v2.6-pro",
+      "modelCode": "mimo-v2.6-pro",
       "name": "MiMo-V2.6-Pro",
       "reasoning": true,
       "reasoning_options": [
@@ -363,7 +363,7 @@
     },
     {
       "id": "mimo-v2.6-pro-flex",
-      "modelCode": "xiaomimimo/mimo-v2.6-pro:flex",
+      "modelCode": "mimo-v2.6-pro:flex",
       "name": "MiMo-V2.6-Pro Flex",
       "reasoning": true,
       "reasoning_options": [
@@ -391,7 +391,7 @@
     },
     {
       "id": "nw-flash",
-      "modelCode": "neuralwatt/nw-flash",
+      "modelCode": "nw-flash",
       "name": "Neuralwatt Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -422,7 +422,7 @@
     },
     {
       "id": "nw-flash-flex",
-      "modelCode": "neuralwatt/nw-flash:flex",
+      "modelCode": "nw-flash:flex",
       "name": "Neuralwatt Flash (flex)",
       "reasoning": true,
       "reasoning_options": [
@@ -453,7 +453,7 @@
     },
     {
       "id": "nw-large",
-      "modelCode": "neuralwatt/nw-large",
+      "modelCode": "nw-large",
       "name": "Neuralwatt Large",
       "reasoning": true,
       "reasoning_options": [
@@ -484,7 +484,7 @@
     },
     {
       "id": "nw-large-flex",
-      "modelCode": "neuralwatt/nw-large:flex",
+      "modelCode": "nw-large:flex",
       "name": "Neuralwatt Large (flex)",
       "reasoning": true,
       "reasoning_options": [
@@ -515,7 +515,7 @@
     },
     {
       "id": "nw-small",
-      "modelCode": "neuralwatt/nw-small",
+      "modelCode": "nw-small",
       "name": "Neuralwatt Small",
       "reasoning": true,
       "reasoning_options": [
@@ -545,7 +545,7 @@
     },
     {
       "id": "nw-small-flex",
-      "modelCode": "neuralwatt/nw-small:flex",
+      "modelCode": "nw-small:flex",
       "name": "Neuralwatt Small (flex)",
       "reasoning": true,
       "reasoning_options": [
@@ -575,7 +575,7 @@
     },
     {
       "id": "qwen-3.8-27b",
-      "modelCode": "qwen/Qwen3.8-27B",
+      "modelCode": "Qwen3.8-27B",
       "name": "Qwen3.8 27B",
       "reasoning": true,
       "reasoning_options": [
@@ -605,7 +605,7 @@
     },
     {
       "id": "qwen-3.8-27b-flex",
-      "modelCode": "qwen/Qwen3.8-27B:flex",
+      "modelCode": "Qwen3.8-27B:flex",
       "name": "Qwen3.8 27B Flex",
       "reasoning": true,
       "reasoning_options": [
@@ -635,7 +635,7 @@
     },
     {
       "id": "qwen4-35b",
-      "modelCode": "qwen/qwen4-35b",
+      "modelCode": "qwen4-35b",
       "name": "Qwen4 35B",
       "reasoning": true,
       "reasoning_options": [
@@ -664,7 +664,7 @@
     },
     {
       "id": "qwen4-35b-flex",
-      "modelCode": "qwen/qwen4-35b:flex",
+      "modelCode": "qwen4-35b:flex",
       "name": "Qwen4 35B (flex)",
       "reasoning": true,
       "reasoning_options": [
@@ -693,7 +693,7 @@
     },
     {
       "id": "qwen4-35b-fast",
-      "modelCode": "qwen/qwen4-35b:fast",
+      "modelCode": "qwen4-35b:fast",
       "name": "Qwen4 35B Fast",
       "reasoning": true,
       "reasoning_options": [

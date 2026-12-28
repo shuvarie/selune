@@ -6,13 +6,12 @@ The design of Selune is influenced by [Catwalk](https://github.com/charmbracelet
 
 ## Model codes
 
-Every model carries a `modelCode` — `org/model` or `org/model:variant` — that
-identifies the same model across providers (for example
-`zai-org/GLM-5.3-Flash:high`). The org is the training organization's id in
-Hugging Face/GitHub style (lowercase kebab-case); the model id is kebab-case,
-case sensitive, dots allowed; the optional variant is a lowercase serving
-qualifier (`fast`, `free`, `high`, `256k`, ...). Codes are derived and kept in
-sync by `python/model_codes.py` and validated by `python/generate.py`.
+Every model carries a `modelCode` — `model` or `model:variant` — that
+identifies the same model across providers (for example `GLM-5.3-Flash:high`).
+The model id is kebab-case, case sensitive, dots allowed; the optional variant
+is a lowercase serving qualifier (`fast`, `free`, `high`, `256k`, ...). Codes
+are derived and kept in sync by `python/model_codes.py` and validated by
+`python/generate.py`.
 
 ## Peak and off-peak pricing
 

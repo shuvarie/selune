@@ -179,36 +179,34 @@ fn openrouter_carries_default_headers() {
 
 #[test]
 fn model_code_parses_display_and_round_trips() {
-    let code: ModelCode = "zai-org/GLM-5.3-Flash:high".parse().unwrap();
-    assert_eq!(code.org(), "zai-org");
+    let code: ModelCode = "GLM-5.3-Flash:high".parse().unwrap();
     assert_eq!(code.model(), "GLM-5.3-Flash");
     assert_eq!(code.variant(), Some("high"));
-    assert_eq!(code.to_string(), "zai-org/GLM-5.3-Flash:high");
+    assert_eq!(code.to_string(), "GLM-5.3-Flash:high");
 
-    let bare: ModelCode = "deepseek-ai/DeepSeek-V4-Flash".parse().unwrap();
+    let bare: ModelCode = "DeepSeek-V4-Flash".parse().unwrap();
     assert_eq!(bare.variant(), None);
-    assert_eq!(bare.to_string(), "deepseek-ai/DeepSeek-V4-Flash");
+    assert_eq!(bare.to_string(), "DeepSeek-V4-Flash");
 
     assert_eq!(
-        "anthropic/claude-opus-4-8:fast"
+        "claude-opus-4-8:fast"
             .parse::<ModelCode>()
             .unwrap()
             .to_string(),
-        "anthropic/claude-opus-4-8:fast"
+        "claude-opus-4-8:fast"
     );
 }
 
 #[test]
 fn model_code_rejects_invalid_input() {
     for input in [
-        "zai-org",               // missing model
-        "ZAI-org/GLM-5.3",       // org must be lowercase
-        "zai-org/GLM 5.3",       // space in model id
-        "zai-org/GLM-5.3:High",  // variant must be lowercase
-        "zai-org/GLM-5.3:hi:gh", // two variants
-        "/GLM-5.3",              // empty org
-        "zai-org/",              // empty model
-        "zai-org/GLM-5.3:",      // empty variant
+        "zai-org/GLM-5.3", // slash in model id
+        "GLM 5.3",         // space in model id
+        "GLM-5.3:High",    // variant must be lowercase
+        "GLM-5.3:hi:gh",   // two variants
+        "",                // empty model
+        ":high",           // empty model
+        "GLM-5.3:",        // empty variant
     ] {
         assert!(
             input.parse::<ModelCode>().is_err(),
@@ -220,45 +218,35 @@ fn model_code_rejects_invalid_input() {
 #[test]
 fn model_code_parts_must_be_valid() {
     assert!(matches!(
-        ModelCode::new("Zai-Org", "GLM-5.3", None),
-        Err(ModelCodeError::Org(_))
-    ));
-    assert!(matches!(
-        ModelCode::new("zai-org", "GLM 5.3", None),
+        ModelCode::new("zai-org/GLM-5.3", None),
         Err(ModelCodeError::Model(_))
     ));
     assert!(matches!(
-        ModelCode::new("zai-org", "GLM-5.3", Some("High")),
+        ModelCode::new("GLM 5.3", None),
+        Err(ModelCodeError::Model(_))
+    ));
+    assert!(matches!(
+        ModelCode::new("GLM-5.3", Some("High")),
         Err(ModelCodeError::Variant(_))
     ));
-    assert!(ModelCode::new("zai-org", "GLM-5.3", Some("high")).is_ok());
+    assert!(ModelCode::new("GLM-5.3", Some("high")).is_ok());
 }
 
 #[test]
 fn model_code_serde_round_trip() {
-    let code: ModelCode = serde_json::from_str("\"zai-org/GLM-5.3-Flash:high\"").unwrap();
-    assert_eq!(code.to_string(), "zai-org/GLM-5.3-Flash:high");
+    let code: ModelCode = serde_json::from_str("\"GLM-5.3-Flash:high\"").unwrap();
+    assert_eq!(code.to_string(), "GLM-5.3-Flash:high");
     assert_eq!(
         serde_json::to_string(&code).unwrap(),
-        "\"zai-org/GLM-5.3-Flash:high\""
+        "\"GLM-5.3-Flash:high\""
     );
-    assert!(serde_json::from_str::<ModelCode>("\"zai-org\"").is_err());
+    assert!(serde_json::from_str::<ModelCode>("\"GLM 5.3\"").is_err());
 }
 
 #[test]
 fn embedded_models_have_valid_model_codes() {
     for provider in embedded::all() {
         for model in &provider.models {
-            assert!(
-                model
-                    .model_code
-                    .org()
-                    .chars()
-                    .all(|c| c.is_ascii_lowercase() || c.is_ascii_digit() || c == '-'),
-                "org {:?} for {}",
-                model.model_code.org(),
-                provider.name
-            );
             assert!(!model.model_code.model().is_empty(), "empty model id");
             if let Some(variant) = model.model_code.variant() {
                 assert!(
@@ -571,7 +559,7 @@ fn model_peaks_override_provider_peaks() {
             "models": [
                 {
                     "id": "inherit",
-                    "modelCode": "acme/inherit-model",
+                    "modelCode": "inherit-model",
                     "name": "Inherit",
                     "reasoning": false,
                     "attachment": false,
@@ -580,7 +568,7 @@ fn model_peaks_override_provider_peaks() {
                 },
                 {
                     "id": "custom",
-                    "modelCode": "acme/custom-model",
+                    "modelCode": "custom-model",
                     "name": "Custom",
                     "reasoning": false,
                     "attachment": false,
@@ -630,7 +618,7 @@ fn model_peaks_override_the_provider_timezone() {
             "models": [
                 {
                     "id": "ny",
-                    "modelCode": "acme/ny-model",
+                    "modelCode": "ny-model",
                     "name": "NY",
                     "reasoning": false,
                     "attachment": false,
@@ -670,7 +658,7 @@ fn peaks_are_optional_and_skipped_when_absent() {
     let model: Model = serde_json::from_str(
         r#"{
             "id": "m",
-            "modelCode": "acme/m",
+            "modelCode": "m",
             "name": "M",
             "reasoning": false,
             "attachment": false,

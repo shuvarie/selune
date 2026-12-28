@@ -10,7 +10,7 @@
   "models": [
     {
       "id": "amazon-ergo-1.0",
-      "modelCode": "opencode/amazon-ergo-1-0",
+      "modelCode": "amazon-ergo-1-0",
       "name": "Amazon Ergo 1.0",
       "reasoning": true,
       "reasoning_options": [
@@ -39,7 +39,7 @@
     },
     {
       "id": "big-pickle",
-      "modelCode": "opencode/big-pickle",
+      "modelCode": "big-pickle",
       "name": "Big Pickle",
       "reasoning": true,
       "attachment": false,
@@ -54,7 +54,7 @@
     },
     {
       "id": "claude-fable-5",
-      "modelCode": "anthropic/claude-fable-5",
+      "modelCode": "claude-fable-5",
       "name": "Claude Fable 5",
       "reasoning": true,
       "reasoning_options": [
@@ -83,7 +83,7 @@
     },
     {
       "id": "claude-fable-5-1",
-      "modelCode": "anthropic/claude-fable-5.1",
+      "modelCode": "claude-fable-5.1",
       "name": "Claude Fable 5.1",
       "reasoning": true,
       "reasoning_options": [
@@ -112,7 +112,7 @@
     },
     {
       "id": "claude-fable-5-2",
-      "modelCode": "anthropic/claude-fable-5.2",
+      "modelCode": "claude-fable-5.2",
       "name": "Claude Fable 5.2",
       "reasoning": true,
       "reasoning_options": [
@@ -141,7 +141,7 @@
     },
     {
       "id": "claude-haiku-4-5",
-      "modelCode": "anthropic/claude-haiku-4.5",
+      "modelCode": "claude-haiku-4.5",
       "name": "Claude Haiku 4.5",
       "reasoning": true,
       "reasoning_options": [
@@ -164,7 +164,7 @@
     },
     {
       "id": "claude-haiku-5-5",
-      "modelCode": "anthropic/claude-haiku-5.5",
+      "modelCode": "claude-haiku-5.5",
       "name": "Claude Haiku 5.5",
       "reasoning": true,
       "reasoning_options": [
@@ -196,7 +196,7 @@
     },
     {
       "id": "claude-opus-4-5",
-      "modelCode": "anthropic/claude-opus-4.5",
+      "modelCode": "claude-opus-4.5",
       "name": "Claude Opus 4.5",
       "reasoning": true,
       "reasoning_options": [
@@ -227,7 +227,7 @@
     },
     {
       "id": "claude-opus-4-6",
-      "modelCode": "anthropic/claude-opus-4.6",
+      "modelCode": "claude-opus-4.6",
       "name": "Claude Opus 4.6",
       "reasoning": true,
       "reasoning_options": [
@@ -259,7 +259,7 @@
     },
     {
       "id": "claude-opus-4-7",
-      "modelCode": "anthropic/claude-opus-4.7",
+      "modelCode": "claude-opus-4.7",
       "name": "Claude Opus 4.7",
       "reasoning": true,
       "reasoning_options": [
@@ -288,7 +288,7 @@
     },
     {
       "id": "claude-opus-4-8",
-      "modelCode": "anthropic/claude-opus-4.8",
+      "modelCode": "claude-opus-4.8",
       "name": "Claude Opus 4.8",
       "reasoning": true,
       "reasoning_options": [
@@ -317,7 +317,7 @@
     },
     {
       "id": "claude-opus-5",
-      "modelCode": "anthropic/claude-opus-5",
+      "modelCode": "claude-opus-5",
       "name": "Claude Opus 5",
       "reasoning": true,
       "reasoning_options": [
@@ -346,7 +346,7 @@
     },
     {
       "id": "claude-opus-5-5",
-      "modelCode": "anthropic/claude-opus-5.5",
+      "modelCode": "claude-opus-5.5",
       "name": "Claude Opus 5.5",
       "reasoning": true,
       "reasoning_options": [
@@ -375,7 +375,7 @@
     },
     {
       "id": "claude-opus-5-6",
-      "modelCode": "anthropic/claude-opus-5.6",
+      "modelCode": "claude-opus-5.6",
       "name": "Claude Opus 5.6",
       "reasoning": true,
       "reasoning_options": [
@@ -404,7 +404,7 @@
     },
     {
       "id": "claude-sonnet-4-6",
-      "modelCode": "anthropic/claude-sonnet-4.6",
+      "modelCode": "claude-sonnet-4.6",
       "name": "Claude Sonnet 4.6",
       "reasoning": true,
       "reasoning_options": [
@@ -436,7 +436,7 @@
     },
     {
       "id": "claude-sonnet-5",
-      "modelCode": "anthropic/claude-sonnet-5",
+      "modelCode": "claude-sonnet-5",
       "name": "Claude Sonnet 5",
       "reasoning": true,
       "reasoning_options": [
@@ -465,7 +465,7 @@
     },
     {
       "id": "claude-sonnet-5-5",
-      "modelCode": "anthropic/claude-sonnet-5.5",
+      "modelCode": "claude-sonnet-5.5",
       "name": "Claude Sonnet 5.5",
       "reasoning": true,
       "reasoning_options": [
@@ -494,7 +494,7 @@
     },
     {
       "id": "claude-sonnet-5-6",
-      "modelCode": "anthropic/claude-sonnet-5.6",
+      "modelCode": "claude-sonnet-5.6",
       "name": "Claude Sonnet 5.6",
       "reasoning": true,
       "reasoning_options": [
@@ -523,7 +523,7 @@
     },
     {
       "id": "deepseek-v4-pro",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Pro",
+      "modelCode": "DeepSeek-V4-Pro",
       "name": "DeepSeek V4 Pro",
       "reasoning": true,
       "reasoning_options": [
@@ -551,7 +551,7 @@
     },
     {
       "id": "deepseek-v4.1-flash",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "modelCode": "DeepSeek-V4.1-Flash",
       "name": "DeepSeek V4.1 Flash 1214",
       "reasoning": true,
       "reasoning_options": [
@@ -580,7 +580,7 @@
     },
     {
       "id": "deepseek-v4.1-flash-fast",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash:fast",
+      "modelCode": "DeepSeek-V4.1-Flash:fast",
       "name": "DeepSeek V4.1 Flash 1214 Fast",
       "reasoning": true,
       "reasoning_options": [
@@ -609,7 +609,7 @@
     },
     {
       "id": "deepseek-v4.1-flash-ultra-fast",
-      "modelCode": "deepseek-ai/deepseek-v4.1-flash-ultra-fast",
+      "modelCode": "deepseek-v4.1-flash-ultra-fast",
       "name": "DeepSeek V4.1 Flash 1214 Ultra Fast",
       "reasoning": true,
       "reasoning_options": [
@@ -638,7 +638,7 @@
     },
     {
       "id": "glm-5.3",
-      "modelCode": "zai-org/GLM-5.3",
+      "modelCode": "GLM-5.3",
       "name": "GLM-5.3",
       "reasoning": true,
       "reasoning_options": [
@@ -664,7 +664,7 @@
     },
     {
       "id": "glm-5.3-fast",
-      "modelCode": "zai-org/GLM-5.3:fast",
+      "modelCode": "GLM-5.3:fast",
       "name": "GLM-5.3 Fast",
       "reasoning": true,
       "reasoning_options": [
@@ -690,7 +690,7 @@
     },
     {
       "id": "glm-5.3-flash",
-      "modelCode": "zai-org/GLM-5.3-Flash",
+      "modelCode": "GLM-5.3-Flash",
       "name": "GLM-5.3-Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -716,7 +716,7 @@
     },
     {
       "id": "gpt-5",
-      "modelCode": "openai/gpt-5",
+      "modelCode": "gpt-5",
       "name": "GPT-5",
       "reasoning": true,
       "reasoning_options": [
@@ -743,7 +743,7 @@
     },
     {
       "id": "gpt-5-codex",
-      "modelCode": "openai/gpt-5-codex",
+      "modelCode": "gpt-5-codex",
       "name": "GPT-5 Codex",
       "reasoning": true,
       "reasoning_options": [
@@ -769,7 +769,7 @@
     },
     {
       "id": "gpt-5.1",
-      "modelCode": "openai/gpt-5.1",
+      "modelCode": "gpt-5.1",
       "name": "GPT-5.1",
       "reasoning": true,
       "reasoning_options": [
@@ -796,7 +796,7 @@
     },
     {
       "id": "gpt-5.1-codex",
-      "modelCode": "openai/gpt-5.1-codex",
+      "modelCode": "gpt-5.1-codex",
       "name": "GPT-5.1 Codex",
       "reasoning": true,
       "reasoning_options": [
@@ -822,7 +822,7 @@
     },
     {
       "id": "gpt-5.1-codex-max",
-      "modelCode": "openai/gpt-5.1-codex-max",
+      "modelCode": "gpt-5.1-codex-max",
       "name": "GPT-5.1 Codex Max",
       "reasoning": true,
       "reasoning_options": [
@@ -849,7 +849,7 @@
     },
     {
       "id": "gpt-5.1-codex-mini",
-      "modelCode": "openai/gpt-5.1-codex-mini",
+      "modelCode": "gpt-5.1-codex-mini",
       "name": "GPT-5.1 Codex Mini",
       "reasoning": true,
       "reasoning_options": [
@@ -875,7 +875,7 @@
     },
     {
       "id": "gpt-5.2",
-      "modelCode": "openai/gpt-5.2",
+      "modelCode": "gpt-5.2",
       "name": "GPT-5.2",
       "reasoning": true,
       "reasoning_options": [
@@ -903,7 +903,7 @@
     },
     {
       "id": "gpt-5.2-codex",
-      "modelCode": "openai/gpt-5.2-codex",
+      "modelCode": "gpt-5.2-codex",
       "name": "GPT-5.2 Codex",
       "reasoning": true,
       "reasoning_options": [
@@ -930,7 +930,7 @@
     },
     {
       "id": "gpt-5.3-codex",
-      "modelCode": "openai/gpt-5.3-codex",
+      "modelCode": "gpt-5.3-codex",
       "name": "GPT-5.3 Codex",
       "reasoning": true,
       "reasoning_options": [
@@ -958,7 +958,7 @@
     },
     {
       "id": "gpt-5.3-codex-spark",
-      "modelCode": "openai/gpt-5.3-codex-spark",
+      "modelCode": "gpt-5.3-codex-spark",
       "name": "GPT-5.3 Codex Spark",
       "reasoning": true,
       "reasoning_options": [
@@ -985,7 +985,7 @@
     },
     {
       "id": "gpt-5.4",
-      "modelCode": "openai/gpt-5.4",
+      "modelCode": "gpt-5.4",
       "name": "GPT-5.4",
       "reasoning": true,
       "reasoning_options": [
@@ -1013,7 +1013,7 @@
     },
     {
       "id": "gpt-5.4-mini",
-      "modelCode": "openai/gpt-5.4-mini",
+      "modelCode": "gpt-5.4-mini",
       "name": "GPT-5.4 Mini",
       "reasoning": true,
       "reasoning_options": [
@@ -1041,7 +1041,7 @@
     },
     {
       "id": "gpt-5.4-nano",
-      "modelCode": "openai/gpt-5.4-nano",
+      "modelCode": "gpt-5.4-nano",
       "name": "GPT-5.4 Nano",
       "reasoning": true,
       "reasoning_options": [
@@ -1069,7 +1069,7 @@
     },
     {
       "id": "gpt-5.4-pro",
-      "modelCode": "openai/gpt-5.4-pro",
+      "modelCode": "gpt-5.4-pro",
       "name": "GPT-5.4 Pro",
       "reasoning": true,
       "reasoning_options": [
@@ -1095,7 +1095,7 @@
     },
     {
       "id": "gpt-5.5",
-      "modelCode": "openai/gpt-5.5",
+      "modelCode": "gpt-5.5",
       "name": "GPT-5.5",
       "reasoning": true,
       "reasoning_options": [
@@ -1123,7 +1123,7 @@
     },
     {
       "id": "gpt-5.5-pro",
-      "modelCode": "openai/gpt-5.5-pro",
+      "modelCode": "gpt-5.5-pro",
       "name": "GPT-5.5 Pro",
       "reasoning": true,
       "reasoning_options": [
@@ -1149,7 +1149,7 @@
     },
     {
       "id": "gpt-5.6-luna",
-      "modelCode": "openai/gpt-5.6-luna",
+      "modelCode": "gpt-5.6-luna",
       "name": "GPT-5.6 Luna",
       "reasoning": true,
       "reasoning_options": [
@@ -1179,7 +1179,7 @@
     },
     {
       "id": "gpt-5.6-sol",
-      "modelCode": "openai/gpt-5.6-sol",
+      "modelCode": "gpt-5.6-sol",
       "name": "GPT-5.6 Sol",
       "reasoning": true,
       "reasoning_options": [
@@ -1209,7 +1209,7 @@
     },
     {
       "id": "gpt-5.6-terra",
-      "modelCode": "openai/gpt-5.6-terra",
+      "modelCode": "gpt-5.6-terra",
       "name": "GPT-5.6 Terra",
       "reasoning": true,
       "reasoning_options": [
@@ -1239,7 +1239,7 @@
     },
     {
       "id": "gpt-6-astra",
-      "modelCode": "openai/gpt-6-astra",
+      "modelCode": "gpt-6-astra",
       "name": "GPT-6 Astra",
       "reasoning": true,
       "reasoning_options": [
@@ -1268,7 +1268,7 @@
     },
     {
       "id": "gpt-6-luna",
-      "modelCode": "openai/gpt-6-luna",
+      "modelCode": "gpt-6-luna",
       "name": "GPT-6 Luna",
       "reasoning": true,
       "reasoning_options": [
@@ -1298,7 +1298,7 @@
     },
     {
       "id": "gpt-6-sol",
-      "modelCode": "openai/gpt-6-sol",
+      "modelCode": "gpt-6-sol",
       "name": "GPT-6 Sol",
       "reasoning": true,
       "reasoning_options": [
@@ -1328,7 +1328,7 @@
     },
     {
       "id": "gpt-6.1-sol",
-      "modelCode": "openai/gpt-6.1-sol",
+      "modelCode": "gpt-6.1-sol",
       "name": "GPT-6.1 Sol",
       "reasoning": true,
       "reasoning_options": [
@@ -1357,7 +1357,7 @@
     },
     {
       "id": "gpt-6.2-astra",
-      "modelCode": "openai/gpt-6.2-astra",
+      "modelCode": "gpt-6.2-astra",
       "name": "GPT-6.2 Astra",
       "reasoning": true,
       "reasoning_options": [
@@ -1386,7 +1386,7 @@
     },
     {
       "id": "gpt-6.2-sol",
-      "modelCode": "openai/gpt-6.2-sol",
+      "modelCode": "gpt-6.2-sol",
       "name": "GPT-6.2 Sol",
       "reasoning": true,
       "reasoning_options": [
@@ -1415,7 +1415,7 @@
     },
     {
       "id": "gpt-6.3-astra",
-      "modelCode": "openai/gpt-6.3-astra",
+      "modelCode": "gpt-6.3-astra",
       "name": "GPT-6.3 Astra",
       "reasoning": true,
       "reasoning_options": [
@@ -1444,7 +1444,7 @@
     },
     {
       "id": "gemini-3.5-flash",
-      "modelCode": "google/gemini-3.5-flash",
+      "modelCode": "gemini-3.5-flash",
       "name": "Gemini 3.5 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -1471,7 +1471,7 @@
     },
     {
       "id": "gemini-3.5-flash-lite",
-      "modelCode": "google/gemini-3.5-flash-lite",
+      "modelCode": "gemini-3.5-flash-lite",
       "name": "Gemini 3.5 Flash Lite",
       "reasoning": true,
       "reasoning_options": [
@@ -1498,7 +1498,7 @@
     },
     {
       "id": "gemini-3.6-flash",
-      "modelCode": "google/gemini-3.6-flash",
+      "modelCode": "gemini-3.6-flash",
       "name": "Gemini 3.6 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -1525,7 +1525,7 @@
     },
     {
       "id": "gemini-3.7-flash",
-      "modelCode": "google/gemini-3.7-flash",
+      "modelCode": "gemini-3.7-flash",
       "name": "Gemini 3.7 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -1551,7 +1551,7 @@
     },
     {
       "id": "gemini-3.8-flash",
-      "modelCode": "google/gemini-3.8-flash",
+      "modelCode": "gemini-3.8-flash",
       "name": "Gemini 3.8 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -1577,7 +1577,7 @@
     },
     {
       "id": "gemini-4-argon",
-      "modelCode": "google/gemini-4-argon",
+      "modelCode": "gemini-4-argon",
       "name": "Gemini 4 Argon",
       "reasoning": true,
       "reasoning_options": [
@@ -1603,7 +1603,7 @@
     },
     {
       "id": "gemini-4-carbon",
-      "modelCode": "google/gemini-4-carbon",
+      "modelCode": "gemini-4-carbon",
       "name": "Gemini 4 Carbon",
       "reasoning": true,
       "reasoning_options": [
@@ -1629,7 +1629,7 @@
     },
     {
       "id": "gemini-4-hydrogen",
-      "modelCode": "google/gemini-4-hydrogen",
+      "modelCode": "gemini-4-hydrogen",
       "name": "Gemini 4 Hydrogen",
       "reasoning": true,
       "reasoning_options": [
@@ -1656,7 +1656,7 @@
     },
     {
       "id": "gemini-4-neon",
-      "modelCode": "google/gemini-4-neon",
+      "modelCode": "gemini-4-neon",
       "name": "Gemini 4 Neon",
       "reasoning": true,
       "reasoning_options": [
@@ -1683,7 +1683,7 @@
     },
     {
       "id": "gemini-helium",
-      "modelCode": "google/gemini-helium",
+      "modelCode": "gemini-helium",
       "name": "Gemini Helium",
       "reasoning": true,
       "reasoning_options": [
@@ -1711,7 +1711,7 @@
     },
     {
       "id": "grok-4.5",
-      "modelCode": "xai-org/grok-4.5",
+      "modelCode": "grok-4.5",
       "name": "Grok 4.5",
       "reasoning": true,
       "reasoning_options": [
@@ -1737,7 +1737,7 @@
     },
     {
       "id": "grok-4.6",
-      "modelCode": "xai-org/grok-4.6",
+      "modelCode": "grok-4.6",
       "name": "Grok 4.6",
       "reasoning": true,
       "reasoning_options": [
@@ -1764,7 +1764,7 @@
     },
     {
       "id": "grok-4.7",
-      "modelCode": "xai-org/grok-4.7",
+      "modelCode": "grok-4.7",
       "name": "Grok 4.7",
       "reasoning": true,
       "reasoning_options": [
@@ -1791,7 +1791,7 @@
     },
     {
       "id": "grok-build-0.1",
-      "modelCode": "xai-org/grok-build-0.1",
+      "modelCode": "grok-build-0.1",
       "name": "Grok Build 0.1",
       "reasoning": true,
       "attachment": true,
@@ -1807,7 +1807,7 @@
     },
     {
       "id": "hy4",
-      "modelCode": "tencent/hy4",
+      "modelCode": "hy4",
       "name": "Hy4",
       "reasoning": true,
       "reasoning_options": [
@@ -1832,7 +1832,7 @@
     },
     {
       "id": "kimi-k3",
-      "modelCode": "moonshotai/Kimi-K3",
+      "modelCode": "Kimi-K3",
       "name": "Kimi K3",
       "reasoning": true,
       "reasoning_options": [
@@ -1862,7 +1862,7 @@
     },
     {
       "id": "kimi-k3.1-pro",
-      "modelCode": "moonshotai/Kimi-K3.1-Pro",
+      "modelCode": "Kimi-K3.1-Pro",
       "name": "Kimi K3.1 Pro",
       "reasoning": true,
       "reasoning_options": [
@@ -1889,7 +1889,7 @@
     },
     {
       "id": "kimi-k3.1-pro-fast",
-      "modelCode": "moonshotai/Kimi-K3.1-Pro:fast",
+      "modelCode": "Kimi-K3.1-Pro:fast",
       "name": "Kimi K3.1 Pro Fast",
       "reasoning": true,
       "reasoning_options": [
@@ -1916,7 +1916,7 @@
     },
     {
       "id": "minimax-m3.1-flash",
-      "modelCode": "minimaxai/MiniMax-M3.1-Flash",
+      "modelCode": "MiniMax-M3.1-Flash",
       "name": "MiniMax M3.1 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -1945,7 +1945,7 @@
     },
     {
       "id": "minimax-m2.5",
-      "modelCode": "minimaxai/MiniMax-M2.5",
+      "modelCode": "MiniMax-M2.5",
       "name": "MiniMax-M2.5",
       "reasoning": true,
       "attachment": false,
@@ -1961,7 +1961,7 @@
     },
     {
       "id": "minimax-m2.7",
-      "modelCode": "minimaxai/MiniMax-M2.7",
+      "modelCode": "MiniMax-M2.7",
       "name": "MiniMax-M2.7",
       "reasoning": true,
       "attachment": false,
@@ -1977,7 +1977,7 @@
     },
     {
       "id": "minimax-m3",
-      "modelCode": "minimaxai/MiniMax-M3",
+      "modelCode": "MiniMax-M3",
       "name": "MiniMax-M3",
       "reasoning": true,
       "reasoning_options": [
@@ -1998,7 +1998,7 @@
     },
     {
       "id": "mistral-large-4",
-      "modelCode": "mistralai/mistral-large-4",
+      "modelCode": "mistral-large-4",
       "name": "Mistral Large 4",
       "reasoning": true,
       "reasoning_options": [
@@ -2023,7 +2023,7 @@
     },
     {
       "id": "muse-ember-1.0",
-      "modelCode": "meta-llama/muse-ember-1.0",
+      "modelCode": "muse-ember-1.0",
       "name": "Muse Ember 1.0",
       "reasoning": true,
       "reasoning_options": [
@@ -2052,7 +2052,7 @@
     },
     {
       "id": "muse-ember-1.1",
-      "modelCode": "meta-llama/muse-ember-1.1",
+      "modelCode": "muse-ember-1.1",
       "name": "Muse Ember 1.1",
       "reasoning": true,
       "reasoning_options": [
@@ -2081,7 +2081,7 @@
     },
     {
       "id": "muse-spark-1.2",
-      "modelCode": "meta-llama/muse-spark-1.2",
+      "modelCode": "muse-spark-1.2",
       "name": "Muse Spark 1.2",
       "reasoning": true,
       "reasoning_options": [
@@ -2109,7 +2109,7 @@
     },
     {
       "id": "muse-spark-1.3",
-      "modelCode": "meta-llama/muse-spark-1.3",
+      "modelCode": "muse-spark-1.3",
       "name": "Muse Spark 1.3",
       "reasoning": true,
       "reasoning_options": [
@@ -2137,7 +2137,7 @@
     },
     {
       "id": "muse-wonder-1.0",
-      "modelCode": "meta-llama/muse-wonder-1.0",
+      "modelCode": "muse-wonder-1.0",
       "name": "Muse Wonder",
       "reasoning": true,
       "reasoning_options": [
@@ -2166,7 +2166,7 @@
     },
     {
       "id": "nemotron-3.5-super-vl",
-      "modelCode": "nvidia/nemotron-3.5-super-vl",
+      "modelCode": "nemotron-3.5-super-vl",
       "name": "Nemotron 3.5 Super VL",
       "reasoning": true,
       "reasoning_options": [
@@ -2187,7 +2187,7 @@
     },
     {
       "id": "qwen3.5-plus",
-      "modelCode": "qwen/qwen3.5-plus",
+      "modelCode": "qwen3.5-plus",
       "name": "Qwen3.5 Plus",
       "reasoning": true,
       "reasoning_options": [
@@ -2212,7 +2212,7 @@
     },
     {
       "id": "qwen3.6-plus",
-      "modelCode": "qwen/qwen3.6-plus",
+      "modelCode": "qwen3.6-plus",
       "name": "Qwen3.6 Plus",
       "reasoning": true,
       "reasoning_options": [
@@ -2237,7 +2237,7 @@
     },
     {
       "id": "qwen3.8-flash",
-      "modelCode": "qwen/qwen3.8-flash",
+      "modelCode": "qwen3.8-flash",
       "name": "Qwen3.8 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -2270,7 +2270,7 @@
     },
     {
       "id": "qwen3.8-max",
-      "modelCode": "qwen/qwen3.8-max",
+      "modelCode": "qwen3.8-max",
       "name": "Qwen3.8 Max",
       "reasoning": true,
       "reasoning_options": [
@@ -2304,7 +2304,7 @@
     },
     {
       "id": "qwen3.8-omni-flash",
-      "modelCode": "qwen/qwen3.8-omni-flash",
+      "modelCode": "qwen3.8-omni-flash",
       "name": "Qwen3.8 Omni Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -2335,7 +2335,7 @@
     },
     {
       "id": "bge-m3",
-      "modelCode": "opencode/bge-m3",
+      "modelCode": "bge-m3",
       "name": "bge-m3",
       "reasoning": false,
       "attachment": false,
@@ -2350,7 +2350,7 @@
     },
     {
       "id": "codestral-embed",
-      "modelCode": "mistralai/codestral-embed",
+      "modelCode": "codestral-embed",
       "name": "codestral-embed",
       "reasoning": false,
       "attachment": false,
@@ -2365,7 +2365,7 @@
     },
     {
       "id": "cohere-embed-v5-fast",
-      "modelCode": "cohere/cohere-embed-v5-fast",
+      "modelCode": "cohere-embed-v5-fast",
       "name": "cohere-embed-v5-fast",
       "reasoning": false,
       "attachment": false,
@@ -2380,7 +2380,7 @@
     },
     {
       "id": "cohere-embed-v5-pro",
-      "modelCode": "cohere/cohere-embed-v5-pro",
+      "modelCode": "cohere-embed-v5-pro",
       "name": "cohere-embed-v5-pro",
       "reasoning": false,
       "attachment": false,
@@ -2395,7 +2395,7 @@
     },
     {
       "id": "gemini-3.8-flash-lite-tts",
-      "modelCode": "google/gemini-3.8-flash-lite-tts",
+      "modelCode": "gemini-3.8-flash-lite-tts",
       "name": "gemini-3.8-flash-lite-tts",
       "reasoning": false,
       "attachment": false,
@@ -2410,7 +2410,7 @@
     },
     {
       "id": "gemini-3.8-flash-tts",
-      "modelCode": "google/gemini-3.8-flash-tts",
+      "modelCode": "gemini-3.8-flash-tts",
       "name": "gemini-3.8-flash-tts",
       "reasoning": false,
       "attachment": false,
@@ -2425,7 +2425,7 @@
     },
     {
       "id": "gemini-decision-1",
-      "modelCode": "google/gemini-decision-1",
+      "modelCode": "gemini-decision-1",
       "name": "gemini-decision-1",
       "reasoning": false,
       "attachment": false,
@@ -2440,7 +2440,7 @@
     },
     {
       "id": "gemini-decision-2",
-      "modelCode": "google/gemini-decision-2",
+      "modelCode": "gemini-decision-2",
       "name": "gemini-decision-2",
       "reasoning": false,
       "attachment": false,
@@ -2455,7 +2455,7 @@
     },
     {
       "id": "gemini-embedding-001",
-      "modelCode": "google/gemini-embedding-001",
+      "modelCode": "gemini-embedding-001",
       "name": "gemini-embedding-001",
       "reasoning": false,
       "attachment": false,
@@ -2470,7 +2470,7 @@
     },
     {
       "id": "gemini-embedding-2",
-      "modelCode": "google/gemini-embedding-2",
+      "modelCode": "gemini-embedding-2",
       "name": "gemini-embedding-2",
       "reasoning": false,
       "attachment": false,
@@ -2485,7 +2485,7 @@
     },
     {
       "id": "gemini-nano-banana-2.1",
-      "modelCode": "google/gemini-nano-banana-2.1",
+      "modelCode": "gemini-nano-banana-2.1",
       "name": "gemini-nano-banana-2.1",
       "reasoning": false,
       "attachment": false,
@@ -2500,7 +2500,7 @@
     },
     {
       "id": "gemini-nano-banana-3",
-      "modelCode": "google/gemini-nano-banana-3",
+      "modelCode": "gemini-nano-banana-3",
       "name": "gemini-nano-banana-3",
       "reasoning": false,
       "attachment": false,
@@ -2515,7 +2515,7 @@
     },
     {
       "id": "gemini-omni-1.2-flash",
-      "modelCode": "google/gemini-omni-1.2-flash",
+      "modelCode": "gemini-omni-1.2-flash",
       "name": "gemini-omni-1.2-flash",
       "reasoning": false,
       "attachment": false,
@@ -2530,7 +2530,7 @@
     },
     {
       "id": "gemini-transcribe-1",
-      "modelCode": "google/gemini-transcribe-1",
+      "modelCode": "gemini-transcribe-1",
       "name": "gemini-transcribe-1",
       "reasoning": false,
       "attachment": false,
@@ -2545,7 +2545,7 @@
     },
     {
       "id": "gpt-6-luna-decision",
-      "modelCode": "openai/gpt-6-luna-decision",
+      "modelCode": "gpt-6-luna-decision",
       "name": "gpt-6-luna-decision",
       "reasoning": false,
       "attachment": false,
@@ -2560,7 +2560,7 @@
     },
     {
       "id": "gpt-image-2.5-sunburst",
-      "modelCode": "openai/gpt-image-2.5-sunburst",
+      "modelCode": "gpt-image-2.5-sunburst",
       "name": "gpt-image-2.5-sunburst",
       "reasoning": false,
       "attachment": false,
@@ -2575,7 +2575,7 @@
     },
     {
       "id": "gpt-live-1",
-      "modelCode": "openai/gpt-live-1",
+      "modelCode": "gpt-live-1",
       "name": "gpt-live-1",
       "reasoning": false,
       "attachment": false,
@@ -2590,7 +2590,7 @@
     },
     {
       "id": "gpt-live-1.1",
-      "modelCode": "openai/gpt-live-1.1",
+      "modelCode": "gpt-live-1.1",
       "name": "gpt-live-1.1",
       "reasoning": false,
       "attachment": false,
@@ -2605,7 +2605,7 @@
     },
     {
       "id": "gpt-transcribe",
-      "modelCode": "openai/gpt-transcribe",
+      "modelCode": "gpt-transcribe",
       "name": "gpt-transcribe",
       "reasoning": false,
       "attachment": false,
@@ -2620,7 +2620,7 @@
     },
     {
       "id": "grok-imagine-image-2.0",
-      "modelCode": "xai-org/grok-imagine-image-2.0",
+      "modelCode": "grok-imagine-image-2.0",
       "name": "grok-imagine-image-2.0",
       "reasoning": false,
       "attachment": false,
@@ -2635,7 +2635,7 @@
     },
     {
       "id": "grok-imagine-video-1.5",
-      "modelCode": "xai-org/grok-imagine-video-1.5",
+      "modelCode": "grok-imagine-video-1.5",
       "name": "grok-imagine-video-1.5",
       "reasoning": false,
       "attachment": false,
@@ -2650,7 +2650,7 @@
     },
     {
       "id": "grok-imagine-video-1.5-lite",
-      "modelCode": "xai-org/grok-imagine-video-1.5-lite",
+      "modelCode": "grok-imagine-video-1.5-lite",
       "name": "grok-imagine-video-1.5-lite",
       "reasoning": false,
       "attachment": false,
@@ -2665,7 +2665,7 @@
     },
     {
       "id": "grok-voice-transcribe-2.0",
-      "modelCode": "xai-org/grok-voice-transcribe-2.0",
+      "modelCode": "grok-voice-transcribe-2.0",
       "name": "grok-voice-transcribe-2.0",
       "reasoning": false,
       "attachment": false,
@@ -2680,7 +2680,7 @@
     },
     {
       "id": "grok-voice-tts-1.0",
-      "modelCode": "xai-org/grok-voice-tts-1.0",
+      "modelCode": "grok-voice-tts-1.0",
       "name": "grok-voice-tts-1.0",
       "reasoning": false,
       "attachment": false,
@@ -2695,7 +2695,7 @@
     },
     {
       "id": "jev-1.13",
-      "modelCode": "opencode/jev-1.13",
+      "modelCode": "jev-1.13",
       "name": "jev-1.13",
       "reasoning": false,
       "attachment": false,
@@ -2710,7 +2710,7 @@
     },
     {
       "id": "jev-1.14",
-      "modelCode": "opencode/jev-1.14",
+      "modelCode": "jev-1.14",
       "name": "jev-1.14",
       "reasoning": false,
       "attachment": false,
@@ -2725,7 +2725,7 @@
     },
     {
       "id": "jev-1.16",
-      "modelCode": "opencode/jev-1.16",
+      "modelCode": "jev-1.16",
       "name": "jev-1.16",
       "reasoning": false,
       "attachment": false,
@@ -2740,7 +2740,7 @@
     },
     {
       "id": "kokoro-82m",
-      "modelCode": "opencode/kokoro-82m",
+      "modelCode": "kokoro-82m",
       "name": "kokoro-82m",
       "reasoning": false,
       "attachment": false,
@@ -2755,7 +2755,7 @@
     },
     {
       "id": "minimax-h3-highspeed",
-      "modelCode": "minimaxai/minimax-h3-highspeed",
+      "modelCode": "minimax-h3-highspeed",
       "name": "minimax-h3-highspeed",
       "reasoning": false,
       "attachment": false,
@@ -2770,7 +2770,7 @@
     },
     {
       "id": "minimax-h3-image",
-      "modelCode": "minimaxai/minimax-h3-image",
+      "modelCode": "minimax-h3-image",
       "name": "minimax-h3-image",
       "reasoning": false,
       "attachment": false,
@@ -2785,7 +2785,7 @@
     },
     {
       "id": "minimax-h3-lite",
-      "modelCode": "minimaxai/minimax-h3-lite",
+      "modelCode": "minimax-h3-lite",
       "name": "minimax-h3-lite",
       "reasoning": false,
       "attachment": false,
@@ -2800,7 +2800,7 @@
     },
     {
       "id": "minimax-h3-video",
-      "modelCode": "minimaxai/minimax-h3-video",
+      "modelCode": "minimax-h3-video",
       "name": "minimax-h3-video",
       "reasoning": false,
       "attachment": false,
@@ -2815,7 +2815,7 @@
     },
     {
       "id": "mistral-embed",
-      "modelCode": "mistralai/mistral-embed",
+      "modelCode": "mistral-embed",
       "name": "mistral-embed",
       "reasoning": false,
       "attachment": false,
@@ -2830,7 +2830,7 @@
     },
     {
       "id": "muse-image-2.0",
-      "modelCode": "meta-llama/muse-image-2.0",
+      "modelCode": "muse-image-2.0",
       "name": "muse-image-2.0",
       "reasoning": false,
       "attachment": false,
@@ -2845,7 +2845,7 @@
     },
     {
       "id": "muse-video-2.0",
-      "modelCode": "meta-llama/muse-video-2.0",
+      "modelCode": "muse-video-2.0",
       "name": "muse-video-2.0",
       "reasoning": false,
       "attachment": false,
@@ -2860,7 +2860,7 @@
     },
     {
       "id": "qwen3-embedding-8b",
-      "modelCode": "qwen/qwen3-embedding-8b",
+      "modelCode": "qwen3-embedding-8b",
       "name": "qwen3-embedding-8b",
       "reasoning": false,
       "attachment": false,
@@ -2875,7 +2875,7 @@
     },
     {
       "id": "seedance-2.5",
-      "modelCode": "opencode/seedance-2.5",
+      "modelCode": "seedance-2.5",
       "name": "seedance-2.5",
       "reasoning": false,
       "attachment": false,
@@ -2890,7 +2890,7 @@
     },
     {
       "id": "seedance-2.5-flash",
-      "modelCode": "opencode/seedance-2.5-flash",
+      "modelCode": "seedance-2.5-flash",
       "name": "seedance-2.5-flash",
       "reasoning": false,
       "attachment": false,
@@ -2905,7 +2905,7 @@
     },
     {
       "id": "seedream-5.5",
-      "modelCode": "opencode/seedream-5.5",
+      "modelCode": "seedream-5.5",
       "name": "seedream-5.5",
       "reasoning": false,
       "attachment": false,
@@ -2920,7 +2920,7 @@
     },
     {
       "id": "sonic-3",
-      "modelCode": "cartesia/sonic-3",
+      "modelCode": "sonic-3",
       "name": "sonic-3",
       "reasoning": false,
       "attachment": false,
@@ -2935,7 +2935,7 @@
     },
     {
       "id": "text-embedding-3-large",
-      "modelCode": "openai/text-embedding-3-large",
+      "modelCode": "text-embedding-3-large",
       "name": "text-embedding-3-large",
       "reasoning": false,
       "attachment": false,
@@ -2950,7 +2950,7 @@
     },
     {
       "id": "text-embedding-3-small",
-      "modelCode": "openai/text-embedding-3-small",
+      "modelCode": "text-embedding-3-small",
       "name": "text-embedding-3-small",
       "reasoning": false,
       "attachment": false,
@@ -2965,7 +2965,7 @@
     },
     {
       "id": "veo-3.1",
-      "modelCode": "google/veo-3.1",
+      "modelCode": "veo-3.1",
       "name": "veo-3.1",
       "reasoning": false,
       "attachment": false,
@@ -2980,7 +2980,7 @@
     },
     {
       "id": "veo-3.1-fast",
-      "modelCode": "google/veo-3.1:fast",
+      "modelCode": "veo-3.1:fast",
       "name": "veo-3.1-fast",
       "reasoning": false,
       "attachment": false,
@@ -2995,7 +2995,7 @@
     },
     {
       "id": "voxtral-mini-transcribe-3",
-      "modelCode": "mistralai/voxtral-mini-transcribe-3",
+      "modelCode": "voxtral-mini-transcribe-3",
       "name": "voxtral-mini-transcribe-3",
       "reasoning": false,
       "attachment": false,
@@ -3010,7 +3010,7 @@
     },
     {
       "id": "voxtral-small-transcribe-3",
-      "modelCode": "mistralai/voxtral-small-transcribe-3",
+      "modelCode": "voxtral-small-transcribe-3",
       "name": "voxtral-small-transcribe-3",
       "reasoning": false,
       "attachment": false,
@@ -3025,7 +3025,7 @@
     },
     {
       "id": "voxtral-tts-3",
-      "modelCode": "mistralai/voxtral-tts-3",
+      "modelCode": "voxtral-tts-3",
       "name": "voxtral-tts-3",
       "reasoning": false,
       "attachment": false,
@@ -3040,7 +3040,7 @@
     },
     {
       "id": "voyage-4",
-      "modelCode": "voyageai/voyage-4",
+      "modelCode": "voyage-4",
       "name": "voyage-4",
       "reasoning": false,
       "attachment": false,
@@ -3055,7 +3055,7 @@
     },
     {
       "id": "voyage-code-4",
-      "modelCode": "voyageai/voyage-code-4",
+      "modelCode": "voyage-code-4",
       "name": "voyage-code-4",
       "reasoning": false,
       "attachment": false,
@@ -3070,7 +3070,7 @@
     },
     {
       "id": "whisper-large-v3",
-      "modelCode": "openai/whisper-large-v3",
+      "modelCode": "whisper-large-v3",
       "name": "whisper-large-v3",
       "reasoning": false,
       "attachment": false,
@@ -3085,7 +3085,7 @@
     },
     {
       "id": "whisper-large-v3-turbo",
-      "modelCode": "openai/whisper-large-v3-turbo",
+      "modelCode": "whisper-large-v3-turbo",
       "name": "whisper-large-v3-turbo",
       "reasoning": false,
       "attachment": false,

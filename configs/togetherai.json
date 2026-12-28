@@ -11,7 +11,7 @@
   "models": [
     {
       "id": "essentialai/Rnj-1-Instruct",
-      "modelCode": "essentialai/Rnj-1-Instruct",
+      "modelCode": "Rnj-1-Instruct",
       "name": "Rnj-1 Instruct",
       "reasoning": false,
       "attachment": false,
@@ -26,7 +26,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V3-1",
-      "modelCode": "deepseek-ai/deepseek-v3.1",
+      "modelCode": "deepseek-v3.1",
       "name": "DeepSeek V3.1",
       "reasoning": true,
       "attachment": false,
@@ -46,7 +46,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V3",
-      "modelCode": "deepseek-ai/DeepSeek-V3",
+      "modelCode": "DeepSeek-V3",
       "name": "DeepSeek-V3",
       "reasoning": false,
       "attachment": false,
@@ -61,7 +61,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "modelCode": "DeepSeek-V4-Flash-0731",
       "name": "DeepSeek V4 Flash 0731",
       "reasoning": true,
       "attachment": false,
@@ -89,7 +89,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "modelCode": "DeepSeek-V4.1-Flash",
       "name": "DeepSeek V4.1 Flash",
       "reasoning": true,
       "attachment": true,
@@ -115,7 +115,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
-      "modelCode": "deepseek-ai/DeepSeek-V4-Pro-0813",
+      "modelCode": "DeepSeek-V4-Pro-0813",
       "name": "DeepSeek V4 Pro 0813",
       "reasoning": true,
       "attachment": false,
@@ -144,7 +144,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-R1",
-      "modelCode": "deepseek-ai/deepseek-r1",
+      "modelCode": "deepseek-r1",
       "name": "DeepSeek-R1",
       "reasoning": true,
       "attachment": false,
@@ -159,7 +159,7 @@
     },
     {
       "id": "nvidia/nemotron-3-ultra-550b-a55b",
-      "modelCode": "nvidia/nemotron-3-ultra-550b-a55b",
+      "modelCode": "nemotron-3-ultra-550b-a55b",
       "name": "Nemotron 3 Ultra 550B A55B",
       "reasoning": true,
       "attachment": false,
@@ -180,7 +180,7 @@
     },
     {
       "id": "zai-org/GLM-5.1",
-      "modelCode": "zai-org/glm-5.1",
+      "modelCode": "glm-5.1",
       "name": "GLM-5.1",
       "reasoning": true,
       "attachment": false,
@@ -201,7 +201,7 @@
     },
     {
       "id": "zai-org/GLM-5.3",
-      "modelCode": "zai-org/GLM-5.3",
+      "modelCode": "GLM-5.3",
       "name": "GLM-5.3",
       "reasoning": true,
       "attachment": false,
@@ -227,7 +227,7 @@
     },
     {
       "id": "zai-org/GLM-5.2",
-      "modelCode": "zai-org/glm-5.2",
+      "modelCode": "glm-5.2",
       "name": "GLM-5.2",
       "reasoning": true,
       "attachment": false,
@@ -255,7 +255,7 @@
     },
     {
       "id": "zai-org/GLM-5",
-      "modelCode": "zai-org/glm-5",
+      "modelCode": "glm-5",
       "name": "GLM-5",
       "reasoning": true,
       "attachment": false,
@@ -275,7 +275,7 @@
     },
     {
       "id": "zai-org/GLM-5.3-Flash",
-      "modelCode": "zai-org/GLM-5.3-Flash",
+      "modelCode": "GLM-5.3-Flash",
       "name": "GLM-5.3-Flash",
       "reasoning": true,
       "attachment": true,
@@ -301,7 +301,7 @@
     },
     {
       "id": "LiquidAI/LFM2-24B-A2B",
-      "modelCode": "liquid/LFM2-24B-A2B",
+      "modelCode": "LFM2-24B-A2B",
       "name": "LFM2-24B-A2B",
       "reasoning": false,
       "attachment": false,
@@ -316,7 +316,7 @@
     },
     {
       "id": "thinkingmachines/Inkling",
-      "modelCode": "thinkingmachines/inkling",
+      "modelCode": "inkling",
       "name": "Inkling",
       "reasoning": true,
       "attachment": true,
@@ -345,7 +345,7 @@
     },
     {
       "id": "thinkingmachines/Inkling-2-Small",
-      "modelCode": "thinkingmachines/Inkling-2-Small",
+      "modelCode": "Inkling-2-Small",
       "name": "Inkling 2 Small",
       "reasoning": true,
       "attachment": true,
@@ -374,7 +374,7 @@
     },
     {
       "id": "Qwen/Qwen3.7-Max",
-      "modelCode": "qwen/qwen3.7-max",
+      "modelCode": "qwen3.7-max",
       "name": "Qwen3.7 Max",
       "reasoning": false,
       "attachment": false,
@@ -390,7 +390,7 @@
     },
     {
       "id": "Qwen/Qwen3-235B-A22B-Instruct-2507-tput",
-      "modelCode": "qwen/Qwen3-235B-A22B-Instruct-2507:tput",
+      "modelCode": "Qwen3-235B-A22B-Instruct-2507:tput",
       "name": "Qwen3 235B A22B Instruct 2507 FP8",
       "reasoning": false,
       "attachment": false,
@@ -405,7 +405,7 @@
     },
     {
       "id": "Qwen/Qwen3.6-Plus",
-      "modelCode": "qwen/qwen3.6-plus",
+      "modelCode": "qwen3.6-plus",
       "name": "Qwen3.6 Plus",
       "reasoning": true,
       "attachment": false,
@@ -425,7 +425,7 @@
     },
     {
       "id": "Qwen/Qwen3.5-9B",
-      "modelCode": "qwen/Qwen3.5-9B",
+      "modelCode": "Qwen3.5-9B",
       "name": "Qwen3.5 9B",
       "reasoning": true,
       "attachment": true,
@@ -445,7 +445,7 @@
     },
     {
       "id": "Qwen/Qwen3.5-397B-A17B",
-      "modelCode": "qwen/Qwen3.5-397B-A17B",
+      "modelCode": "Qwen3.5-397B-A17B",
       "name": "Qwen3.5 397B A17B",
       "reasoning": true,
       "attachment": false,
@@ -466,7 +466,7 @@
     },
     {
       "id": "Qwen/Qwen3-Coder-480B-A35B-Instruct-FP8",
-      "modelCode": "qwen/Qwen3-Coder-480B-A35B-Instruct:fp8",
+      "modelCode": "Qwen3-Coder-480B-A35B-Instruct:fp8",
       "name": "Qwen3 Coder 480B A35B Instruct",
       "reasoning": false,
       "attachment": false,
@@ -481,7 +481,7 @@
     },
     {
       "id": "Qwen/Qwen2.5-7B-Instruct-Turbo",
-      "modelCode": "qwen/Qwen2.5-7B-Instruct-Turbo",
+      "modelCode": "Qwen2.5-7B-Instruct-Turbo",
       "name": "Qwen 2.5 7B Instruct Turbo",
       "reasoning": false,
       "attachment": false,
@@ -496,7 +496,7 @@
     },
     {
       "id": "Qwen/Qwen3-Coder-Next-FP8",
-      "modelCode": "qwen/qwen3-coder-next:fp8",
+      "modelCode": "qwen3-coder-next:fp8",
       "name": "Qwen3 Coder Next FP8",
       "reasoning": false,
       "attachment": false,
@@ -511,7 +511,7 @@
     },
     {
       "id": "MiniMaxAI/MiniMax-M2.5",
-      "modelCode": "minimaxai/MiniMax-M2.5",
+      "modelCode": "MiniMax-M2.5",
       "name": "MiniMax-M2.5",
       "reasoning": true,
       "attachment": false,
@@ -527,7 +527,7 @@
     },
     {
       "id": "MiniMaxAI/MiniMax-M3",
-      "modelCode": "minimaxai/MiniMax-M3",
+      "modelCode": "MiniMax-M3",
       "name": "MiniMax-M3",
       "reasoning": true,
       "attachment": true,
@@ -543,7 +543,7 @@
     },
     {
       "id": "MiniMaxAI/MiniMax-M2.7",
-      "modelCode": "minimaxai/MiniMax-M2.7",
+      "modelCode": "MiniMax-M2.7",
       "name": "MiniMax-M2.7",
       "reasoning": true,
       "attachment": false,
@@ -559,7 +559,7 @@
     },
     {
       "id": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
-      "modelCode": "meta-llama/Llama-3.3-70B-Instruct-Turbo",
+      "modelCode": "Llama-3.3-70B-Instruct-Turbo",
       "name": "Llama 3.3 70B",
       "reasoning": false,
       "attachment": false,
@@ -574,7 +574,7 @@
     },
     {
       "id": "openai/gpt-oss-120b",
-      "modelCode": "openai/gpt-oss-120b",
+      "modelCode": "gpt-oss-120b",
       "name": "GPT OSS 120B",
       "reasoning": true,
       "attachment": false,
@@ -599,7 +599,7 @@
     },
     {
       "id": "moonshotai/Kimi-K3",
-      "modelCode": "moonshotai/Kimi-K3",
+      "modelCode": "Kimi-K3",
       "name": "Kimi K3",
       "reasoning": true,
       "attachment": true,
@@ -625,7 +625,7 @@
     },
     {
       "id": "moonshotai/Kimi-K3.1-Pro",
-      "modelCode": "moonshotai/Kimi-K3.1-Pro",
+      "modelCode": "Kimi-K3.1-Pro",
       "name": "Kimi K3.1 Pro",
       "reasoning": true,
       "attachment": true,

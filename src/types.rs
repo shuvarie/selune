@@ -206,24 +206,19 @@ pub struct ReasoningOption {
     pub max: Option<i64>,
 }
 
-/// A model code identifying a model across providers: `org/model` or
-/// `org/model:variant`. The org is the training organization's id (Hugging
-/// Face or GitHub style, lowercase kebab-case); the model id is kebab-case,
-/// case sensitive, dots allowed; the optional variant is lowercase kebab-case.
+/// A model code identifying a model across providers: `model` or
+/// `model:variant`. The model id is kebab-case, case sensitive, dots allowed;
+/// the optional variant is lowercase kebab-case.
 #[derive(Debug, Clone, PartialEq, Eq, Hash, Serialize, Deserialize)]
 #[serde(try_from = "String", into = "String")]
 pub struct ModelCode {
-    org: String,
     model: String,
     variant: Option<String>,
 }
 
 impl ModelCode {
     /// Builds a model code from its parts, validating each one.
-    pub fn new(org: &str, model: &str, variant: Option<&str>) -> Result<Self, ModelCodeError> {
-        if !valid_kebab_id(org) {
-            return Err(ModelCodeError::Org(org.to_string()));
-        }
+    pub fn new(model: &str, variant: Option<&str>) -> Result<Self, ModelCodeError> {
         if !valid_model_id(model) {
             return Err(ModelCodeError::Model(model.to_string()));
         }
@@ -233,15 +228,9 @@ impl ModelCode {
             return Err(ModelCodeError::Variant(variant.to_string()));
         }
         Ok(Self {
-            org: org.to_string(),
             model: model.to_string(),
             variant: variant.map(str::to_string),
         })
-    }
-
-    /// The training organization id (lowercase kebab-case).
-    pub fn org(&self) -> &str {
-        &self.org
     }
 
     /// The model id (case sensitive kebab-case).
@@ -262,12 +251,7 @@ impl ModelCode {
             Some((body, variant)) => (body, Some(variant)),
             None => (code, None),
         };
-        let (org, model) = body
-            .split_once('/')
-            .ok_or_else(|| ModelCodeError::Format(code.to_string()))?;
-        if !valid_kebab_id(org) {
-            return Err(ModelCodeError::Org(org.to_string()));
-        }
+        let model = body;
         if !valid_model_id(model) {
             return Err(ModelCodeError::Model(model.to_string()));
         }
@@ -277,7 +261,6 @@ impl ModelCode {
             return Err(ModelCodeError::Variant(variant.to_string()));
         }
         Ok(Self {
-            org: org.to_string(),
             model: model.to_string(),
             variant: variant.map(str::to_string),
         })
@@ -287,8 +270,8 @@ impl ModelCode {
 impl fmt::Display for ModelCode {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
         match &self.variant {
-            Some(variant) => write!(f, "{}/{}:{}", self.org, self.model, variant),
-            None => write!(f, "{}/{}", self.org, self.model),
+            Some(variant) => write!(f, "{}:{}", self.model, variant),
+            None => write!(f, "{}", self.model),
         }
     }
 }
@@ -318,10 +301,8 @@ impl From<ModelCode> for String {
 /// Why a model code string failed to parse.
 #[derive(Debug, Clone, PartialEq, Eq, thiserror::Error)]
 pub enum ModelCodeError {
-    #[error("invalid model code {0:?}: expected `org/model` or `org/model:variant`")]
+    #[error("invalid model code {0:?}: expected `model` or `model:variant`")]
     Format(String),
-    #[error("invalid org id {0:?} in model code: must be lowercase kebab-case")]
-    Org(String),
     #[error(
         "invalid model id {0:?} in model code: must be kebab-case, case sensitive, dots allowed"
     )]

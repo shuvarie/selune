@@ -5,7 +5,7 @@
   "models": [
     {
       "id": "command-r7b-arabic-02-2025",
-      "modelCode": "cohere/command-r7b-arabic-02-2025",
+      "modelCode": "command-r7b-arabic-02-2025",
       "name": "Command R7B Arabic",
       "reasoning": false,
       "attachment": false,
@@ -20,7 +20,7 @@
     },
     {
       "id": "command-a-plus-05-2026",
-      "modelCode": "cohere/command-a-plus",
+      "modelCode": "command-a-plus",
       "name": "Command A Plus",
       "reasoning": true,
       "reasoning_options": [
@@ -44,7 +44,7 @@
     },
     {
       "id": "command-a-reasoning-08-2025",
-      "modelCode": "cohere/command-a-reasoning-08-2025",
+      "modelCode": "command-a-reasoning-08-2025",
       "name": "Command A Reasoning",
       "reasoning": true,
       "reasoning_options": [
@@ -68,7 +68,7 @@
     },
     {
       "id": "command-a-vision-07-2025",
-      "modelCode": "cohere/command-a-vision-07-2025",
+      "modelCode": "command-a-vision-07-2025",
       "name": "Command A Vision",
       "reasoning": false,
       "attachment": true,
@@ -83,7 +83,7 @@
     },
     {
       "id": "north-mini-code-1-0",
-      "modelCode": "cohere/north-mini-code-1-0",
+      "modelCode": "north-mini-code-1-0",
       "name": "North Mini Code",
       "reasoning": true,
       "reasoning_options": [
@@ -107,7 +107,7 @@
     },
     {
       "id": "command-r-plus-08-2024",
-      "modelCode": "cohere/command-r-plus-08-2024",
+      "modelCode": "command-r-plus-08-2024",
       "name": "Command R+",
       "reasoning": false,
       "attachment": false,
@@ -122,7 +122,7 @@
     },
     {
       "id": "command-a-translate-08-2025",
-      "modelCode": "cohere/command-a-translate-08-2025",
+      "modelCode": "command-a-translate-08-2025",
       "name": "Command A Translate",
       "reasoning": false,
       "attachment": false,
@@ -137,7 +137,7 @@
     },
     {
       "id": "command-a-03-2025",
-      "modelCode": "cohere/command-a",
+      "modelCode": "command-a",
       "name": "Command A",
       "reasoning": false,
       "attachment": false,
@@ -152,7 +152,7 @@
     },
     {
       "id": "c4ai-aya-expanse-32b",
-      "modelCode": "cohere/c4ai-aya-expanse-32b",
+      "modelCode": "c4ai-aya-expanse-32b",
       "name": "Aya Expanse 32B",
       "reasoning": false,
       "attachment": false,
@@ -164,7 +164,7 @@
     },
     {
       "id": "command-r7b-12-2024",
-      "modelCode": "cohere/command-r7b-12-2024",
+      "modelCode": "command-r7b-12-2024",
       "name": "Command R7B",
       "reasoning": false,
       "attachment": false,
@@ -179,7 +179,7 @@
     },
     {
       "id": "c4ai-aya-vision-32b",
-      "modelCode": "cohere/c4ai-aya-vision-32b",
+      "modelCode": "c4ai-aya-vision-32b",
       "name": "Aya Vision 32B",
       "reasoning": false,
       "attachment": true,
@@ -191,7 +191,7 @@
     },
     {
       "id": "command-r-08-2024",
-      "modelCode": "cohere/command-r-08-2024",
+      "modelCode": "command-r-08-2024",
       "name": "Command R",
       "reasoning": false,
       "attachment": false,
@@ -206,7 +206,7 @@
     },
     {
       "id": "north-small-translate-09-2026",
-      "modelCode": "cohere/north-small-translate-09-2026",
+      "modelCode": "north-small-translate-09-2026",
       "name": "North Small Translate",
       "reasoning": false,
       "attachment": false,
@@ -221,7 +221,7 @@
     },
     {
       "id": "tiny-aya-earth",
-      "modelCode": "cohere/tiny-aya-earth",
+      "modelCode": "tiny-aya-earth",
       "name": "Tiny Aya Earth",
       "reasoning": false,
       "attachment": false,
@@ -238,7 +238,7 @@
     },
     {
       "id": "tiny-aya-fire",
-      "modelCode": "cohere/tiny-aya-fire",
+      "modelCode": "tiny-aya-fire",
       "name": "Tiny Aya Fire",
       "reasoning": false,
       "attachment": false,
@@ -255,7 +255,7 @@
     },
     {
       "id": "tiny-aya-global",
-      "modelCode": "cohere/tiny-aya-global",
+      "modelCode": "tiny-aya-global",
       "name": "Tiny Aya Global",
       "reasoning": false,
       "attachment": false,
@@ -272,7 +272,7 @@
     },
     {
       "id": "tiny-aya-water",
-      "modelCode": "cohere/tiny-aya-water",
+      "modelCode": "tiny-aya-water",
       "name": "Tiny Aya Water",
       "reasoning": false,
       "attachment": false,

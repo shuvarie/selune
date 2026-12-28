@@ -15,7 +15,7 @@
   "models": [
     {
       "id": "MiniMaxAI/MiniMax-M2.7:groq",
-      "modelCode": "minimaxai/MiniMax-M2.7:groq",
+      "modelCode": "MiniMax-M2.7:groq",
       "name": "MiniMaxAI/MiniMax-M2.7 (groq)",
       "reasoning": false,
       "attachment": false,
@@ -30,7 +30,7 @@
     },
     {
       "id": "MiniMaxAI/MiniMax-M3.1-Flash:fireworks-ai",
-      "modelCode": "minimaxai/MiniMax-M3.1-Flash:fireworks-ai",
+      "modelCode": "MiniMax-M3.1-Flash:fireworks-ai",
       "name": "MiniMaxAI/MiniMax-M3.1-Flash (fireworks-ai)",
       "reasoning": false,
       "attachment": false,
@@ -45,7 +45,7 @@
     },
     {
       "id": "Qwen/Qwen3.8-2.4T-A95B:fireworks-ai",
-      "modelCode": "qwen/Qwen3.8-2.4T-A95B:fireworks-ai",
+      "modelCode": "Qwen3.8-2.4T-A95B:fireworks-ai",
       "name": "Qwen/Qwen3.8-2.4T-A95B (fireworks-ai)",
       "reasoning": false,
       "attachment": false,
@@ -60,7 +60,7 @@
     },
     {
       "id": "Qwen/Qwen3.8-27B:cerebras",
-      "modelCode": "qwen/Qwen3.8-27B:cerebras",
+      "modelCode": "Qwen3.8-27B:cerebras",
       "name": "Qwen/Qwen3.8-27B (cerebras)",
       "reasoning": false,
       "attachment": false,
@@ -75,7 +75,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash:fireworks-ai",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash:fireworks-ai",
+      "modelCode": "DeepSeek-V4.1-Flash:fireworks-ai",
       "name": "deepseek-ai/DeepSeek-V4.1-Flash (fireworks-ai)",
       "reasoning": false,
       "attachment": false,
@@ -90,7 +90,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017:fireworks-ai",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash-1017:fireworks-ai",
+      "modelCode": "DeepSeek-V4.1-Flash-1017:fireworks-ai",
       "name": "deepseek-ai/DeepSeek-V4.1-Flash-1017 (fireworks-ai)",
       "reasoning": false,
       "attachment": false,
@@ -105,7 +105,7 @@
     },
     {
       "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214:fireworks-ai",
-      "modelCode": "deepseek-ai/DeepSeek-V4.1-Flash-1214:fireworks-ai",
+      "modelCode": "DeepSeek-V4.1-Flash-1214:fireworks-ai",
       "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214 (fireworks-ai)",
       "reasoning": false,
       "attachment": false,
@@ -120,7 +120,7 @@
     },
     {
       "id": "meta-llama/Llama-3.1-8B-Instruct:groq",
-      "modelCode": "meta-llama/Llama-3.1-8B-Instruct:groq",
+      "modelCode": "Llama-3.1-8B-Instruct:groq",
       "name": "meta-llama/Llama-3.1-8B-Instruct (groq)",
       "reasoning": false,
       "attachment": false,
@@ -135,7 +135,7 @@
     },
     {
       "id": "meta-llama/Llama-3.3-70B-Instruct:groq",
-      "modelCode": "meta-llama/Llama-3.3-70B-Instruct:groq",
+      "modelCode": "Llama-3.3-70B-Instruct:groq",
       "name": "meta-llama/Llama-3.3-70B-Instruct (groq)",
       "reasoning": false,
       "attachment": false,
@@ -150,7 +150,7 @@
     },
     {
       "id": "meta-models/Muse-Spark-Open-816B-A42B:fireworks-ai",
-      "modelCode": "meta-models/Muse-Spark-Open-816B-A42B:fireworks-ai",
+      "modelCode": "Muse-Spark-Open-816B-A42B:fireworks-ai",
       "name": "meta-models/Muse-Spark-Open-816B-A42B (fireworks-ai)",
       "reasoning": false,
       "attachment": false,
@@ -165,7 +165,7 @@
     },
     {
       "id": "moonshotai/Kimi-K3:fireworks-ai",
-      "modelCode": "moonshotai/Kimi-K3:fireworks-ai",
+      "modelCode": "Kimi-K3:fireworks-ai",
       "name": "moonshotai/Kimi-K3 (fireworks-ai)",
       "reasoning": false,
       "attachment": false,
@@ -180,7 +180,7 @@
     },
     {
       "id": "moonshotai/Kimi-K3.1-Pro:fireworks-ai",
-      "modelCode": "moonshotai/Kimi-K3.1-Pro:fireworks-ai",
+      "modelCode": "Kimi-K3.1-Pro:fireworks-ai",
       "name": "moonshotai/Kimi-K3.1-Pro (fireworks-ai)",
       "reasoning": false,
       "attachment": false,
@@ -195,7 +195,7 @@
     },
     {
       "id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16:fireworks-ai",
-      "modelCode": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16:fireworks-ai",
+      "modelCode": "NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16:fireworks-ai",
       "name": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16 (fireworks-ai)",
       "reasoning": false,
       "attachment": false,
@@ -210,7 +210,7 @@
     },
     {
       "id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16:fireworks-ai",
-      "modelCode": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16:fireworks-ai",
+      "modelCode": "NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16:fireworks-ai",
       "name": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16 (fireworks-ai)",
       "reasoning": false,
       "attachment": false,
@@ -225,7 +225,7 @@
     },
     {
       "id": "openai/gpt-oss-120b:cerebras",
-      "modelCode": "openai/gpt-oss-120b:cerebras",
+      "modelCode": "gpt-oss-120b:cerebras",
       "name": "openai/gpt-oss-120b (cerebras)",
       "reasoning": false,
       "attachment": false,
@@ -240,7 +240,7 @@
     },
     {
       "id": "openai/gpt-oss-120b:groq",
-      "modelCode": "openai/gpt-oss-120b:groq",
+      "modelCode": "gpt-oss-120b:groq",
       "name": "openai/gpt-oss-120b (groq)",
       "reasoning": false,
       "attachment": false,
@@ -255,7 +255,7 @@
     },
     {
       "id": "openai/gpt-oss-20b:groq",
-      "modelCode": "openai/gpt-oss-20b:groq",
+      "modelCode": "gpt-oss-20b:groq",
       "name": "openai/gpt-oss-20b (groq)",
       "reasoning": false,
       "attachment": false,
@@ -270,7 +270,7 @@
     },
     {
       "id": "openai/gpt-oss-safeguard-20b:groq",
-      "modelCode": "openai/gpt-oss-safeguard-20b:groq",
+      "modelCode": "gpt-oss-safeguard-20b:groq",
       "name": "openai/gpt-oss-safeguard-20b (groq)",
       "reasoning": false,
       "attachment": false,
@@ -285,7 +285,7 @@
     },
     {
       "id": "tencent/Hy4-flash:fireworks-ai",
-      "modelCode": "tencent/Hy4-flash:fireworks-ai",
+      "modelCode": "Hy4-flash:fireworks-ai",
       "name": "tencent/Hy4-flash (fireworks-ai)",
       "reasoning": false,
       "attachment": false,
@@ -300,7 +300,7 @@
     },
     {
       "id": "thinkingmachines/Inkling-2-Small:cerebras",
-      "modelCode": "thinkingmachines/Inkling-2-Small:cerebras",
+      "modelCode": "Inkling-2-Small:cerebras",
       "name": "thinkingmachines/Inkling-2-Small (cerebras)",
       "reasoning": false,
       "attachment": false,
@@ -315,7 +315,7 @@
     },
     {
       "id": "zai-org/GLM-5.3:fireworks-ai",
-      "modelCode": "zai-org/GLM-5.3:fireworks-ai",
+      "modelCode": "GLM-5.3:fireworks-ai",
       "name": "zai-org/GLM-5.3 (fireworks-ai)",
       "reasoning": false,
       "attachment": false,
@@ -330,7 +330,7 @@
     },
     {
       "id": "zai-org/GLM-5.3-Flash:fireworks-ai",
-      "modelCode": "zai-org/GLM-5.3-Flash:fireworks-ai",
+      "modelCode": "GLM-5.3-Flash:fireworks-ai",
       "name": "zai-org/GLM-5.3-Flash (fireworks-ai)",
       "reasoning": false,
       "attachment": false,
