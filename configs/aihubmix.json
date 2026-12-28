@@ -2497,28 +2497,6 @@
       }
     },
     {
-      "id": "dots-3-note-preview-free",
-      "modelCode": "dots-3-note-preview-free",
-      "name": "Dots 3 Note Preview (free)",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 524288,
-        "output": 52428
-      },
-      "cost": {
-        "input": 0.0,
-        "output": 0.0,
-        "cache_read": 0.0,
-        "cache_write": 0.0
-      }
-    },
-    {
       "id": "doubao-seed-1-6",
       "modelCode": "doubao-seed-1.6",
       "name": "Doubao Seed 1.6",
@@ -5287,36 +5265,6 @@
       }
     },
     {
-      "id": "gpt-5.6-sol-disc",
-      "modelCode": "gpt-5.6-sol:disc",
-      "name": "GPT 5.6 Sol Disc",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "effort",
-          "values": [
-            "none",
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 1050000,
-        "output": 128000
-      },
-      "cost": {
-        "input": 4.0,
-        "output": 20.0,
-        "cache_read": 0.4,
-        "cache_write": 5.0
-      }
-    },
-    {
       "id": "gpt-5.6-terra",
       "modelCode": "gpt-5.6-terra",
       "name": "GPT-5.6 Terra",
@@ -6106,7 +6054,7 @@
     },
     {
       "id": "hy4-flash",
-      "modelCode": "hy4-flash",
+      "modelCode": "Hy4-flash",
       "name": "Hy4 Flash",
       "reasoning": true,
       "reasoning_options": [
