@@ -93,4 +93,6 @@ compare the deployed registry against a newer version.
 
 `.github/workflows/sync.yml` does this on a schedule and opens a pull request
 with updated configs; `.github/workflows/ci.yml` runs the Python checks and the
-Rust test suite on every change.
+Rust test suite on every change. `.github/workflows/tag.yml` tags registry
+commits (`chore(registry)`, `feat(registry)`, `fix(registry)`) merged into
+`main` as `deploy-YYYYMMDDNN` and triggers the deployment.

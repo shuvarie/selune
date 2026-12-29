@@ -45,6 +45,9 @@ JSON. This file orients AI agents (and humans) to the layout and conventions.
 - **CI** (`.github/workflows/`) — `ci.yml` runs Python tests/config checks and
   Rust fmt/clippy/test; `sync.yml` runs every generator on a 6-hour schedule
   (and on manual dispatch) and opens a pull request with updated configs;
+  `tag.yml` tags commits merged into `main` whose subject starts with
+  `chore(registry)`, `feat(registry)`, or `fix(registry)` as `deploy-YYYYMMDDNN`
+  (UTC date plus that day's sequence number) and dispatches `deploy.yml`;
   `deploy.yml` publishes the generated catalog.
 
 ## Conventions
