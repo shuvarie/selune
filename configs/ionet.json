@@ -19,9 +19,9 @@
         "output": 131072
       },
       "cost": {
-        "input": 0.96,
-        "output": 2.8146,
-        "cache_read": 0.48,
+        "input": 0.98,
+        "output": 2.8746,
+        "cache_read": 0.49,
         "cache_write": 0.0
       }
     },
@@ -63,9 +63,9 @@
         "output": 3276
       },
       "cost": {
-        "input": 0.1318,
-        "output": 0.2916,
-        "cache_read": 0.0659,
+        "input": 0.13152,
+        "output": 0.29104,
+        "cache_read": 0.06576,
         "cache_write": 0.0
       }
     },
@@ -124,9 +124,9 @@
         "output": 600000
       },
       "cost": {
-        "input": 1.392,
-        "output": 2.73138,
-        "cache_read": 0.696,
+        "input": 1.47173,
+        "output": 2.90434,
+        "cache_read": 0.73587,
         "cache_write": 0.0
       }
     },
@@ -146,9 +146,9 @@
         "output": 393216
       },
       "cost": {
-        "input": 1.358,
-        "output": 4.184,
-        "cache_read": 0.679,
+        "input": 1.248,
+        "output": 4.252,
+        "cache_read": 0.624,
         "cache_write": 0.0
       }
     },
@@ -168,9 +168,9 @@
         "output": 131072
       },
       "cost": {
-        "input": 0.337,
-        "output": 1.378,
-        "cache_read": 0.1685,
+        "input": 0.367,
+        "output": 1.498,
+        "cache_read": 0.1835,
         "cache_write": 0.0
       }
     },
@@ -190,9 +190,9 @@
         "output": 131072
       },
       "cost": {
-        "input": 0.6546,
-        "output": 2.626,
-        "cache_read": 0.3273,
+        "input": 0.6722,
+        "output": 2.689,
+        "cache_read": 0.3361,
         "cache_write": 0.0
       }
     },
@@ -272,9 +272,9 @@
         "output": 6400
       },
       "cost": {
-        "input": 0.102,
-        "output": 0.258,
-        "cache_read": 0.051,
+        "input": 0.11,
+        "output": 0.288,
+        "cache_read": 0.055,
         "cache_write": 0.0
       }
     },
@@ -294,9 +294,9 @@
         "output": 25600
       },
       "cost": {
-        "input": 0.08525,
-        "output": 0.26575,
-        "cache_read": 0.04262,
+        "input": 0.08675,
+        "output": 0.27025,
+        "cache_read": 0.04338,
         "cache_write": 0.0
       }
     },
@@ -316,9 +316,9 @@
         "output": 16384
       },
       "cost": {
-        "input": 0.23,
-        "output": 0.504,
-        "cache_read": 0.115,
+        "input": 0.2261,
+        "output": 0.4926,
+        "cache_read": 0.11305,
         "cache_write": 0.0
       }
     },
@@ -367,9 +367,9 @@
         "output": 65536
       },
       "cost": {
-        "input": 0.3,
-        "output": 1.2,
-        "cache_read": 0.15,
+        "input": 0.294,
+        "output": 1.176,
+        "cache_read": 0.147,
         "cache_write": 0.0
       }
     },
@@ -462,9 +462,9 @@
         "output": 131072
       },
       "cost": {
-        "input": 2.996,
-        "output": 16.95,
-        "cache_read": 1.498,
+        "input": 3.134,
+        "output": 17.4,
+        "cache_read": 1.567,
         "cache_write": 0.0
       }
     },
@@ -479,9 +479,9 @@
         "output": 131072
       },
       "cost": {
-        "input": 3.03,
-        "output": 15.0912,
-        "cache_read": 1.515,
+        "input": 2.9802,
+        "output": 14.7,
+        "cache_read": 1.4901,
         "cache_write": 0.0
       }
     },
@@ -513,9 +513,9 @@
         "output": 131072
       },
       "cost": {
-        "input": 0.1475,
-        "output": 0.499,
-        "cache_read": 0.07375,
+        "input": 0.1675,
+        "output": 0.519,
+        "cache_read": 0.08375,
         "cache_write": 0.0
       }
     },
@@ -581,9 +581,9 @@
         "output": 26214
       },
       "cost": {
-        "input": 0.142,
-        "output": 1.193,
-        "cache_read": 0.071,
+        "input": 0.124,
+        "output": 0.998,
+        "cache_read": 0.062,
         "cache_write": 0.0
       }
     },
@@ -598,9 +598,9 @@
         "output": 6553
       },
       "cost": {
-        "input": 0.398,
-        "output": 2.17,
-        "cache_read": 0.199,
+        "input": 0.39,
+        "output": 1.98,
+        "cache_read": 0.195,
         "cache_write": 0.0
       }
     },
@@ -649,9 +649,9 @@
         "output": 65536
       },
       "cost": {
-        "input": 0.102,
-        "output": 0.388,
-        "cache_read": 0.051,
+        "input": 0.0975,
+        "output": 0.37,
+        "cache_read": 0.04875,
         "cache_write": 0.0
       }
     },
@@ -776,9 +776,9 @@
         "output": 131072
       },
       "cost": {
-        "input": 1.2454,
-        "output": 5.164,
-        "cache_read": 0.6227,
+        "input": 1.524,
+        "output": 4.884,
+        "cache_read": 0.762,
         "cache_write": 0.0
       }
     },
@@ -798,9 +798,9 @@
         "output": 131072
       },
       "cost": {
-        "input": 2.002,
-        "output": 6.292,
-        "cache_read": 1.001,
+        "input": 1.6618,
+        "output": 5.2228,
+        "cache_read": 0.8309,
         "cache_write": 0.0
       }
     },
@@ -820,9 +820,9 @@
         "output": 131072
       },
       "cost": {
-        "input": 0.279,
-        "output": 0.919,
-        "cache_read": 0.1395,
+        "input": 0.2625,
+        "output": 0.871,
+        "cache_read": 0.13125,
         "cache_write": 0.0
       }
     },

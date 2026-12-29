@@ -1208,12 +1208,12 @@
       "attachment": false,
       "limit": {
         "context": 1048576,
-        "output": 196608
+        "output": 471859
       },
       "cost": {
-        "input": 0.57948,
-        "output": 1.73844,
-        "cache_read": 0.01844,
+        "input": 0.77,
+        "output": 4.3,
+        "cache_read": 0.274,
         "cache_write": 0.0
       }
     },
@@ -1785,9 +1785,9 @@
         "output": 65536
       },
       "cost": {
-        "input": 0.4,
-        "output": 1.6,
-        "cache_read": 0.08,
+        "input": 0.5,
+        "output": 2.0,
+        "cache_read": 0.1,
         "cache_write": 0.0
       }
     },
@@ -1829,9 +1829,9 @@
         "output": 65536
       },
       "cost": {
-        "input": 0.4,
-        "output": 1.75,
-        "cache_read": 0.08,
+        "input": 0.32,
+        "output": 1.4,
+        "cache_read": 0.064,
         "cache_write": 0.0
       }
     },
@@ -2722,9 +2722,9 @@
         "output": 64000
       },
       "cost": {
-        "input": 0.375,
-        "output": 2.25,
-        "cache_read": 0.0375,
+        "input": 0.75,
+        "output": 4.5,
+        "cache_read": 0.075,
         "cache_write": 0.0
       }
     },
@@ -2867,10 +2867,10 @@
         "output": 64000
       },
       "cost": {
-        "input": 0.2,
-        "output": 1.2,
-        "cache_read": 0.02,
-        "cache_write": 0.25
+        "input": 0.1,
+        "output": 0.6,
+        "cache_read": 0.01,
+        "cache_write": 0.125
       }
     },
     {
@@ -2927,10 +2927,10 @@
         "output": 64000
       },
       "cost": {
-        "input": 2.5,
-        "output": 15.0,
-        "cache_read": 0.25,
-        "cache_write": 3.125
+        "input": 5.0,
+        "output": 30.0,
+        "cache_read": 0.5,
+        "cache_write": 6.25
       }
     },
     {
@@ -3045,10 +3045,10 @@
         "output": 64000
       },
       "cost": {
-        "input": 10.0,
-        "output": 50.0,
-        "cache_read": 1.0,
-        "cache_write": 12.5
+        "input": 5.0,
+        "output": 25.0,
+        "cache_read": 0.5,
+        "cache_write": 6.25
       }
     },
     {
@@ -3165,10 +3165,10 @@
         "output": 64000
       },
       "cost": {
-        "input": 1.0,
-        "output": 5.0,
-        "cache_read": 0.1,
-        "cache_write": 1.25
+        "input": 2.0,
+        "output": 10.0,
+        "cache_read": 0.2,
+        "cache_write": 2.5
       }
     },
     {
@@ -4038,9 +4038,9 @@
         "output": 8192
       },
       "cost": {
-        "input": 0.06,
-        "output": 0.1,
-        "cache_read": 0.03,
+        "input": 0.08,
+        "output": 0.133,
+        "cache_read": 0.04,
         "cache_write": 0.0
       }
     },
@@ -4584,9 +4584,9 @@
         "output": 117964
       },
       "cost": {
-        "input": 0.8892,
-        "output": 4.3,
-        "cache_read": 0.2099,
+        "input": 0.6,
+        "output": 3.0,
+        "cache_read": 0.12,
         "cache_write": 0.0
       }
     },
@@ -4901,12 +4901,12 @@
       "attachment": false,
       "limit": {
         "context": 131072,
-        "output": 8192
+        "output": 64000
       },
       "cost": {
-        "input": 0.1,
-        "output": 0.32,
-        "cache_read": 0.0,
+        "input": 0.2,
+        "output": 0.52,
+        "cache_read": 0.1,
         "cache_write": 0.0
       }
     },
@@ -5099,9 +5099,9 @@
         "output": 262144
       },
       "cost": {
-        "input": 0.075,
-        "output": 0.3,
-        "cache_read": 0.0075,
+        "input": 0.09,
+        "output": 0.38,
+        "cache_read": 0.009,
         "cache_write": 0.0
       }
     },
@@ -5936,12 +5936,12 @@
       "attachment": false,
       "limit": {
         "context": 262144,
-        "output": 117964
+        "output": 32768
       },
       "cost": {
-        "input": 0.025,
-        "output": 0.1,
-        "cache_read": 0.005,
+        "input": 0.02,
+        "output": 0.096,
+        "cache_read": 0.01,
         "cache_write": 0.0
       }
     },
@@ -6409,12 +6409,12 @@
       ],
       "attachment": false,
       "limit": {
-        "context": 40960,
-        "output": 8192
+        "context": 131072,
+        "output": 58982
       },
       "cost": {
-        "input": 0.08,
-        "output": 0.28,
+        "input": 0.14,
+        "output": 0.57,
         "cache_read": 0.0,
         "cache_write": 0.0
       }
@@ -7146,13 +7146,13 @@
       ],
       "attachment": true,
       "limit": {
-        "context": 1048576,
-        "output": 32768
+        "context": 262144,
+        "output": 117964
       },
       "cost": {
-        "input": 0.06,
-        "output": 0.37,
-        "cache_read": 0.003,
+        "input": 0.029,
+        "output": 0.175,
+        "cache_read": 0.00145,
         "cache_write": 0.0
       }
     },

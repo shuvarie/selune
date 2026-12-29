@@ -2472,9 +2472,6 @@
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "toggle"
-        },
-        {
           "type": "effort",
           "values": [
             "none",
@@ -4302,12 +4299,9 @@
     {
       "id": "glm-5.4",
       "modelCode": "glm-5.4",
-      "name": "GLM 5.4",
+      "name": "GLM-5.4",
       "reasoning": true,
       "reasoning_options": [
-        {
-          "type": "toggle"
-        },
         {
           "type": "effort",
           "values": [
@@ -7880,11 +7874,14 @@
     {
       "id": "qwen4-35b-a3b",
       "modelCode": "Qwen4-35B-A3B",
-      "name": "Qwen4 35B A3B",
+      "name": "Qwen4 35B-A3B",
       "reasoning": true,
       "reasoning_options": [
         {
           "type": "toggle"
+        },
+        {
+          "type": "budget_tokens"
         }
       ],
       "attachment": true,
