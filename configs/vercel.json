@@ -5815,7 +5815,7 @@
     },
     {
       "id": "moonshotai/kimi-k3.2-flash",
-      "modelCode": "Kimi-K3.2-Flash",
+      "modelCode": "kimi-k3.2-flash",
       "name": "Kimi K3.2 Flash",
       "reasoning": true,
       "reasoning_options": [

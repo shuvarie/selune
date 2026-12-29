@@ -6830,7 +6830,7 @@
     {
       "id": "minimax-m4",
       "modelCode": "minimax-m4",
-      "name": "MiniMax M4",
+      "name": "MiniMax-M4",
       "reasoning": true,
       "reasoning_options": [
         {
