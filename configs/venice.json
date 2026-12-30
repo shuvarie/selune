@@ -850,7 +850,7 @@
     {
       "id": "deepseek-v4-1-flash-1017-uncensored",
       "modelCode": "deepseek-v4-1-flash-1017-uncensored",
-      "name": "DeepSeek V4.1 Flash 1017 Uncensored",
+      "name": "DeepSeek V4.1 Flash 1017 Unrestricted",
       "reasoning": true,
       "reasoning_options": [
         {
@@ -904,7 +904,7 @@
     {
       "id": "deepseek-v4-1-flash-uncensored",
       "modelCode": "deepseek-v4-1-flash-uncensored",
-      "name": "DeepSeek V4.1 Flash Uncensored",
+      "name": "DeepSeek V4.1 Flash Unrestricted",
       "reasoning": true,
       "reasoning_options": [
         {
@@ -1118,7 +1118,7 @@
     {
       "id": "glm-5-3-flash-uncensored",
       "modelCode": "GLM-5.3-Flash-UNCENSORED",
-      "name": "GLM 5.3 Flash Uncensored",
+      "name": "GLM 5.3 Flash Unrestricted",
       "reasoning": true,
       "reasoning_options": [
         {
@@ -2658,7 +2658,7 @@
     },
     {
       "id": "kimi-k3-2-flash",
-      "modelCode": "Kimi-K3.2-Flash",
+      "modelCode": "kimi-k3.2-flash",
       "name": "Kimi K3.2 Flash",
       "reasoning": true,
       "reasoning_options": [
@@ -3224,7 +3224,7 @@
     {
       "id": "qwen-3-6-plus",
       "modelCode": "qwen3.6-plus",
-      "name": "Qwen 3.6 Plus Uncensored",
+      "name": "Qwen 3.6 Plus Unrestricted",
       "reasoning": true,
       "attachment": true,
       "limit": {
@@ -3469,7 +3469,7 @@
     {
       "id": "venice-uncensored-role-play",
       "modelCode": "venice-uncensored:role-play",
-      "name": "Venice Role Play Uncensored",
+      "name": "Venice Role Play Unrestricted",
       "reasoning": false,
       "attachment": true,
       "limit": {
@@ -3484,7 +3484,7 @@
     {
       "id": "venice-uncensored-1-2",
       "modelCode": "venice-uncensored:1-2",
-      "name": "Venice Uncensored 1.2",
+      "name": "Venice Unrestricted 1.2",
       "reasoning": false,
       "attachment": true,
       "limit": {
