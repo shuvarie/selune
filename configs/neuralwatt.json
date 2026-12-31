@@ -249,14 +249,10 @@
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "toggle"
-        },
-        {
           "type": "effort",
           "values": [
-            "low",
-            "medium",
-            "high"
+            "none",
+            "max"
           ]
         }
       ],
@@ -524,7 +520,7 @@
           "values": [
             "none",
             "low",
-            "medium",
+            "high",
             "xhigh"
           ]
         },
@@ -554,7 +550,7 @@
           "values": [
             "none",
             "low",
-            "medium",
+            "high",
             "xhigh"
           ]
         },
@@ -640,15 +636,16 @@
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "toggle"
-        },
-        {
           "type": "effort",
           "values": [
+            "none",
             "low",
-            "medium",
-            "high"
+            "high",
+            "xhigh"
           ]
+        },
+        {
+          "type": "budget_tokens"
         }
       ],
       "attachment": true,
@@ -669,15 +666,16 @@
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "toggle"
-        },
-        {
           "type": "effort",
           "values": [
+            "none",
             "low",
-            "medium",
-            "high"
+            "high",
+            "xhigh"
           ]
+        },
+        {
+          "type": "budget_tokens"
         }
       ],
       "attachment": true,
@@ -698,15 +696,16 @@
       "reasoning": true,
       "reasoning_options": [
         {
-          "type": "toggle"
-        },
-        {
           "type": "effort",
           "values": [
+            "none",
             "low",
-            "medium",
-            "high"
+            "high",
+            "xhigh"
           ]
+        },
+        {
+          "type": "budget_tokens"
         }
       ],
       "attachment": true,

@@ -5833,13 +5833,12 @@
       "attachment": true,
       "limit": {
         "context": 1048576,
-        "output": 1048576
+        "output": 943718
       },
       "cost": {
         "input": 0.3,
         "output": 1.2,
-        "cache_read": 0.006,
-        "cache_write": 0.3
+        "cache_read": 0.006
       }
     },
     {

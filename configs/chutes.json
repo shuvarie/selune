@@ -418,6 +418,32 @@
       }
     },
     {
+      "id": "zai-org/GLM-5.4-TEE",
+      "modelCode": "glm-5.4:tee",
+      "name": "GLM 5.4 TEE",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "high",
+            "max"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 262144,
+        "output": 131072
+      },
+      "cost": {
+        "input": 1.4,
+        "output": 4.4,
+        "cache_read": 0.25998
+      }
+    },
+    {
       "id": "zai-org/GLM-5.4",
       "modelCode": "glm-5.4",
       "name": "GLM-5.4",

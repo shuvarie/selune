@@ -1680,36 +1680,6 @@
       }
     },
     {
-      "id": "coding-glm-5.4-free",
-      "modelCode": "glm-5.4:coding-free",
-      "name": "Coding GLM 5.4 (free)",
-      "reasoning": true,
-      "reasoning_options": [
-        {
-          "type": "toggle"
-        },
-        {
-          "type": "effort",
-          "values": [
-            "low",
-            "high",
-            "max"
-          ]
-        }
-      ],
-      "attachment": true,
-      "limit": {
-        "context": 1048576,
-        "output": 104857
-      },
-      "cost": {
-        "input": 0.0,
-        "output": 0.0,
-        "cache_read": 0.0,
-        "cache_write": 0.0
-      }
-    },
-    {
       "id": "coding-kimi-k3",
       "modelCode": "Kimi-K3:coding",
       "name": "Coding Kimi K3",
@@ -7970,7 +7940,6 @@
           "type": "effort",
           "values": [
             "none",
-            "minimal",
             "low",
             "medium",
             "high",
