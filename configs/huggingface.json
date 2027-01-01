@@ -99,8 +99,8 @@
         "output": 8192
       },
       "cost": {
-        "input": 0.225,
-        "output": 0.9
+        "input": 0.15,
+        "output": 0.6
       }
     },
     {
@@ -174,8 +174,8 @@
         "output": 8192
       },
       "cost": {
-        "input": 3.0,
-        "output": 15.0
+        "input": 1.5,
+        "output": 7.5
       }
     },
     {
@@ -369,8 +369,8 @@
         "output": 8192
       },
       "cost": {
-        "input": 0.075,
-        "output": 0.25
+        "input": 0.1125,
+        "output": 0.375
       }
     }
   ]

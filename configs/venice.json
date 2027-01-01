@@ -2054,9 +2054,9 @@
         "output": 65536
       },
       "cost": {
-        "input": 0.9375,
-        "output": 4.6875,
-        "cache_read": 0.09375
+        "input": 1.875,
+        "output": 9.375,
+        "cache_read": 0.1875
       }
     },
     {
@@ -2080,9 +2080,9 @@
         "output": 65536
       },
       "cost": {
-        "input": 0.9375,
-        "output": 4.6875,
-        "cache_read": 0.09375
+        "input": 1.875,
+        "output": 9.375,
+        "cache_read": 0.1875
       }
     },
     {
@@ -2106,9 +2106,9 @@
         "output": 65536
       },
       "cost": {
-        "input": 0.9375,
-        "output": 4.6875,
-        "cache_read": 0.09375
+        "input": 1.875,
+        "output": 9.375,
+        "cache_read": 0.1875
       }
     },
     {

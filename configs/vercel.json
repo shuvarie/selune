@@ -1346,22 +1346,6 @@
       }
     },
     {
-      "id": "mistral/codestral",
-      "modelCode": "codestral",
-      "name": "Codestral (latest)",
-      "reasoning": false,
-      "attachment": false,
-      "limit": {
-        "context": 128000,
-        "output": 4000
-      },
-      "cost": {
-        "input": 0.3,
-        "output": 0.9,
-        "cache_read": 0.03
-      }
-    },
-    {
       "id": "cohere/command-a",
       "modelCode": "command-a",
       "name": "Command A",
