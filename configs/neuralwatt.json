@@ -18,6 +18,7 @@
           "type": "effort",
           "values": [
             "none",
+            "minimal",
             "low",
             "high",
             "xhigh",
@@ -49,6 +50,7 @@
           "type": "effort",
           "values": [
             "none",
+            "minimal",
             "low",
             "high",
             "xhigh",
@@ -80,6 +82,7 @@
           "type": "effort",
           "values": [
             "none",
+            "minimal",
             "low",
             "high",
             "xhigh",
@@ -395,6 +398,7 @@
           "type": "effort",
           "values": [
             "none",
+            "minimal",
             "low",
             "high",
             "xhigh",
@@ -426,6 +430,7 @@
           "type": "effort",
           "values": [
             "none",
+            "minimal",
             "low",
             "high",
             "xhigh",
