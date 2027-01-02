@@ -430,8 +430,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 1.636,
-        "output": 3.273
+        "input": 1.638,
+        "output": 3.276
       }
     },
     {
@@ -456,7 +456,7 @@
       },
       "cost": {
         "input": 0.289,
-        "output": 1.155
+        "output": 1.156
       }
     },
     {
@@ -481,7 +481,7 @@
       },
       "cost": {
         "input": 0.193,
-        "output": 0.433
+        "output": 0.434
       }
     },
     {
@@ -506,7 +506,7 @@
       },
       "cost": {
         "input": 0.096,
-        "output": 0.481
+        "output": 0.482
       }
     },
     {
@@ -547,8 +547,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.963,
-        "output": 2.888
+        "input": 0.964,
+        "output": 2.891
       }
     },
     {
@@ -587,8 +587,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.481,
-        "output": 1.925
+        "input": 0.482,
+        "output": 1.927
       }
     },
     {
@@ -637,8 +637,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 1.155,
-        "output": 4.043
+        "input": 1.156,
+        "output": 4.047
       }
     },
     {
@@ -1603,7 +1603,7 @@
       },
       "cost": {
         "input": 0.289,
-        "output": 0.963
+        "output": 0.964
       }
     },
     {
@@ -1623,7 +1623,7 @@
       },
       "cost": {
         "input": 0.549,
-        "output": 3.282
+        "output": 3.286
       }
     },
     {
@@ -1637,8 +1637,8 @@
         "output": 26214
       },
       "cost": {
-        "input": 0.606,
-        "output": 3.369
+        "input": 0.607,
+        "output": 3.373
       }
     },
     {
@@ -1662,8 +1662,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 2.888,
-        "output": 14.438
+        "input": 2.891,
+        "output": 14.454
       }
     },
     {
@@ -1677,8 +1677,35 @@
         "output": 104857
       },
       "cost": {
-        "input": 1.925,
-        "output": 9.625
+        "input": 1.927,
+        "output": 9.636
+      }
+    },
+    {
+      "id": "kimi-k3.2-flash",
+      "modelCode": "kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        }
+      ],
+      "attachment": true,
+      "limit": {
+        "context": 1048576,
+        "output": 104857
+      },
+      "cost": {
+        "input": 0.289,
+        "output": 1.156
       }
     },
     {
@@ -1753,7 +1780,7 @@
       },
       "cost": {
         "input": 0.289,
-        "output": 1.155
+        "output": 1.156
       }
     },
     {
@@ -1779,7 +1806,7 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.144,
+        "input": 0.145,
         "output": 0.578
       }
     },
@@ -2024,7 +2051,7 @@
       },
       "cost": {
         "input": 0.139,
-        "output": 1.444
+        "output": 1.445
       }
     },
     {
@@ -2477,7 +2504,7 @@
       },
       "cost": {
         "input": 0.096,
-        "output": 0.481
+        "output": 0.482
       }
     },
     {
@@ -2504,8 +2531,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 1.636,
-        "output": 3.273
+        "input": 1.638,
+        "output": 3.276
       }
     },
     {
@@ -2547,8 +2574,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.963,
-        "output": 2.888
+        "input": 0.964,
+        "output": 2.891
       }
     },
     {
@@ -2898,8 +2925,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 1.155,
-        "output": 4.043
+        "input": 1.156,
+        "output": 4.047
       }
     },
     {
@@ -3543,7 +3570,7 @@
       },
       "cost": {
         "input": 0.289,
-        "output": 0.963
+        "output": 0.964
       }
     },
     {
@@ -3570,8 +3597,36 @@
         "output": 26214
       },
       "cost": {
-        "input": 0.606,
-        "output": 3.369
+        "input": 0.607,
+        "output": 3.373
+      }
+    },
+    {
+      "id": "kimi-k3-flash:latest",
+      "modelCode": "kimi-k3-flash:latest",
+      "name": "kimi-k3-flash:latest",
+      "reasoning": true,
+      "reasoning_options": [
+        {
+          "type": "toggle"
+        },
+        {
+          "type": "effort",
+          "values": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      ],
+      "attachment": false,
+      "limit": {
+        "context": 1048576,
+        "output": 104857
+      },
+      "cost": {
+        "input": 0.289,
+        "output": 1.156
       }
     },
     {
@@ -3598,8 +3653,8 @@
         "output": 104857
       },
       "cost": {
-        "input": 1.925,
-        "output": 9.625
+        "input": 1.927,
+        "output": 9.636
       }
     },
     {
@@ -3723,7 +3778,7 @@
         "output": 104857
       },
       "cost": {
-        "input": 0.144,
+        "input": 0.145,
         "output": 0.578
       }
     },
@@ -3752,7 +3807,7 @@
       },
       "cost": {
         "input": 0.289,
-        "output": 1.155
+        "output": 1.156
       }
     },
     {
@@ -4212,7 +4267,7 @@
       },
       "cost": {
         "input": 0.139,
-        "output": 1.444
+        "output": 1.445
       }
     },
     {
